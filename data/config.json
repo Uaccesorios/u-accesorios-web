@@ -1,7 +1,7 @@
 {
   "negocio": {
     "nombre": "Ü Accesorios",
-    "rubro": "Tienda de accesorios y reparación de celulares",
+    "rubro": "Electrónica, hogar, accesorios y reparación de celulares",
     "direccion": "Los Olivos 2943, Granadero Baigorria, Santa Fe, Argentina",
     "horario": {
       "franjas": [
@@ -102,19 +102,19 @@
     "hasta": "2027-01-07",
     "anuncios": [
       "¡Felices fiestas! 🎄",
-      "Regalá accesorios esta Navidad",
+      "Regalos de electrónica y hogar",
       "Dejá tu celular a punto para las fiestas"
     ],
     "titulo": [
-      "Esta Navidad,",
-      "regalá tecnología."
+      "Todo en electrónica,",
+      "al mejor precio."
     ],
     "_nota": "Decoración navideña de toda la web (luces, nieve, gorros, acebo y título de fiestas en la portada). Se apaga sola el día 'hasta' (año-mes-día) y vuelve el título de siempre. 'titulo': las dos líneas del título grande de la portada. Para sacarla antes, poné activa: false."
   },
   "cinta_anuncios": [
-    "Tienda de accesorios para tu celular",
+    "Electrónica y artículos para el hogar",
+    "Accesorios para tu celular",
     "Reparación de celulares",
-    "Fundas, vidrios templados y cargadores",
     "Los Olivos 2943 · Granadero Baigorria",
     "2da sucursal: @uaccesorios.zn"
   ],
@@ -124,11 +124,20 @@
     "criterio": "Horas de pantalla encendida con uso real mixto. Referencia del dueño: iPhone 15 Pro Max usado premium ≈ 8 h. Fórmula: horas de video de Apple × factor (× factor_usado_premium si es usado premium), redondeado a media hora."
   },
   "sitio": {
-    "url": "https://u-accesorios-web.cellsclinic.workers.dev",
-    "titulo": "Ü Accesorios · Accesorios y reparación de celulares en Granadero Baigorria",
-    "descripcion": "Ü Accesorios: tienda de accesorios y reparación de celulares. Fundas, vidrios templados, cargadores, auriculares y más. Los Olivos 2943, Granadero Baigorria.",
+    "url": "https://u-accesorios-web.u-accesorios10.workers.dev",
+    "titulo": "Ü Accesorios · Electrónica, hogar y accesorios para celulares en Granadero Baigorria",
+    "descripcion": "Ü Accesorios: electrónica, artículos para el hogar, accesorios y reparación de celulares. Los Olivos 2943, Granadero Baigorria. Consultanos por WhatsApp.",
     "privado": false,
     "_privado": "true = la web no aparece en Google (modo vista previa). Cuando la lancen al público, cambiar a false."
   },
-  "analitica_plausible": ""
+  "analitica_plausible": "",
+  "portada": {
+    "etiqueta": "Electrónica · Hogar · Accesorios · Reparaciones",
+    "titulo": [
+      "Todo en electrónica,",
+      "al mejor precio."
+    ],
+    "bajada": "Electrónica, artículos para el hogar y accesorios para tu celular, todo en un mismo lugar. Y si se te rompió el celular, también lo reparamos: te damos el presupuesto antes de empezar.",
+    "_nota": "Textos de la portada. titulo: las dos líneas del título grande (la segunda va en la calcomanía amarilla)."
+  }
 }

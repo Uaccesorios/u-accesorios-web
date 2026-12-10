@@ -4,7 +4,7 @@ Web de venta de equipos y servicio técnico de Ü Accesorios (Los Olivos 2943, G
 
 ## Dónde está publicada
 
-- Web: https://u-accesorios-web.cellsclinic.workers.dev
+- Web: https://u-accesorios-web.u-accesorios10.workers.dev
 - Código: https://github.com/eliiandelvalle-svg/u-accesorios-web (rama `main`)
 - Cada cambio que se guarda en `main` se publica solo en Netlify en 1 o 2 minutos.
 

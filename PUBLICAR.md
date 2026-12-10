@@ -29,7 +29,7 @@ GitHub es donde queda guardada la web. Netlify la toma de ahí y la vuelve a pub
    - **Build command:** `npm run build`
    - **Publish directory:** `dist`
 4. Tocá **Deploy**. En 1 o 2 minutos aparece el sitio publicado con un nombre al azar.
-5. Para cambiar el nombre: **Project configuration → General → Change project name** → `u-accesorios-web` (o el que esté libre). Queda `https://u-accesorios-web.cellsclinic.workers.dev`.
+5. Para cambiar el nombre: **Project configuration → General → Change project name** → `u-accesorios-web` (o el que esté libre). Queda `https://u-accesorios-web.u-accesorios10.workers.dev`.
 
 Tu lista de reparaciones sigue en `cellsclinic.netlify.app`, sin cambios: son dos sitios distintos.
 
@@ -41,7 +41,7 @@ Tu lista de reparaciones sigue en `cellsclinic.netlify.app`, sin cambios: son do
    - `dolar-diario` (programada: corre sola de lunes a viernes a las 10:15 y 17:15).
    - `dolar` (la que lee la página).
 2. Entrá a `dolar-diario` y tocá **Run now** para que busque el primer valor.
-3. Abrí `https://u-accesorios-web.cellsclinic.workers.dev/api/dolar`. Tiene que mostrar algo así:
+3. Abrí `https://u-accesorios-web.u-accesorios10.workers.dev/api/dolar`. Tiene que mostrar algo así:
    ```
    {"valor":1565,"fecha":"2026-10-17T13:15:02.000Z","fuente":"Infodólar Rosario","rosario":true}
    ```
@@ -84,7 +84,7 @@ Si más adelante querés que la lista de precios también use el dominio (por ej
 
 ## Paso 6 · Que Google te encuentre (recomendado)
 
-1. Entrá a **search.google.com/search-console** → **Agregar propiedad** → **Prefijo de URL** → tu dirección (`https://u-accesorios-web.cellsclinic.workers.dev` o tu dominio).
+1. Entrá a **search.google.com/search-console** → **Agregar propiedad** → **Prefijo de URL** → tu dirección (`https://u-accesorios-web.u-accesorios10.workers.dev` o tu dominio).
 2. Para verificar, elegí **Etiqueta HTML**, copiá solo el código que va en `content="..."` y pasámelo: lo agrego a la web.
 3. Ya verificado, en **Sitemaps** cargá `sitemap-index.xml`.
 4. Revisá también tu ficha de **Google Maps / Perfil de Empresa**: poné el link de la web nueva y el horario de lunes a viernes de 10 a 18.

@@ -221,7 +221,7 @@ La sección "Opiniones" aparece sola cuando hay al menos una reseña cargada. Si
 - **Se actualiza solo** de lunes a viernes a las 10:15 y a las 17:15, con el **blue de Rosario (venta)**. Si esa fuente falla, usa el blue de otras dos fuentes.
 - **Regla de seguridad:** si ninguna fuente responde, o si el valor cambia más de **15 %** respecto del anterior, no se actualiza y queda el último valor bueno.
 - La web siempre muestra el valor y la fecha: "Dólar blue Rosario (venta): $ 1.561 · 15/10".
-- **Ver qué valor está usando:** entrá a `tu-sitio/api/dolar` (por ejemplo `https://u-accesorios-web.cellsclinic.workers.dev/api/dolar`).
+- **Ver qué valor está usando:** entrá a `tu-sitio/api/dolar` (por ejemplo `https://u-accesorios-web.u-accesorios10.workers.dev/api/dolar`).
 - **Forzar un valor a mano:** en `data/config.json` → `"dolar"` → cambiá `"valor"` y `"fecha"`, y después en Netlify → **Functions → dolar-diario → Run now**. El número de `config.json` se usa como punto de partida cuando todavía no hay ninguno guardado.
 
 ## 9 bis. Web privada (vista previa)

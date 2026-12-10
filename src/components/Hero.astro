@@ -5,14 +5,16 @@ import { config, linkWhatsapp, mapaLink, horario, opiniones, direccionCorta } fr
 const msj = config.whatsapp_mensajes;
 const navidad = Boolean((config as any).navidad?.activa);
 const tituloNavidad: string[] = (config as any).navidad?.titulo || [];
+const portada = (config as any).portada || {};
+const titulo: string[] = portada.titulo?.length === 2 ? portada.titulo : ['Todo para tu celular,', 'en un solo lugar.'];
 ---
 <section id="inicio" class="hero">
   {navidad && <div class="nieve" aria-hidden="true"></div>}
   <div class="contenedor hero-in">
     <div class="hero-texto">
-      <span class="hero-etiqueta">Tienda de accesorios · Reparación de celulares</span>
-      <h1>{navidad && tituloNavidad.length === 2 ? (<><span class="titulo-normal">Todo para tu celular,<br /><span class="calco">en un solo lugar.</span></span><span class="titulo-navidad">{tituloNavidad[0]}<br /><span class="calco">{tituloNavidad[1]}</span></span></>) : (<>Todo para tu celular,<br /><span class="calco">en un solo lugar.</span></>)}</h1>
-      <p class="bajada">Fundas, vidrios templados, cargadores, auriculares y mucho más para tu celular. Y si se te rompió, también lo reparamos: te damos el presupuesto antes de empezar.</p>
+      <span class="hero-etiqueta">{portada.etiqueta || 'Tienda de accesorios · Reparación de celulares'}</span>
+      <h1>{navidad && tituloNavidad.length === 2 ? (<><span class="titulo-normal">{titulo[0]}<br /><span class="calco">{titulo[1]}</span></span><span class="titulo-navidad">{tituloNavidad[0]}<br /><span class="calco">{tituloNavidad[1]}</span></span></>) : (<>{titulo[0]}<br /><span class="calco">{titulo[1]}</span></>)}</h1>
+      <p class="bajada">{portada.bajada}</p>
       <div class="hero-botones">
         <a class="turno" href={linkWhatsapp(msj.turno_reparacion, 'reparaciones')} target="_blank" rel="noopener" data-evento="turno-reparacion"><Icono n="herramienta" size={20} ancho={2.2} />Sacar turno para reparación</a>
         <a class="turno" href={linkWhatsapp(msj.turno_compra)} target="_blank" rel="noopener" data-evento="turno-compra"><Icono n="bolsa" size={20} ancho={2.2} />Sacar turno para comprar un equipo</a>
