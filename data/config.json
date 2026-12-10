@@ -1,0 +1,134 @@
+{
+  "negocio": {
+    "nombre": "Ü Accesorios",
+    "rubro": "Tienda de accesorios y reparación de celulares",
+    "direccion": "Los Olivos 2943, Granadero Baigorria, Santa Fe, Argentina",
+    "horario": {
+      "franjas": [
+        {
+          "dias": [
+            "lun",
+            "mar",
+            "mie",
+            "jue",
+            "vie"
+          ],
+          "desde": "09:30",
+          "hasta": "13:00"
+        },
+        {
+          "dias": [
+            "lun",
+            "mar",
+            "mie",
+            "jue",
+            "vie"
+          ],
+          "desde": "17:00",
+          "hasta": "20:00"
+        },
+        {
+          "dias": [
+            "sab"
+          ],
+          "desde": "09:30",
+          "hasta": "13:00"
+        }
+      ],
+      "texto": "Lun a vie 9:30 a 13 y 17 a 20 h · Sáb 9:30 a 13 h",
+      "zona_horaria": "America/Argentina/Buenos_Aires",
+      "_nota": "franjas: cada tramo en que el local está abierto. dias: lun, mar, mie, jue, vie, sab, dom. Horas en formato 24 h (\"09:30\"). texto: cómo se lee el horario en la web."
+    },
+    "whatsapp_ventas": "5493417565273",
+    "whatsapp_reparaciones": "5493417565273",
+    "instagram": "u._accesorios",
+    "mapa": "https://www.google.com/maps/search/?api=1&query=Los+Olivos+2943+Granadero+Baigorria",
+    "mapa_embed": "",
+    "_completar": "A CONFIRMAR con Elian: si hay un segundo número para reparaciones. whatsapp_ventas: compras de equipos y accesorios (también el botón flotante). whatsapp_reparaciones: turnos de reparación y mayoristas. Solo números: 549 + código de área sin 0 + número sin 15, ej. 5493415551234. instagram: usuario sin @. mapa_embed: dejar vacío para usar el mapa automático de Los Olivos 2943.",
+    "direccion_corta": "Los Olivos 2943, Granadero Baigorria",
+    "ciudad": "Granadero Baigorria",
+    "instagram_sucursal_2": "uaccesorios.zn"
+  },
+  "marca": {
+    "amarillo": "#ffd500",
+    "amarillo_2": "#ffe033",
+    "azul_marino": "#111111",
+    "azul_2": "#2b2b2b",
+    "fondo_crema": "#f4f1e8",
+    "linea": "#e3dccb",
+    "tipografias": {
+      "titulos": "Archivo Black",
+      "marca": "Russo One",
+      "texto": "Archivo"
+    },
+    "estilo": "Ploteado / calcomanía de vinilo: etiquetas amarillas con borde blanco de corte, mesa de corte cuadriculada de fondo."
+  },
+  "dolar": {
+    "tipo": "Blue Rosario, venta",
+    "valor": 1692,
+    "fecha": "2026-11-23T08:41:00-03:00",
+    "fuente": "Infodólar Rosario",
+    "redondeo_pesos": 1000,
+    "variacion_maxima": 0.15,
+    "fijo": 1730,
+    "fijo_fecha": "2026-11-26T12:54:00-03:00",
+    "_fijo": "Cotización fija puesta a mano: si tiene un número, la web usa ese valor y no busca el dólar en internet. Para volver a la cotización automática, poné null.",
+    "_nota": "Valor de respaldo. El sitio lo actualiza solo de lunes a viernes; solo cambiá este número si querés forzar una cotización."
+  },
+  "pagos": {
+    "tarjeta_recargo": 0.35,
+    "reparaciones_descuento": {
+      "minimo_arreglos": 2,
+      "porcentaje": 0.15,
+      "_nota": "Descuento en el presupuesto de reparaciones cuando se hacen 2 o más arreglos. Para sacarlo, poné porcentaje 0."
+    },
+    "condiciones": [
+      "Efectivo en pesos o dólares.",
+      "Dólares solo cara grande y en perfecto estado (no cara chica, dañados ni manchados).",
+      "Pesos al dólar blue de Rosario, venta, del momento de la compra.",
+      "Tarjeta: +35% sobre el precio de lista."
+    ]
+  },
+  "whatsapp_mensajes": {
+    "turno_reparacion": "Hola Ü Accesorios! Quiero sacar un turno para una reparación.\nModelo de celular: \nQué le pasa: \nDía y horario que me queda cómodo: ",
+    "turno_compra": "Hola Ü Accesorios! Quiero sacar un turno para comprar un equipo.\nEquipo que me interesa: \nForma de pago (pesos, dólares o tarjeta): \nDía y horario que me queda cómodo: ",
+    "consulta_equipo": "Hola Ü Accesorios! Quiero consultar por el {equipo}.",
+    "mayorista": "Hola Ü Accesorios! Tengo un local / soy técnico y quiero recibir la lista mayorista.",
+    "general": "Hola Ü Accesorios! Quería hacer una consulta.",
+    "reparacion_general": "Hola Ü Accesorios! Quería consultar por una reparación."
+  },
+  "navidad": {
+    "activa": true,
+    "hasta": "2027-01-07",
+    "anuncios": [
+      "¡Felices fiestas! 🎄",
+      "Regalá accesorios esta Navidad",
+      "Dejá tu celular a punto para las fiestas"
+    ],
+    "titulo": [
+      "Esta Navidad,",
+      "regalá tecnología."
+    ],
+    "_nota": "Decoración navideña de toda la web (luces, nieve, gorros, acebo y título de fiestas en la portada). Se apaga sola el día 'hasta' (año-mes-día) y vuelve el título de siempre. 'titulo': las dos líneas del título grande de la portada. Para sacarla antes, poné activa: false."
+  },
+  "cinta_anuncios": [
+    "Tienda de accesorios para tu celular",
+    "Reparación de celulares",
+    "Fundas, vidrios templados y cargadores",
+    "Los Olivos 2943 · Granadero Baigorria",
+    "2da sucursal: @uaccesorios.zn"
+  ],
+  "bateria_horas_pantalla": {
+    "factor": 0.3245,
+    "factor_usado_premium": 0.85,
+    "criterio": "Horas de pantalla encendida con uso real mixto. Referencia del dueño: iPhone 15 Pro Max usado premium ≈ 8 h. Fórmula: horas de video de Apple × factor (× factor_usado_premium si es usado premium), redondeado a media hora."
+  },
+  "sitio": {
+    "url": "https://u-accesorios-web.cellsclinic.workers.dev",
+    "titulo": "Ü Accesorios · Accesorios y reparación de celulares en Granadero Baigorria",
+    "descripcion": "Ü Accesorios: tienda de accesorios y reparación de celulares. Fundas, vidrios templados, cargadores, auriculares y más. Los Olivos 2943, Granadero Baigorria.",
+    "privado": false,
+    "_privado": "true = la web no aparece en Google (modo vista previa). Cuando la lancen al público, cambiar a false."
+  },
+  "analitica_plausible": ""
+}

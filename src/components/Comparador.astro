@@ -1,0 +1,88 @@
+---
+import TituloCalco from './TituloCalco.astro';
+import MediaEquipo from './MediaEquipo.astro';
+import Icono from './Icono.astro';
+import { equipos, pestanas, comparadorInicial, dolarTexto, conv, type Equipo } from '../lib/datos';
+
+const filas = equipos[0].ficha.map((f) => ({ nombre: f.nombre, icono: f.icono }));
+const porId = Object.fromEntries(equipos.map((e) => [e.id, e]));
+const iniciales = comparadorInicial.map((id) => porId[id]);
+const etiquetaOpcion = (e: Equipo) =>
+  `${e.modelo} · ${e.etiqueta} · ${e.precio.consultar ? 'Consultar' : e.precio.principal === 'USD' ? e.precio.usd : e.precio.pesos}`;
+const precioCols = (e: Equipo) =>
+  e.precio.consultar
+    ? { grande: 'Consultar', chico: 'Precio a confirmar', attrs: {} }
+    : e.precio.principal === 'USD'
+      ? { grande: e.precio.usd, chico: e.precio.pesos, attrs: conv(e.precio, 'pesos') }
+      : { grande: e.precio.pesos, chico: e.precio.usd, attrs: conv(e.precio, 'usd') };
+// Solo valores al público ya formateados.
+const fichas = Object.fromEntries(equipos.map((e) => [e.id, e.ficha.map((f) => f.valor)]));
+---
+<section id="comparar" class="contenedor seccion" aria-labelledby="t-comparar">
+  <div class="seccion-cabecera">
+    <div>
+      <TituloCalco id="t-comparar">Compará equipos</TituloCalco>
+      <p class="seccion-bajada">Elegí hasta tres celulares y mirá lado a lado el precio y lo que ofrece cada uno.</p>
+    </div>
+  </div>
+  <div class="cmp-selectores">
+    {[0, 1, 2].map((i) => (
+      <label>Equipo {i + 1}
+        <select data-slot={i}>
+          {pestanas.filter((p) => equipos.some((e) => e.grupo === p.id && !e.accesorio)).map((p) => (
+            <optgroup label={p.nombre}>
+              {equipos.filter((e) => e.grupo === p.id && !e.accesorio).map((e) => (
+                <option value={e.id} selected={e.id === comparadorInicial[i]}>{etiquetaOpcion(e)}</option>
+              ))}
+            </optgroup>
+          ))}
+        </select>
+      </label>
+    ))}
+  </div>
+  <p class="cmp-deslizar" aria-hidden="true">Deslizá la tabla para ver los tres equipos →</p>
+  <div class="cmp-scroll" role="region" aria-label="Tabla comparativa (deslizá para ver más)" tabindex="0">
+    <table class="cmp-tabla">
+      <caption class="sr-only">Comparación de equipos elegidos</caption>
+      <thead>
+        <tr>
+          <td class="cmp-esquina">Equipo</td>
+          {iniciales.map((e, i) => (
+            <th scope="col" data-col={i}>
+              <div class="cmp-cab">
+                <MediaEquipo e={e} alto={100} oscuro sizes="200px" />
+                <span class="cmp-tag">{e.nuevo ? 'Nuevo lanzamiento' : e.etiqueta}</span>
+                <span class="cmp-modelo">{e.modelo}</span>
+                <span class="cmp-precio">{precioCols(e).grande}</span>
+                <span class="cmp-precio2" {...precioCols(e).attrs}>{precioCols(e).chico}</span>
+              </div>
+            </th>
+          ))}
+        </tr>
+      </thead>
+      <tbody>
+        {filas.map((f, r) => (
+          <tr>
+            <th scope="row"><Icono n={f.icono} size={18} stroke="#a37a00" />{f.nombre}</th>
+            {iniciales.map((e, i) => <td data-col={i} data-fila={r}>{e.ficha[r].valor}</td>)}
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+  <p class="nota-chica">Conversión al <span data-dolar-etiqueta="min">{dolarTexto.etiqueta.replace('Dólar', 'dólar')}</span> ($ <span data-dolar-valor>{dolarTexto.valor}</span>, <span data-dolar-fecha>{dolarTexto.fecha}</span>); se toma la cotización del momento de la compra. Batería de iPhone: horas de pantalla encendida con uso real mixto (redes, WhatsApp, fotos, video y datos), estimadas por nuestro servicio técnico. Con juegos o GPS, cualquier equipo dura menos.</p>
+
+  {/* Cabeceras listas para cada equipo: el comparador las copia al cambiar de selección. */}
+  {equipos.map((e) => (
+    <template data-cmp={e.id}>
+      <div class="cmp-cab">
+        <MediaEquipo e={e} alto={100} oscuro sizes="200px" />
+        <span class="cmp-tag">{e.nuevo ? 'Nuevo lanzamiento' : e.etiqueta}</span>
+        <span class="cmp-modelo">{e.modelo}</span>
+        <span class="cmp-precio">{precioCols(e).grande}</span>
+        <span class="cmp-precio2" {...precioCols(e).attrs}>{precioCols(e).chico}</span>
+      </div>
+    </template>
+  ))}
+  <script type="application/json" id="cmp-fichas" set:html={JSON.stringify(fichas)} />
+</section>

@@ -1,0 +1,159 @@
+{
+  "_nota": "Cambio de módulo (pantalla) con transplante de EEPROM: conserva True Tone. Precio al público con repuesto y mano de obra, redondeado a $1.000. Fuente: hoja Catálogo, columna Precio público.",
+  "modulos": [
+    {
+      "serie": "Serie X",
+      "modelo": "iPhone X",
+      "precio_ars": 127000,
+      "texto": "$ 127.000",
+      "foto": "assets/img/modulo-serie-x.webp"
+    },
+    {
+      "serie": "Serie X",
+      "modelo": "iPhone Xr",
+      "precio_ars": 107000,
+      "texto": "$ 107.000",
+      "foto": "assets/img/modulo-lcd-xr-11.webp"
+    },
+    {
+      "serie": "Serie X",
+      "modelo": "iPhone Xs",
+      "precio_ars": 121000,
+      "texto": "$ 121.000",
+      "foto": "assets/img/modulo-serie-x.webp"
+    },
+    {
+      "serie": "Serie X",
+      "modelo": "iPhone Xs Max",
+      "precio_ars": 141000,
+      "texto": "$ 141.000",
+      "foto": "assets/img/modulo-serie-x.webp"
+    },
+    {
+      "serie": "Serie 11",
+      "modelo": "iPhone 11",
+      "precio_ars": 120000,
+      "texto": "$ 120.000",
+      "foto": "assets/img/modulo-lcd-xr-11.webp"
+    },
+    {
+      "serie": "Serie 11",
+      "modelo": "iPhone 11 Pro",
+      "precio_ars": 149000,
+      "texto": "$ 149.000",
+      "foto": null
+    },
+    {
+      "serie": "Serie 11",
+      "modelo": "iPhone 11 Pro Max",
+      "precio_ars": 167000,
+      "texto": "$ 167.000",
+      "foto": null
+    },
+    {
+      "serie": "Serie 12",
+      "modelo": "iPhone 12",
+      "precio_ars": 167000,
+      "texto": "$ 167.000",
+      "foto": null
+    },
+    {
+      "serie": "Serie 12",
+      "modelo": "iPhone 12 Pro",
+      "precio_ars": 167000,
+      "texto": "$ 167.000",
+      "foto": null
+    },
+    {
+      "serie": "Serie 12",
+      "modelo": "iPhone 12 Pro Max",
+      "precio_ars": 216000,
+      "texto": "$ 216.000",
+      "foto": null
+    },
+    {
+      "serie": "Serie 13",
+      "modelo": "iPhone 13",
+      "precio_ars": 222000,
+      "texto": "$ 222.000",
+      "foto": null
+    },
+    {
+      "serie": "Serie 13",
+      "modelo": "iPhone 13 Pro",
+      "precio_ars": 250000,
+      "texto": "$ 250.000",
+      "foto": null
+    },
+    {
+      "serie": "Serie 13",
+      "modelo": "iPhone 13 Pro Max",
+      "precio_ars": 298000,
+      "texto": "$ 298.000",
+      "foto": null
+    },
+    {
+      "serie": "Serie 14",
+      "modelo": "iPhone 14",
+      "precio_ars": 239000,
+      "texto": "$ 239.000",
+      "foto": null
+    },
+    {
+      "serie": "Serie 14",
+      "modelo": "iPhone 14 Pro",
+      "precio_ars": 340000,
+      "texto": "$ 340.000",
+      "foto": null
+    },
+    {
+      "serie": "Serie 14",
+      "modelo": "iPhone 14 Pro Max",
+      "precio_ars": 396000,
+      "texto": "$ 396.000",
+      "foto": null
+    },
+    {
+      "serie": "Serie 15",
+      "modelo": "iPhone 15",
+      "precio_ars": 306000,
+      "texto": "$ 306.000",
+      "foto": null
+    },
+    {
+      "serie": "Serie 15",
+      "modelo": "iPhone 15 Pro",
+      "precio_ars": 370000,
+      "texto": "$ 370.000",
+      "foto": null
+    },
+    {
+      "serie": "Serie 15",
+      "modelo": "iPhone 15 Pro Max",
+      "precio_ars": 462000,
+      "texto": "$ 462.000",
+      "foto": null
+    },
+    {
+      "serie": "Serie 16",
+      "modelo": "iPhone 16",
+      "precio_ars": null,
+      "texto": "Consultar",
+      "foto": null
+    },
+    {
+      "serie": "Serie 16",
+      "modelo": "iPhone 16 Pro",
+      "precio_ars": null,
+      "texto": "Consultar",
+      "foto": null
+    },
+    {
+      "serie": "Serie 16",
+      "modelo": "iPhone 16 Pro Max",
+      "precio_ars": null,
+      "texto": "Consultar",
+      "foto": null
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+---
+// Guirnalda de luces navideñas debajo de la barra superior (solo se ve con la temporada activa).
+const colores = ['rojo', 'verde', 'amarillo', 'celeste'];
+const luces = Array.from({ length: 48 }, (_, i) => colores[i % colores.length]);
+---
+<div class="guirnalda" aria-hidden="true">
+  <div class="guirnalda-in">
+    {luces.map((c, i) => <span class={`luz luz-${c}`} style={`--d:${(i % 6) * 0.35}s`}></span>)}
+  </div>
+</div>

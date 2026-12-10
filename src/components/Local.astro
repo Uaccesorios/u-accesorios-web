@@ -1,0 +1,35 @@
+---
+import Icono from './Icono.astro';
+import { config, linkWhatsapp, whatsappVisible, mapaLink, direccionCorta, horario } from '../lib/datos';
+const lineas = [
+  { linea: 'ventas' as const, titulo: 'Compras', detalle: 'Equipos y accesorios', msj: config.whatsapp_mensajes.general, evento: 'whatsapp-ventas' },
+  { linea: 'reparaciones' as const, titulo: 'Reparaciones', detalle: 'Turnos y mayoristas', msj: config.whatsapp_mensajes.reparacion_general, evento: 'whatsapp-reparaciones' },
+];
+const embed = config.negocio.mapa_embed || (config.negocio.direccion ? 'https://www.google.com/maps?q=' + encodeURIComponent(config.negocio.direccion) + '&output=embed' : '');
+---
+<section id="local" class="contenedor seccion seccion-local">
+  <div class="local">
+    <div class="local-texto">
+      <h2>Vení al local</h2>
+      <p class="local-dir"><b>{direccionCorta}</b><br />{horario.texto}</p>
+      <p class="local-bajada">Traé tu equipo y te damos el presupuesto en el momento. Para comprar, escribinos antes así te reservamos el color y la capacidad.</p>
+      <div class="local-wa">
+        {lineas.map((l) => (
+          <a class="wa-linea" href={linkWhatsapp(l.msj, l.linea)} target="_blank" rel="noopener" data-evento={l.evento}>
+            <span class="wa-linea-ic"><Icono n="whatsapp" size={22} ancho={2.2} /></span>
+            <span><span class="wa-linea-sup">{l.titulo} · {l.detalle}</span><b>{whatsappVisible(l.linea) || 'Escribinos por WhatsApp'}</b></span>
+          </a>
+        ))}
+      </div>
+      <div class="local-botones">
+        <a class="btn-blanco-borde" href={mapaLink} target="_blank" rel="noopener">Cómo llegar</a>
+      </div>
+    </div>
+    <div class="local-mapa">
+      <button type="button" class="mapa-cargar" data-mapa={embed}>
+        <Icono n="pin" size={34} stroke="#ffd500" />
+        <span><b>Ver mapa</b>{direccionCorta}</span>
+      </button>
+    </div>
+  </div>
+</section>

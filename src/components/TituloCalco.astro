@@ -1,0 +1,5 @@
+---
+interface Props { id?: string; nivel?: 'h2' | 'h3' }
+const { id, nivel: Tag = 'h2' } = Astro.props;
+---
+<Tag class="titulo-calco" id={id}><slot /></Tag>

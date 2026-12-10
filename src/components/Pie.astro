@@ -1,0 +1,16 @@
+---
+import Icono from './Icono.astro';
+import { instagram, whatsappVisible, direccionCorta, horario, instagramSucursal2 } from '../lib/datos';
+---
+<footer class="pie">
+  <div class="contenedor pie-in">
+    <span><b class="pie-marca"><span>Ü</span> ACCESORIOS</b> · Accesorios para celulares</span>
+    <span class="pie-datos">
+      {direccionCorta} · {horario.texto}
+      {whatsappVisible('ventas') && <span>Compras {whatsappVisible('ventas')}</span>}
+      {whatsappVisible('reparaciones') && <span>Reparaciones {whatsappVisible('reparaciones')}</span>}
+      {instagram && <a href={`https://www.instagram.com/${instagram}/`} target="_blank" rel="noopener"><Icono n="instagram" size={18} />@{instagram}</a>}
+      {instagramSucursal2 && <a href={`https://www.instagram.com/${instagramSucursal2}/`} target="_blank" rel="noopener"><Icono n="instagram" size={18} />2da sucursal @{instagramSucursal2}</a>}
+    </span>
+  </div>
+</footer>

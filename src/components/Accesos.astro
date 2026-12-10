@@ -1,0 +1,17 @@
+---
+import Icono from './Icono.astro';
+const items = [
+  { href: '#equipos', n: 'celular', t: 'Comprar un celular', s: 'iPhone, iPad y Android' },
+  { href: '#canje', n: 'canje', t: 'Plan canje', s: 'Entregá tu iPhone 13 o más nuevo' },
+  { href: '#reparaciones', n: 'herramienta', t: 'Arreglar mi celular', s: 'Precios publicados por modelo' },
+  { href: '#accesorios', n: 'carga', t: 'Accesorios', s: 'Fundas, cargadores, vidrios' },
+];
+---
+<section class="contenedor accesos" aria-label="¿Qué necesitás?">
+  {items.map((i) => (
+    <a class="stk acceso" href={i.href}>
+      <span class="acceso-ic"><Icono n={i.n} size={26} stroke="#111111" /></span>
+      <span><span class="acceso-t">{i.t}</span><span class="acceso-s">{i.s}</span></span>
+    </a>
+  ))}
+</section>

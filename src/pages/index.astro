@@ -1,0 +1,45 @@
+---
+import Base from '../layouts/Base.astro';
+import Intro from '../components/Intro.astro';
+import Encabezado from '../components/Encabezado.astro';
+import Guirnalda from '../components/Guirnalda.astro';
+import Cinta from '../components/Cinta.astro';
+import Hero from '../components/Hero.astro';
+import Accesos from '../components/Accesos.astro';
+import Equipos from '../components/Equipos.astro';
+import Comparador from '../components/Comparador.astro';
+import Canje from '../components/Canje.astro';
+import Reparaciones from '../components/Reparaciones.astro';
+import Opiniones from '../components/Opiniones.astro';
+import Accesorios from '../components/Accesorios.astro';
+import PagosMayoristas from '../components/PagosMayoristas.astro';
+import Local from '../components/Local.astro';
+import Pie from '../components/Pie.astro';
+import WaFlotante from '../components/WaFlotante.astro';
+import { config } from '../lib/datos';
+const navidadActiva = Boolean((config as any).navidad?.activa);
+---
+<Base>
+  <Intro />
+  <Encabezado />
+  {navidadActiva && <Guirnalda />}
+  <Cinta />
+  <main id="contenido">
+    <Hero />
+    <Accesos />
+    <Equipos />
+    <Comparador />
+    <Canje />
+    <Reparaciones />
+    <Opiniones />
+    <Accesorios />
+    <PagosMayoristas />
+    <Local />
+  </main>
+  <Pie />
+  <WaFlotante />
+  {navidadActiva && <div class="nieve-pagina" aria-hidden="true"></div>}
+  <script>
+    import '../scripts/app';
+  </script>
+</Base>

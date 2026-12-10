@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.astro/
+.netlify/
+src/generated/
+public/dolar.json
+.DS_Store

@@ -1,0 +1,45 @@
+---
+// Opiniones reales de Google, cargadas a mano en data/resenas.json.
+// No se agregan datos estructurados de reseñas: Google no los acepta para reseñas del propio local.
+import TituloCalco from './TituloCalco.astro';
+import Icono from './Icono.astro';
+import { opiniones } from '../lib/datos';
+
+const o = opiniones;
+const estrellas = (n: number) => '★★★★★'.slice(0, n) + '☆☆☆☆☆'.slice(0, 5 - n);
+---
+{o.resenas.length > 0 && (
+  <section id="opiniones" class="contenedor seccion" aria-labelledby="t-opiniones">
+    <div class="seccion-cabecera">
+      <div>
+        <TituloCalco id="t-opiniones">Opiniones</TituloCalco>
+        <p class="seccion-bajada">Lo que cuentan nuestros clientes en Google.</p>
+      </div>
+    </div>
+    <div class="opiniones">
+      {o.calificacion && (
+        <div class="op-resumen">
+          <span class="op-nota">{o.calificacionTexto}</span>
+          <span class="op-estrellas" aria-label={`${o.calificacionTexto} de 5 estrellas`}>{estrellas(Math.round(o.calificacion))}</span>
+          <span class="op-cant">En Google{o.cantidad && ` · ${o.cantidad.toLocaleString('es-AR')} opiniones`}</span>
+          <div class="op-botones">
+            <a class="btn-amarillo" href={o.verTodas} target="_blank" rel="noopener">Ver todas en Google</a>
+            {o.dejarResena && <a class="btn-blanco-borde" href={o.dejarResena} target="_blank" rel="noopener">Dejanos tu opinión</a>}
+          </div>
+        </div>
+      )}
+      <ul class="op-lista" aria-label="Opiniones de clientes">
+        {o.resenas.map((r) => (
+          <li class="op-card rv">
+            <span class="op-estrellas chico" aria-label={`${r.estrellas} de 5 estrellas`}>{estrellas(r.estrellas)}</span>
+            <blockquote>{r.texto}</blockquote>
+            <span class="op-autor"><span class="op-inicial" aria-hidden="true">{r.nombre.charAt(0).toUpperCase()}</span><span><b>{r.nombre}</b>{r.fecha && <span>{r.fecha} · Google</span>}</span></span>
+          </li>
+        ))}
+      </ul>
+      {!o.calificacion && (
+        <a class="op-link" href={o.verTodas} target="_blank" rel="noopener"><Icono n="flecha" size={16} />Ver todas las opiniones en Google</a>
+      )}
+    </div>
+  </section>
+)}

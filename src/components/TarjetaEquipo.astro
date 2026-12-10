@@ -1,0 +1,69 @@
+---
+import MediaEquipo from './MediaEquipo.astro';
+import Icono from './Icono.astro';
+import { colorCaja, conv, type Equipo } from '../lib/datos';
+
+interface Props { e: Equipo; prioridad?: boolean }
+const { e, prioridad = false } = Astro.props;
+---
+<article class:list={['tarjeta-equipo stk rv', { 'es-nuevo': e.nuevo }]} data-equipo={e.id}>
+  {e.nuevo && (
+    <div class="sello-nuevo" aria-hidden="true">
+      <svg viewBox="0 0 100 100" width="92" height="92"><polygon points="96.0,50.0 86.7,59.8 89.8,73.0 76.9,76.9 73.0,89.8 59.8,86.7 50.0,96.0 40.2,86.7 27.0,89.8 23.1,76.9 10.2,73.0 13.3,59.8 4.0,50.0 13.3,40.2 10.2,27.0 23.1,23.1 27.0,10.2 40.2,13.3 50.0,4.0 59.8,13.3 73.0,10.2 76.9,23.1 89.8,27.0 86.7,40.2" fill="#ffd500" stroke="#111111" stroke-width="3" stroke-linejoin="round" /><text x="50" y="47" text-anchor="middle" font-family="'Archivo Black', sans-serif" font-size="17" fill="#111111">NUEVO</text><text x="50" y="62" text-anchor="middle" font-family="Archivo, sans-serif" font-weight="800" font-size="9.5" fill="#111111" textLength="68" lengthAdjust="spacingAndGlyphs">LANZAMIENTO</text></svg>
+    </div>
+  )}
+  <div class="media-wrap">
+    <MediaEquipo e={e} prioridad={prioridad} />
+    <span class="tag-estado">{e.etiqueta}</span>
+    {e.sellado && (e.foto || e.colores.some((c) => c.foto)) && (
+      <span class="sello-film"><Icono n="escudo" size={14} ancho={2.2} />Caja cerrada con film</span>
+    )}
+  </div>
+
+  <span class="marca">{e.marca}</span>
+  <h3 class="modelo">{e.modelo}{e.nuevo && <span class="sr-only"> · Nuevo lanzamiento</span>}</h3>
+  <p class="detalle">{e.detalle}</p>
+
+  {e.colores.length > 0 && (
+    <div class="colores">
+      <span class="color-elegido">Color: <b data-color-nombre>{e.colores[0].nombre}</b></span>
+      <span role="group" aria-label={`Elegir color del ${e.modelo}`} class="color-botones">
+        {e.colores.map((c, i) => (
+          <button
+            type="button"
+            class="color"
+            aria-label={c.nombre}
+            aria-pressed={i === 0 ? 'true' : 'false'}
+            data-color={i}
+            data-nombre={c.nombre}
+            data-caja={colorCaja(c.hex)}
+          ><span style={`background:${c.hex}`} /></button>
+        ))}
+      </span>
+    </div>
+  )}
+
+  {e.bateriaNueva ? (
+    <span class="chip-bateria"><Icono n="bateriallena" size={16} />Batería nueva al 100%</span>
+  ) : e.bateria && (
+    <span class="chip-bateria chip-bateria-uso"><Icono n="bateriallena" size={16} />Condición de batería {e.bateria}</span>
+  )}
+
+  <ul class="etiquetas" aria-label="Características principales">
+    {e.etiquetas.map((t) => <li><Icono n={t.icono} size={14} />{t.t}</li>)}
+  </ul>
+
+  <div class="precio">
+    <div class="fila-precio"><span>Pesos</span><strong class:list={{ consultar: e.precio.consultar }} {...conv(e.precio, 'pesos')}>{e.precio.pesos}</strong></div>
+    <div class="fila-precio usd"><span>Dólares</span><strong class:list={{ consultar: e.precio.consultar }} {...conv(e.precio, 'usd')}>{e.precio.usd}</strong></div>
+    <span class="condicion">{e.precio.condicion}</span>
+  </div>
+
+  <div class="acciones">
+    <a href="#comparar" class="btn-borde" data-comparar={e.id}>Comparar<span class="sr-only"> {e.modelo}</span></a>
+    <a href={e.consulta} class="btn-azul" target="_blank" rel="noopener" data-evento="consultar">Consultar<span class="sr-only"> por {e.modelo} en WhatsApp</span></a>
+  </div>
+  {!e.precio.consultar && (
+    <a href="#canje" class="link-canje" data-canje-destino={e.id}><Icono n="canje" size={16} />Entregá tu iPhone como parte de pago<span class="sr-only"> para el {e.modelo}</span></a>
+  )}
+</article>

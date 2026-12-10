@@ -1,0 +1,14 @@
+---
+import { config } from '../lib/datos';
+const navidad = (config as any).navidad;
+const textosNavidad: string[] = navidad?.activa ? (navidad.anuncios || []) : [];
+const textos: string[] = config.cinta_anuncios;
+---
+<div class="cinta">
+  <p class="sr-only">{textos.join(' · ')}</p>
+  <div class="cinta-in" aria-hidden="true">
+    {[0, 1].map(() => (
+      <span class="cinta-grupo">{textosNavidad.map((t) => <span class="cinta-item cinta-navidad">{t}<i /></span>)}{textos.map((t) => <span class="cinta-item">{t}<i /></span>)}</span>
+    ))}
+  </div>
+</div>

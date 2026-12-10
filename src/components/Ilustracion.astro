@@ -1,0 +1,140 @@
+---
+// Ilustraciones propias de productos (estilo calcomanía de la marca), para productos sin foto propia.
+// tipo: auriculares, auriculares-over, auriculares-cable, reloj, pulsera, malla, tablet, lapiz, rastreador,
+//       funda, vidrio, hidrogel, cargador, magsafe, powerbank, memoria.
+// acento: color del círculo de fondo ("amarillo" o "azul").
+interface Props { tipo: string; acento?: 'amarillo' | 'azul'; alto?: number; nombre?: string; clase?: string }
+const { tipo, acento = 'amarillo', alto, nombre = '', clase } = Astro.props;
+const N = '#111111';
+const AZUL2 = '#2b2b2b';
+const AM = '#ffd500';
+const fondoCirculo = tipo === 'funda' ? N : acento === 'azul' ? N : AM;
+const blancoLinea = fondoCirculo === N ? '#ffffff' : N;
+---
+<svg class:list={['ilus', clase]} viewBox="0 0 140 105" width="100%" height={alto} preserveAspectRatio="xMidYMid meet" role="img" aria-label={nombre ? `Ilustración: ${nombre}` : 'Ilustración del producto'}>
+  <rect width="140" height="105" fill="#f4f1e8" />
+  <circle cx="70" cy="53" r="36" fill={fondoCirculo} />
+  {tipo === 'auriculares' && (
+    <g stroke={N} stroke-width="2.5">
+      <rect x="44" y="48" width="52" height="40" rx="17" fill="#fff" />
+      <line x1="46" y1="60" x2="94" y2="60" stroke-width="2" />
+      <circle cx="70" cy="74" r="2.5" fill="#1c7c4a" stroke="none" />
+      <circle cx="58" cy="34" r="10" fill="#fff" /><circle cx="58" cy="34" r="4" fill={N} stroke="none" />
+      <circle cx="82" cy="34" r="10" fill="#fff" /><circle cx="82" cy="34" r="4" fill={N} stroke="none" />
+    </g>
+  )}
+  {tipo === 'auriculares-over' && (
+    <g stroke={N} stroke-width="2.5">
+      <path d="M46 64 Q46 20 70 20 Q94 20 94 64" fill="none" stroke-width="6" stroke-linecap="round" />
+      <rect x="34" y="56" width="22" height="32" rx="9" fill="#fff" />
+      <rect x="84" y="56" width="22" height="32" rx="9" fill="#fff" />
+      <rect x="40" y="62" width="10" height="20" rx="4" fill={AZUL2} stroke="none" />
+      <rect x="90" y="62" width="10" height="20" rx="4" fill={AZUL2} stroke="none" />
+    </g>
+  )}
+  {tipo === 'auriculares-cable' && (
+    <g stroke={N} stroke-width="2.5">
+      <path d="M54 49 Q54 74 70 76 Q86 74 86 49" fill="none" stroke-width="3" />
+      <circle cx="54" cy="40" r="9" fill="#fff" /><circle cx="54" cy="40" r="3.5" fill={N} stroke="none" />
+      <circle cx="86" cy="40" r="9" fill="#fff" /><circle cx="86" cy="40" r="3.5" fill={N} stroke="none" />
+      <rect x="66" y="76" width="8" height="16" rx="2" fill={N} />
+    </g>
+  )}
+  {tipo === 'reloj' && (
+    <g>
+      <rect x="58" y="8" width="24" height="90" rx="8" fill={AZUL2} />
+      <circle cx="70" cy="53" r="27" fill={N} stroke="#fff" stroke-width="3" />
+      <polyline points="50,55 59,55 63,46 68,64 73,50 77,55 90,55" fill="none" stroke={AM} stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+      <circle cx="96" cy="53" r="3" fill={AM} />
+    </g>
+  )}
+  {tipo === 'pulsera' && (
+    <g>
+      <rect x="62" y="8" width="16" height="90" rx="8" fill={AZUL2} />
+      <rect x="57" y="30" width="26" height="46" rx="11" fill={N} stroke="#fff" stroke-width="3" />
+      <rect x="64" y="42" width="12" height="3" rx="1.5" fill={AM} />
+      <rect x="64" y="50" width="8" height="3" rx="1.5" fill="#fff" />
+      <rect x="64" y="58" width="10" height="3" rx="1.5" fill={AM} />
+    </g>
+  )}
+  {tipo === 'malla' && (
+    <g stroke={N} stroke-width="2.5">
+      <rect x="58" y="6" width="24" height="94" rx="10" fill="#fff" />
+      <g fill={N} stroke="none"><circle cx="70" cy="58" r="2.5" /><circle cx="70" cy="68" r="2.5" /><circle cx="70" cy="78" r="2.5" /><circle cx="70" cy="88" r="2.5" /></g>
+      <rect x="62" y="20" width="16" height="10" rx="3" fill={AM} />
+    </g>
+  )}
+  {tipo === 'tablet' && (
+    <g stroke={N} stroke-width="2.5">
+      <rect x="32" y="24" width="76" height="56" rx="9" fill="#fff" />
+      <rect x="39" y="31" width="62" height="42" rx="4" fill="#e8ecf6" stroke="none" />
+      <polyline points="46,54 58,54 62,45 67,63 72,49 76,54 94,54" fill="none" stroke={N} stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+      <circle cx="70" cy="27.5" r="1.5" fill={N} stroke="none" />
+    </g>
+  )}
+  {tipo === 'lapiz' && (
+    <g stroke={N} stroke-width="2.5" stroke-linejoin="round">
+      <path d="M40 80 L96 26 L104 34 L48 88 Z" fill="#fff" />
+      <path d="M40 80 L48 88 L32 94 Z" fill={N} />
+      <path d="M90 32 L98 40" stroke={AM} stroke-width="4" />
+    </g>
+  )}
+  {tipo === 'rastreador' && (
+    <g stroke={N} stroke-width="3">
+      <circle cx="66" cy="55" r="23" fill="#fff" />
+      <circle cx="66" cy="55" r="12" fill="#e8ecf6" stroke="none" />
+      <circle cx="66" cy="55" r="3.5" fill={N} stroke="none" />
+      <path d="M94 40 a20 20 0 0 1 0 30" fill="none" stroke={blancoLinea} stroke-linecap="round" />
+      <path d="M101 34 a28 28 0 0 1 0 42" fill="none" stroke={blancoLinea} stroke-linecap="round" />
+    </g>
+  )}
+  {tipo === 'funda' && (
+    <g stroke={N} stroke-width="2.5">
+      <rect x="48" y="12" width="44" height="82" rx="12" fill={AM} />
+      <rect x="54" y="18" width="20" height="22" rx="6" fill="#f4f1e8" stroke-width="2" />
+      <circle cx="60" cy="25" r="3" fill={N} stroke="none" /><circle cx="67" cy="33" r="3" fill={N} stroke="none" />
+      <polyline points="54,68 62,68 65,61 69,75 73,64 76,68 86,68" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+  )}
+  {(tipo === 'vidrio' || tipo === 'hidrogel') && (
+    <g>
+      <rect x="52" y="16" width="40" height="78" rx="9" fill={N} />
+      <rect x="46" y="11" width="40" height="78" rx="9" fill={tipo === 'vidrio' ? '#dff1ff' : '#eafbe9'} fill-opacity="0.92" stroke="#fff" stroke-width="2.5" />
+      <path d="M54 26 L64 18 M54 36 L74 20" stroke="#fff" stroke-width="3" stroke-linecap="round" />
+      {tipo === 'hidrogel' && <path d="M86 70 L86 89 L68 89 Z" fill={AM} stroke={N} stroke-width="2" stroke-linejoin="round" />}
+    </g>
+  )}
+  {tipo === 'cargador' && (
+    <g stroke={N} stroke-width="2.5">
+      <rect x="46" y="30" width="48" height="48" rx="9" fill="#fff" />
+      <rect x="62" y="60" width="16" height="6" rx="3" fill={N} stroke="none" />
+      <path d="M73 38 L64 50 L70 50 L67 58 L77 46 L71 46 Z" fill={AM} stroke-width="1.5" stroke-linejoin="round" />
+      <path d="M70 78 L70 98" stroke-width="4" stroke-linecap="round" />
+    </g>
+  )}
+  {tipo === 'magsafe' && (
+    <g stroke={N} stroke-width="3">
+      <path d="M70 74 Q70 94 100 96" fill="none" stroke-width="4" stroke-linecap="round" />
+      <circle cx="70" cy="50" r="24" fill="#fff" />
+      <circle cx="70" cy="50" r="14" fill="none" stroke={AM} stroke-width="4" />
+      <circle cx="70" cy="50" r="3" fill={N} stroke="none" />
+    </g>
+  )}
+  {tipo === 'powerbank' && (
+    <g>
+      <rect x="40" y="30" width="60" height="50" rx="10" fill="#fff" stroke={N} stroke-width="2.5" />
+      <path d="M73 38 L61 57 L70 57 L66 72 L80 52 L71 52 Z" fill={N} />
+      <circle cx="88" cy="42" r="2.5" fill="#1c7c4a" /><circle cx="88" cy="50" r="2.5" fill="#1c7c4a" />
+      <circle cx="88" cy="58" r="2.5" fill="#1c7c4a" /><circle cx="88" cy="66" r="2.5" fill="#e3dccb" />
+      <rect x="60" y="80" width="20" height="6" rx="2" fill={N} />
+    </g>
+  )}
+  {tipo === 'memoria' && (
+    <g stroke={N} stroke-width="2.5" stroke-linejoin="round">
+      <path d="M50 20 L82 20 L92 30 L92 88 L50 88 Z" fill="#fff" />
+      <g stroke-width="2"><line x1="58" y1="24" x2="58" y2="34" /><line x1="64" y1="24" x2="64" y2="34" /><line x1="70" y1="24" x2="70" y2="34" /><line x1="76" y1="24" x2="76" y2="34" /></g>
+      <rect x="56" y="48" width="30" height="30" rx="4" fill={AM} />
+      <text x="71" y="69" text-anchor="middle" font-family="'Russo One', sans-serif" font-size="13" fill={N} stroke="none">SD</text>
+    </g>
+  )}
+</svg>

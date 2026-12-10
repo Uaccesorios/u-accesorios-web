@@ -1,0 +1,89 @@
+---
+// Reparaciones: el cliente elige su iPhone, marca lo que necesita arreglar y ve el presupuesto al instante.
+// Precios de data/reparaciones.json (los mismos de la lista del QR). Los totales los calcula src/scripts/app.ts → presupuesto().
+import TituloCalco from './TituloCalco.astro';
+import Icono from './Icono.astro';
+import { listaReparaciones, linkWhatsapp, recargoTarjeta, descuentoReparaciones } from '../lib/datos';
+
+const inicial = Math.max(0, listaReparaciones.modelos.findIndex((m) => m.modelo === 'iPhone 13'));
+const idInicial = listaReparaciones.modelos[inicial]?.id;
+const recargoTxt = `+${Math.round(recargoTarjeta * 100)}%`;
+const desc = descuentoReparaciones;
+const descTxt = `${Math.round(desc.porcentaje * 100)}%`;
+---
+<section id="reparaciones" class="contenedor seccion" aria-labelledby="t-reparaciones">
+  <div class="seccion-cabecera">
+    <div>
+      <TituloCalco id="t-reparaciones">Reparaciones</TituloCalco>
+      <p class="seccion-bajada">Elegí tu celular, tocá lo que necesitás arreglar y armá tu presupuesto al instante. Precios al público con repuesto y mano de obra incluidos.</p>
+    </div>
+  </div>
+
+  <ul class="rep-sellos">
+    <li><Icono n="herramienta" size={18} ancho={2.2} />Repuesto y mano de obra incluidos</li>
+    <li><Icono n="pantalla" size={18} ancho={2.2} />En iPhone, pantallas con True Tone conservado</li>
+    <li><Icono n="bateriallena" size={18} ancho={2.2} />Baterías que muestran su condición</li>
+    {desc.porcentaje > 0 && <li class="rep-sello-off"><Icono n="estado" size={18} ancho={2.2} />{descTxt} OFF haciendo {desc.minimo} o más arreglos</li>}
+  </ul>
+
+  <div class="rep" id="rep" data-recargo={recargoTarjeta} data-desc={desc.porcentaje} data-desc-min={desc.minimo} data-wa={linkWhatsapp('', 'reparaciones')}>
+    <div class="rep-panel">
+      <div class="rep-paso">
+        <label class="rep-paso-tit" for="rep-modelo"><span class="rep-num" aria-hidden="true">1</span>¿Qué celular tenés?</label>
+        <select id="rep-modelo" class="rep-select">
+          {listaReparaciones.marcas.length > 1
+            ? listaReparaciones.marcas.map((g) => (
+                <optgroup label={g.marca}>
+                  {g.modelos.map((m) => <option value={m.id} selected={m.id === idInicial}>{m.modelo}</option>)}
+                </optgroup>
+              ))
+            : listaReparaciones.modelos.map((m) => <option value={m.id} selected={m.id === idInicial}>{m.modelo}</option>)}
+        </select>
+        <p class="rep-ayuda">¿No está tu modelo? <a href={linkWhatsapp("Hola Ü Accesorios! Quiero un presupuesto de reparación.\nMarca y modelo: \nQué le pasa: ", 'reparaciones')} target="_blank" rel="noopener">Escribinos y te lo cotizamos</a>.</p>
+      </div>
+
+      <fieldset class="rep-paso rep-campo">
+        <legend class="rep-paso-tit"><span class="rep-num" aria-hidden="true">2</span>¿Qué hay que arreglar?</legend>
+        <p class="rep-ayuda">Podés marcar más de uno.{desc.porcentaje > 0 && <> <b>Haciendo {desc.minimo} o más arreglos tenés {descTxt} de descuento.</b></>}</p>
+        {listaReparaciones.modelos.map((m, i) => (
+          <div class="rep-grilla" id={m.id} data-modelo={m.modelo} hidden={i !== inicial}>
+            {m.servicios.map((sv) => (
+              <label class="rep-card">
+                <input type="checkbox" name="rep-serv" value={sv.servicio} data-nombre={sv.servicio} data-ars={sv.ars || ''} />
+                <span class="rep-card-in">
+                  <span class="rep-ico"><Icono n={sv.icono} size={22} ancho={2} /></span>
+                  <span class="rep-txt">
+                    <b>{sv.servicio}</b>
+                    {sv.desc && <small>{sv.desc}</small>}
+                  </span>
+                  <span class="rep-precio">
+                    <strong>{sv.pesos}</strong>
+                    {sv.usd && <span data-conv="usd" data-v={sv.ars} data-pre="≈ ">{sv.usd}</span>}
+                  </span>
+                  <span class="rep-marca" aria-hidden="true"><Icono n="mas" size={16} ancho={3} class="rep-mas" /><Icono n="check" size={16} ancho={3} class="rep-ok" /></span>
+                </span>
+              </label>
+            ))}
+          </div>
+        ))}
+      </fieldset>
+    </div>
+
+    <aside class="rep-presu" aria-live="polite" aria-labelledby="rep-presu-tit">
+      <span class="rep-presu-sup" id="rep-presu-tit">Tu presupuesto · <span data-rep="modelo">{listaReparaciones.modelos[inicial]?.modelo}</span></span>
+      <p class="rep-vacio" data-rep="vacio">Tocá los arreglos que necesitás y acá te armamos el total.{desc.porcentaje > 0 && ` Con ${desc.minimo} o más arreglos, ${descTxt} OFF.`}</p>
+      <ul class="rep-lista" data-rep="lista" hidden></ul>
+      <div class="rep-totales" data-rep="totales" hidden>
+        <div class="rep-fila rep-sub" data-rep="sub-fila" hidden><span>Subtotal</span><b data-rep="sub">—</b></div>
+        <div class="rep-fila rep-desc" data-rep="desc-fila" hidden><span>Descuento {descTxt} ({desc.minimo} o más arreglos)</span><b data-rep="desc">—</b></div>
+        <p class="rep-pista" data-rep="pista" hidden></p>
+        <div class="rep-fila rep-total"><span>Total efectivo</span><b data-rep="total">—</b></div>
+        <span class="rep-total-usd" data-rep="usd"></span>
+        <div class="rep-fila rep-tarjeta"><span><Icono n="tarjeta" size={16} ancho={2.2} />Con tarjeta ({recargoTxt})</span><b data-rep="tarjeta">—</b></div>
+        <p class="rep-cotizar" data-rep="cotizar" hidden>Algunos arreglos no tienen precio publicado para este modelo: te los cotizamos por WhatsApp.</p>
+      </div>
+      <a class="btn-amarillo rep-wa" href={linkWhatsapp('', 'reparaciones')} target="_blank" rel="noopener" data-rep="wa" data-evento="turno-reparacion"><Icono n="whatsapp" size={20} ancho={2.2} />Sacar turno con este presupuesto</a>
+      <p class="rep-legal">{listaReparaciones.nota}</p>
+    </aside>
+  </div>
+</section>

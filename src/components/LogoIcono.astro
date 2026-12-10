@@ -1,0 +1,15 @@
+---
+// Celular con la "Ü" de la marca en la pantalla. "grande" agrega detalles para la calcomanía del hero.
+interface Props { ancho?: number; alto?: number; trazo?: number; grande?: boolean; class?: string; titulo?: string }
+const { ancho = 42, alto = 58, trazo = 7, grande = false, class: clase, titulo } = Astro.props;
+---
+<svg viewBox="22 4 128 194" width={ancho} height={alto} class={clase} role={titulo ? 'img' : undefined} aria-label={titulo} aria-hidden={titulo ? undefined : 'true'}>
+  <g fill="none" stroke="#111111" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="36" y="12" width="100" height="176" rx="20" stroke-width={trazo} fill="#111111" />
+    <rect x="48" y="25" width="76" height="151" rx="8" fill="#ffd500" stroke="none" />
+    <rect x="71" y="25" width="30" height="8" rx="4" fill="#111111" stroke="none" />
+    <path class="u-letra" d="M66 78 V118 a20 20 0 0 0 40 0 V78" stroke-width={grande ? 15 : 17} />
+    <circle cx="72" cy="58" r={grande ? 7.5 : 8.5} fill="#111111" stroke="none" />
+    <circle cx="100" cy="58" r={grande ? 7.5 : 8.5} fill="#111111" stroke="none" />
+  </g>
+</svg>

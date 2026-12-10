@@ -1,0 +1,5 @@
+---
+import Icono from './Icono.astro';
+import { config, linkWhatsapp } from '../lib/datos';
+---
+<a class="wa" href={linkWhatsapp(config.whatsapp_mensajes.general)} target="_blank" rel="noopener" aria-label="Escribinos por WhatsApp" data-evento="whatsapp-flotante"><Icono n="whatsapp" size={28} stroke="#111111" ancho={2.2} /></a>

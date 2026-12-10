@@ -1,0 +1,108 @@
+---
+// Plan canje: el cliente cotiza su iPhone y ve cuánto le queda a pagar por el equipo que quiere.
+// Los cálculos se hacen en el navegador (src/scripts/app.ts → canje) con los datos de data/canje.json.
+import TituloCalco from './TituloCalco.astro';
+import Icono from './Icono.astro';
+import { canje, destinosCanje, pestanas, linkWhatsapp } from '../lib/datos';
+
+const primero = canje.modelos[0];
+const datos = { ...canje, destinos: destinosCanje, whatsapp: linkWhatsapp('', 'ventas') };
+---
+<section id="canje" class="contenedor seccion" aria-labelledby="t-canje">
+  <div class="seccion-cabecera">
+    <div>
+      <TituloCalco id="t-canje">Plan canje</TituloCalco>
+      <p class="seccion-bajada">Entregá tu iPhone 13 o más nuevo como parte de pago. Cotizalo acá en un minuto y mirá cuánto te queda a pagar por el equipo que te querés llevar.</p>
+    </div>
+  </div>
+
+  {canje.ejemplo && (
+    <p class="canje-aviso-ejemplo" role="note"><b>Valores de ejemplo.</b> Esta vista previa usa números inventados para mostrar cómo funciona el cotizador. No son precios reales.</p>
+  )}
+
+  <div class="canje">
+    <form class="canje-form" id="canje-form" novalidate>
+      <div class="canje-paso">
+        <label class="canje-paso-tit" for="canje-modelo"><span class="canje-num" aria-hidden="true">1</span>¿Qué iPhone tenés?</label>
+        <select id="canje-modelo" name="modelo">
+          {canje.modelos.map((m) => <option value={m.modelo}>{m.modelo}</option>)}
+        </select>
+      </div>
+
+      <div class="canje-paso"><fieldset class="canje-campo">
+        <legend class="canje-paso-tit"><span class="canje-num" aria-hidden="true">2</span>Capacidad</legend>
+        <div class="canje-opciones canje-caps" id="canje-caps">
+          {Object.keys(primero.valores).map((c, i) => (
+            <label class="canje-chip"><input type="radio" name="capacidad" value={c} checked={i === 0} /><span>{c}</span></label>
+          ))}
+        </div>
+      </fieldset></div>
+
+      <div class="canje-paso"><fieldset class="canje-campo">
+        <legend class="canje-paso-tit"><span class="canje-num" aria-hidden="true">3</span>Condición de la batería</legend>
+        <p class="canje-ayuda">La ves en <b>Ajustes › Batería › Estado de la batería</b>.</p>
+        <div class="canje-opciones">
+          {canje.bateria.map((b, i) => (
+            <label class="canje-chip"><input type="radio" name="bateria" value={b.id} checked={i === 0} /><span>{b.nombre}</span></label>
+          ))}
+        </div>
+      </fieldset></div>
+
+      <div class="canje-paso"><fieldset class="canje-campo">
+        <legend class="canje-paso-tit"><span class="canje-num" aria-hidden="true">4</span>¿Cómo está por fuera?</legend>
+        <div class="canje-opciones canje-estados">
+          {canje.estado.map((e, i) => (
+            <label class="canje-card"><input type="radio" name="estado" value={e.id} checked={i === 0} /><span><b>{e.nombre}</b>{e.detalle}</span></label>
+          ))}
+        </div>
+      </fieldset></div>
+
+      <div class="canje-paso canje-danos" id="canje-danos" hidden><fieldset class="canje-campo">
+        <legend class="canje-paso-tit"><span class="canje-num" aria-hidden="true">!</span>¿Qué tiene roto?</legend>
+        <p class="canje-ayuda">Marcá todo lo que corresponda. Le descontamos al valor el precio de reparación de cada pieza. No tomamos equipos con Face ID dañado ni mojados.</p>
+        <div class="canje-opciones">
+          {canje.danos.map((d) => (
+            <label class="canje-chip"><input type="checkbox" name="dano" value={d.id} /><span>{d.nombre}</span></label>
+          ))}
+        </div>
+      </fieldset></div>
+
+      <div class="canje-paso">
+        <label class="canje-paso-tit" for="canje-destino"><span class="canje-num" aria-hidden="true">5</span>¿Qué te querés llevar?</label>
+        <select id="canje-destino" name="destino">
+          <option value="">Todavía no sé</option>
+          {pestanas.filter((p) => destinosCanje.some((d) => d.grupo === p.id)).map((p) => (
+            <optgroup label={p.nombre}>
+              {destinosCanje.filter((d) => d.grupo === p.id).map((d) => <option value={d.id}>{d.nombre}</option>)}
+            </optgroup>
+          ))}
+        </select>
+      </div>
+    </form>
+
+    <aside class="canje-resultado" aria-live="polite" aria-labelledby="canje-res-tit">
+      <span class="canje-res-sup" id="canje-res-tit">Te tomamos tu <span data-canje="equipo">{primero.modelo} · {Object.keys(primero.valores)[0]}</span></span>
+      <strong class="canje-valor" data-canje="valor">A cotizar</strong>
+      <span class="canje-valor2" data-canje="valor2">Te lo cotizamos por WhatsApp</span>
+      <p class="canje-desc" data-canje="desc" hidden></p>
+      <span class="canje-desc" data-canje="desc" hidden></span>
+
+      <div class="canje-cuenta" data-canje="cuenta" hidden>
+        <div class="canje-fila"><span data-canje="destino-nombre"></span><b data-canje="destino-precio"></b></div>
+        <div class="canje-fila"><span>Tu usado</span><b data-canje="menos"></b></div>
+        <div class="canje-fila canje-total"><span data-canje="total-tit">Pagás la diferencia</span><b data-canje="total"></b></div>
+        <span class="canje-total2" data-canje="total2"></span>
+      </div>
+
+      <a class="btn-amarillo canje-wa" href={linkWhatsapp('', 'ventas')} target="_blank" rel="noopener" data-canje="wa" data-evento="canje"><Icono n="whatsapp" size={20} ancho={2.2} />Reservar mi canje</a>
+      <p class="canje-legal">Valor estimado en dólares. Lo confirmamos al revisar el equipo en el local. Pesos al dólar blue de Rosario del día.</p>
+    </aside>
+  </div>
+
+  <details class="canje-requisitos">
+    <summary>Requisitos del plan canje</summary>
+    <ul>{canje.requisitos.map((r: string) => <li>{r}</li>)}</ul>
+  </details>
+
+  <script type="application/json" id="canje-datos" set:html={JSON.stringify(datos)} />
+</section>

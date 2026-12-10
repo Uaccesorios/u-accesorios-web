@@ -1,0 +1,59 @@
+---
+// Imagen de un equipo: foto real, caja sellada ilustrada o espacio para foto propia.
+import { Picture } from 'astro:assets';
+import CajaSellada from './CajaSellada.astro';
+import Ilustracion from './Ilustracion.astro';
+import Icono from './Icono.astro';
+import { colorCaja, type Equipo } from '../lib/datos';
+
+interface Props { e: Equipo; alto?: number; prioridad?: boolean; oscuro?: boolean; sizes?: string }
+const { e, alto = 210, prioridad = false, oscuro = false, sizes = '(max-width: 600px) 90vw, 280px' } = Astro.props;
+const color = e.colores[0];
+const imagen = color?.foto || e.foto;
+// Si hay fotos por color, se cargan todas y el selector muestra la que corresponde.
+const porColor = e.colores.map((c, i) => ({ ...c, i })).filter((c) => c.foto);
+const textoFoto = (e.sellado ? 'Foto de la caja · ' : 'Foto propia · ') + e.modelo;
+---
+{porColor.length > 1 ? (
+  <div class="media media-foto" style={`height:${alto}px`}>
+    {porColor.map((c, n) => (
+      <Picture
+        src={c.foto!}
+        alt={`${e.modelo} · ${c.nombre}`}
+        formats={['avif']} fallbackFormat="webp"
+        widths={[320, 480, 640, 800]}
+        sizes={sizes}
+        loading={prioridad && n === 0 ? 'eager' : 'lazy'}
+        decoding="async"
+        data-foto-color={c.i}
+        hidden={n !== 0}
+      />
+    ))}
+  </div>
+) : imagen ? (
+  <div class="media media-foto" style={`height:${alto}px`}>
+    <Picture
+      src={imagen}
+      alt={`${e.modelo}${color ? ' · ' + color.nombre : ''}`}
+      formats={['avif']} fallbackFormat="webp"
+      widths={[320, 480, 640, 800]}
+      sizes={sizes}
+      loading={prioridad ? 'eager' : 'lazy'}
+      fetchpriority={prioridad ? 'high' : undefined}
+      decoding="async"
+    />
+  </div>
+) : e.ilustracion ? (
+  <div class="media media-ilus" style={`height:${alto}px`}>
+    <Ilustracion tipo={e.ilustracion} acento={e.acento} alto={alto} nombre={e.modelo} />
+  </div>
+) : e.sellado ? (
+  <div class="media media-caja" style={`height:${alto}px`}>
+    <CajaSellada corto={e.corto} color={colorCaja(color?.hex)} alto={alto} />
+  </div>
+) : (
+  <div class:list={['media media-vacia', { oscuro }]} style={`height:${alto}px`}>
+    <Icono n="camara" size={alto > 120 ? 30 : 22} ancho={1.8} />
+    <span>{oscuro ? 'Foto del equipo' : textoFoto}</span>
+  </div>
+)}

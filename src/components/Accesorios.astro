@@ -1,0 +1,22 @@
+---
+import TituloCalco from './TituloCalco.astro';
+import { Picture } from 'astro:assets';
+import Ilustracion from './Ilustracion.astro';
+import { accesorios } from '../lib/datos';
+---
+<section id="accesorios" class="contenedor seccion" aria-labelledby="t-accesorios">
+  <TituloCalco id="t-accesorios">Accesorios</TituloCalco>
+  <ul class="grilla-accesorios">
+    {accesorios.map((a) => (
+      <li class="rv accesorio">
+        {a.foto ? (
+          <span class="accesorio-media"><Picture src={a.foto} alt={a.nombre} formats={['avif']} fallbackFormat="webp" widths={[200, 320]} sizes="200px" loading="lazy" decoding="async" /></span>
+        ) : a.ilustracion && (
+          <span class="accesorio-media"><Ilustracion tipo={a.ilustracion} nombre={a.nombre} /></span>
+        )}
+        <span class="accesorio-nombre">{a.nombre}</span>
+        <span class="accesorio-precios">{a.desde && <small>desde</small>}<b>{a.pesos}</b>{a.usd && <span data-conv="usd" data-v={a.ars} data-pre="≈ ">{a.usd}</span>}</span>
+      </li>
+    ))}
+  </ul>
+</section>

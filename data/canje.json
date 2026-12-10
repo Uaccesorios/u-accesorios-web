@@ -1,0 +1,80 @@
+{
+  "_nota": "Valores de toma en dólares (U$S) para el plan canje. null = todavía sin valor: la web muestra 'Te lo cotizamos por WhatsApp'. Para dejar de tomar una capacidad o un modelo, borrá su renglón. Los descuentos se restan del valor de toma.",
+  "ejemplo": false,
+  "bateria": [
+    {
+      "id": "85",
+      "nombre": "85% o más",
+      "descuento": 0
+    },
+    {
+      "id": "80",
+      "nombre": "80% a 84%",
+      "descuento": 0
+    },
+    {
+      "id": "servicio",
+      "nombre": "Menos de 80% o \"Servicio\"",
+      "descuento": 0
+    }
+  ],
+  "estado": [
+    {
+      "id": "impecable",
+      "nombre": "Impecable",
+      "detalle": "Sin marcas ni rayones a la vista",
+      "descuento": 0
+    },
+    {
+      "id": "detalles",
+      "nombre": "Con detalles",
+      "detalle": "Rayones o marcas leves en pantalla o bordes",
+      "descuento": 0
+    },
+    {
+      "id": "danado",
+      "nombre": "Vidrio roto",
+      "detalle": "Se descuenta la reparación de la pieza",
+      "descuento": 0,
+      "con_danos": true
+    }
+  ],
+  "_danos": "Piezas que el cliente puede marcar como rotas. Se descuenta el precio al público de la reparación (data/reparaciones.json, columna servicio). Si una pieza no tiene precio para ese modelo, el canje queda a cotizar.",
+  "danos": [
+    { "id": "pantalla", "nombre": "Módulo", "servicio": "Módulo (pantalla)" },
+    { "id": "tapa", "nombre": "Tapa trasera", "servicio": "Tapa trasera" },
+    { "id": "camara", "nombre": "Cámara trasera", "servicio": "Cámara trasera" }
+  ],
+  "requisitos": [
+    "iPhone 13 o más nuevo, liberado y con la cuenta de iCloud desvinculada.",
+    "Sin reporte de robo o extravío.",
+    "Que encienda y tenga Face ID funcionando.",
+    "No tomamos equipos con Face ID dañado ni equipos mojados.",
+    "El valor de toma ya contempla batería baja: no se descuenta por el estado de la batería. Impecable o con detalles leves tienen el mismo valor.",
+    "Si tiene alguna pieza rota o que no funciona, se descuenta el precio de su reparación según nuestra lista.",
+    "El canje se toma como parte de pago de un equipo de la tienda.",
+    "El valor final lo confirmamos al revisar el equipo en el local."
+  ],
+  "modelos": [
+    { "modelo": "iPhone 13", "valores": { "128 GB": 230, "256 GB": null, "512 GB": null } },
+    { "modelo": "iPhone 13 Pro", "valores": { "128 GB": 300, "256 GB": null, "512 GB": null, "1 TB": null } },
+    { "modelo": "iPhone 13 Pro Max", "valores": { "128 GB": 350, "256 GB": null, "512 GB": null, "1 TB": null } },
+    { "modelo": "iPhone 14", "valores": { "128 GB": 250, "256 GB": null, "512 GB": null } },
+    { "modelo": "iPhone 14 Plus", "valores": { "128 GB": null, "256 GB": null, "512 GB": null } },
+    { "modelo": "iPhone 14 Pro", "valores": { "128 GB": 380, "256 GB": null, "512 GB": null, "1 TB": null } },
+    { "modelo": "iPhone 14 Pro Max", "valores": { "128 GB": 400, "256 GB": null, "512 GB": null, "1 TB": null } },
+    { "modelo": "iPhone 15", "valores": { "128 GB": 330, "256 GB": null, "512 GB": null } },
+    { "modelo": "iPhone 15 Plus", "valores": { "128 GB": null, "256 GB": null, "512 GB": null } },
+    { "modelo": "iPhone 15 Pro", "valores": { "128 GB": 450, "256 GB": null, "512 GB": null, "1 TB": null } },
+    { "modelo": "iPhone 15 Pro Max", "valores": { "256 GB": 570, "512 GB": null, "1 TB": null } },
+    { "modelo": "iPhone 16e", "valores": { "128 GB": null, "256 GB": null, "512 GB": null } },
+    { "modelo": "iPhone 16", "valores": { "128 GB": 450, "256 GB": null, "512 GB": null } },
+    { "modelo": "iPhone 16 Plus", "valores": { "128 GB": null, "256 GB": null, "512 GB": null } },
+    { "modelo": "iPhone 16 Pro", "valores": { "128 GB": 590, "256 GB": null, "512 GB": null, "1 TB": null } },
+    { "modelo": "iPhone 16 Pro Max", "valores": { "256 GB": 680, "512 GB": null, "1 TB": null } },
+    { "modelo": "iPhone 17", "valores": { "256 GB": null, "512 GB": null } },
+    { "modelo": "iPhone Air", "valores": { "256 GB": null, "512 GB": null, "1 TB": null } },
+    { "modelo": "iPhone 17 Pro", "valores": { "256 GB": null, "512 GB": null, "1 TB": null } },
+    { "modelo": "iPhone 17 Pro Max", "valores": { "256 GB": null, "512 GB": null, "1 TB": null, "2 TB": null } }
+  ]
+}

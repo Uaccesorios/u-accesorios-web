@@ -1,0 +1,64 @@
+{
+  "accesorios": [
+    {
+      "nombre": "Funda de silicona",
+      "precio_ars": 15000,
+      "texto": "desde $ 15.000",
+      "ilustracion": "funda"
+    },
+    {
+      "nombre": "Vidrio templado",
+      "precio_ars": 12000,
+      "texto": "$ 12.000",
+      "ilustracion": "vidrio"
+    },
+    {
+      "nombre": "Hidrogel",
+      "precio_ars": 12000,
+      "texto": "$ 12.000",
+      "ilustracion": "hidrogel"
+    },
+    {
+      "nombre": "Cargador 20W",
+      "precio_ars": 30000,
+      "texto": "$ 30.000",
+      "ilustracion": "cargador"
+    },
+    {
+      "nombre": "Cargador MagSafe",
+      "precio_ars": 45000,
+      "texto": "$ 45.000",
+      "ilustracion": "magsafe"
+    },
+    {
+      "nombre": "Power bank 10.000 mAh",
+      "precio_ars": 30000,
+      "texto": "$ 30.000",
+      "ilustracion": "powerbank"
+    },
+    {
+      "nombre": "Power bank 20.000 mAh",
+      "precio_ars": 60000,
+      "texto": "$ 60.000",
+      "ilustracion": "powerbank"
+    },
+    {
+      "nombre": "Auriculares USB-C",
+      "precio_ars": 25000,
+      "texto": "$ 25.000",
+      "ilustracion": "auriculares-cable"
+    },
+    {
+      "nombre": "Auriculares Bluetooth",
+      "precio_ars": 25000,
+      "texto": "$ 25.000",
+      "ilustracion": "auriculares"
+    },
+    {
+      "nombre": "Memoria SD 64 GB",
+      "precio_ars": 30000,
+      "texto": "$ 30.000",
+      "ilustracion": "memoria"
+    }
+  ]
+}

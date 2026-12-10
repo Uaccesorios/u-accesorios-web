@@ -1,0 +1,65 @@
+---
+import LogoIcono from './LogoIcono.astro';
+import Icono from './Icono.astro';
+import { config, linkWhatsapp, mapaLink, horario, opiniones, direccionCorta } from '../lib/datos';
+const msj = config.whatsapp_mensajes;
+const navidad = Boolean((config as any).navidad?.activa);
+const tituloNavidad: string[] = (config as any).navidad?.titulo || [];
+---
+<section id="inicio" class="hero">
+  {navidad && <div class="nieve" aria-hidden="true"></div>}
+  <div class="contenedor hero-in">
+    <div class="hero-texto">
+      <span class="hero-etiqueta">Tienda de accesorios · Reparación de celulares</span>
+      <h1>{navidad && tituloNavidad.length === 2 ? (<><span class="titulo-normal">Todo para tu celular,<br /><span class="calco">en un solo lugar.</span></span><span class="titulo-navidad">{tituloNavidad[0]}<br /><span class="calco">{tituloNavidad[1]}</span></span></>) : (<>Todo para tu celular,<br /><span class="calco">en un solo lugar.</span></>)}</h1>
+      <p class="bajada">Fundas, vidrios templados, cargadores, auriculares y mucho más para tu celular. Y si se te rompió, también lo reparamos: te damos el presupuesto antes de empezar.</p>
+      <div class="hero-botones">
+        <a class="turno" href={linkWhatsapp(msj.turno_reparacion, 'reparaciones')} target="_blank" rel="noopener" data-evento="turno-reparacion"><Icono n="herramienta" size={20} ancho={2.2} />Sacar turno para reparación</a>
+        <a class="turno" href={linkWhatsapp(msj.turno_compra)} target="_blank" rel="noopener" data-evento="turno-compra"><Icono n="bolsa" size={20} ancho={2.2} />Sacar turno para comprar un equipo</a>
+      </div>
+      <div class="hero-botones">
+        <a class="btn-amarillo" href="#equipos">Ver equipos</a>
+        <a class="btn-blanco-borde" href="#reparaciones">Precios de reparación</a>
+      </div>
+      <div class="hero-tiles">
+        <a class="itile" href={mapaLink} target="_blank" rel="noopener">
+          <span class="itile-ic"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path d="M12 22s-7.5-6.6-7.5-12.2a7.5 7.5 0 0 1 15 0C19.5 15.4 12 22 12 22z" fill="#111111" /><circle class="pin-dot" cx="12" cy="9.8" r="2.8" fill="#ffd500" /></svg></span>
+          <span><span class="itile-sup">Dónde estamos</span><b>{direccionCorta}</b></span>
+        </a>
+        {opiniones.calificacion && opiniones.resenas.length > 0 && (
+          <a class="itile" href="#opiniones">
+            <span class="itile-ic itile-estrella" aria-hidden="true">★</span>
+            <span><span class="itile-sup">Opiniones en Google</span><b>{opiniones.calificacionTexto} de 5{opiniones.cantidad && ` · ${opiniones.cantidad} reseñas`}</b></span>
+          </a>
+        )}
+        <div class="itile">
+          <span class="itile-ic"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="#111111" /><path d="M12 12V7.2" stroke="#ffd500" stroke-width="2.2" stroke-linecap="round" /><path class="clk-hand" d="M12 12l3.6 2.2" stroke="#fff" stroke-width="2.2" stroke-linecap="round" /><circle cx="12" cy="12" r="1.4" fill="#ffd500" /></svg></span>
+          <span><span class="itile-sup">Horario</span><b>{horario.texto}</b></span>
+          <span class="estado" data-horario={JSON.stringify(horario.franjas)} aria-live="polite"><span class="live"></span><span class="estado-txt">Horario</span></span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-logo">
+      <div class="calco-logo">
+        {navidad && (
+          <svg class="gorro" viewBox="0 0 140 110" aria-hidden="true">
+            <g transform="translate(140 0) scale(-1 1)">
+            <path d="M18 86 C 30 40, 70 6, 112 18 C 126 22, 132 40, 124 58 C 118 46, 106 40, 96 46 C 92 64, 96 78, 104 88 Z" fill="#d62839" />
+            <path d="M40 60 C 60 34, 86 22, 108 24" stroke="#b01e2e" stroke-width="5" fill="none" stroke-linecap="round" opacity="0.6" />
+            <rect x="8" y="78" width="104" height="24" rx="12" fill="#fff" />
+            <circle cx="124" cy="62" r="13" fill="#fff" />
+            </g>
+          </svg>
+        )}
+        <div class="calco-logo-borde">
+          <div class="calco-logo-in">
+            <LogoIcono ancho={170} alto={240} trazo={5.5} grande class="hero-ecg" titulo="Logo de Ü Accesorios" />
+            <span class="calco-logo-txt"><span class="contorno">Ü</span> ACCESORIOS</span>
+          </div>
+        </div>
+        <span class="calco-marcas">iPhone · Samsung · Motorola</span>
+        {navidad && <span class="calco-fiestas" aria-hidden="true">¡Felices <b>fiestas!</b></span>}
+      </div>
+    </div>
+  </div>
+</section>

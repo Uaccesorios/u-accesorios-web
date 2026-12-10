@@ -1,0 +1,14 @@
+// Cloudflare Workers: configuración de publicación.
+// La web se arma con "npm run build" (queda en dist) y se publica con "npx wrangler deploy".
+{
+  "name": "u-accesorios-web",
+  "main": "worker/index.js",
+  "compatibility_date": "2026-11-01",
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    "run_worker_first": true
+  }
+  // Opcional: para guardar siempre el último dólar válido, crear un KV y vincularlo así:
+  // "kv_namespaces": [{ "binding": "DOLAR", "id": "ID-DEL-KV" }]
+}

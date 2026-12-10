@@ -1,0 +1,14 @@
+---
+import { config, linkWhatsapp } from '../lib/datos';
+---
+<section id="mayoristas" class="contenedor seccion seccion-pagos">
+  <div class="caja-pagos">
+    <h2>Formas de pago</h2>
+    <ul>{config.pagos.condiciones.map((c: string) => <li>{c}</li>)}</ul>
+  </div>
+  <div class="caja-mayoristas">
+    <h2>¿Tenés un local o sos técnico?</h2>
+    <p>Trabajamos con mayoristas: módulos, baterías y repuestos con lista especial. Pedinos la lista por WhatsApp y abrimos tu cuenta.</p>
+    <a class="btn-azul grande" href={linkWhatsapp(config.whatsapp_mensajes.mayorista, 'reparaciones')} target="_blank" rel="noopener" data-evento="mayorista">Pedir lista mayorista</a>
+  </div>
+</section>

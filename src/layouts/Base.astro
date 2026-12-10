@@ -1,0 +1,107 @@
+---
+import '@fontsource/archivo/latin-400.css';
+import '@fontsource/archivo/latin-600.css';
+import '@fontsource/archivo/latin-700.css';
+import '@fontsource/archivo/latin-800.css';
+import '@fontsource/archivo-black/latin-400.css';
+import '@fontsource/russo-one/latin-400.css';
+import '../styles/global.css';
+import '../styles/navidad.css';
+import archivoBlack from '@fontsource/archivo-black/files/archivo-black-latin-400-normal.woff2?url';
+import archivo400 from '@fontsource/archivo/files/archivo-latin-400-normal.woff2?url';
+import archivo700 from '@fontsource/archivo/files/archivo-latin-700-normal.woff2?url';
+import russo from '@fontsource/russo-one/files/russo-one-latin-400-normal.woff2?url';
+import { config, linkWhatsapp, telefonoIntl, instagram, horario } from '../lib/datos';
+
+const sitio = config.sitio;
+const navidad = (config as any).navidad;
+const navidadHasta = navidad?.activa ? navidad.hasta : undefined;
+const plausible = (config as any).analitica_plausible || '';
+const url = new URL(Astro.url.pathname, Astro.site ?? sitio.url).href;
+const og = new URL('/og.png', Astro.site ?? sitio.url).href;
+
+const ld = {
+  '@context': 'https://schema.org',
+  '@type': 'MobilePhoneStore',
+  '@id': url + '#local',
+  name: config.negocio.nombre,
+  description: sitio.descripcion,
+  url,
+  image: og,
+  logo: new URL('/favicon.svg', Astro.site ?? sitio.url).href,
+  address: {
+    '@type': 'PostalAddress',
+    streetAddress: config.negocio.direccion || undefined,
+    addressLocality: config.negocio.ciudad,
+    addressRegion: 'Santa Fe',
+    addressCountry: 'AR',
+  },
+  areaServed: config.negocio.ciudad,
+  openingHoursSpecification: horario.franjas.map((f) => ({
+    '@type': 'OpeningHoursSpecification',
+    dayOfWeek: f.dias.map((d) => ({ lun: 'Monday', mar: 'Tuesday', mie: 'Wednesday', jue: 'Thursday', vie: 'Friday', sab: 'Saturday', dom: 'Sunday' } as Record<string, string>)[d]),
+    opens: f.desde,
+    closes: f.hasta,
+  })),
+  hasMap: config.negocio.mapa || undefined,
+  paymentAccepted: 'Efectivo, Tarjeta de crédito',
+  currenciesAccepted: 'ARS, USD',
+  ...(telefonoIntl('ventas') ? { telephone: telefonoIntl('ventas') } : {}),
+  contactPoint: [
+    { linea: 'ventas' as const, tipo: 'sales' },
+    { linea: 'reparaciones' as const, tipo: 'technical support' },
+  ].filter((c) => telefonoIntl(c.linea)).map((c) => ({ '@type': 'ContactPoint', contactType: c.tipo, telephone: telefonoIntl(c.linea), url: linkWhatsapp('', c.linea), availableLanguage: 'es' })),
+  ...(instagram ? { sameAs: [`https://www.instagram.com/${instagram}/`] } : {}),
+  makesOffer: [
+    { '@type': 'Offer', itemOffered: { '@type': 'Product', name: 'Accesorios para celulares' } },
+  ],
+};
+---
+<!doctype html>
+<html lang="es-AR" data-navidad-hasta={navidadHasta}>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>{sitio.titulo}</title>
+  <meta name="description" content={sitio.descripcion} />
+  <link rel="canonical" href={url} />
+  {sitio.privado && <meta name="robots" content="noindex, nofollow" />}
+  <meta name="theme-color" content="#111111" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="es_AR" />
+  <meta property="og:site_name" content="Ü Accesorios" />
+  <meta property="og:title" content="Ü Accesorios · Accesorios para celulares" />
+  <meta property="og:description" content={sitio.descripcion} />
+  <meta property="og:url" content={url} />
+  <meta property="og:image" content={og} />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Ü Accesorios" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preload" href={archivoBlack} as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href={archivo400} as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href={archivo700} as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href={russo} as="font" type="font/woff2" crossorigin />
+  <script is:inline>
+    document.documentElement.classList.add('js');
+    try {
+      var nh = document.documentElement.getAttribute('data-navidad-hasta');
+      if (nh && Date.now() < new Date(nh + 'T00:00:00-03:00').getTime()) document.documentElement.classList.add('navidad');
+    } catch (e) {}
+    try {
+      if (localStorage.getItem('cc_intro') !== '1' && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        document.documentElement.classList.add('con-intro');
+      }
+    } catch (e) {}
+  </script>
+  <script type="application/ld+json" set:html={JSON.stringify(ld)} />
+  {plausible && <script defer data-domain={plausible} src="https://plausible.io/js/script.js"></script>}
+</head>
+<body>
+  <a class="saltar-contenido" href="#contenido">Saltar al contenido</a>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><clipPath id="caja-clip"><polygon points="60,92 90,62 190,62 190,147 160,177 60,177" /></clipPath></defs></svg>
+  <slot />
+</body>
+</html>

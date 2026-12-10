@@ -1,0 +1,128 @@
+/* ---------- Temporada navideña ----------
+   Todo depende de la clase "navidad" en <html>, que se pone sola mientras
+   config.json → navidad.activa sea true y no haya pasado la fecha "hasta". */
+:root {
+  --rojo-navidad: #d62839;
+  --verde-navidad: #1f8a4c;
+}
+
+.guirnalda, .nieve, .gorro, .calco-fiestas, .cinta-navidad { display: none; }
+
+/* Guirnalda de luces */
+.navidad .guirnalda { display: block; background: var(--azul); height: 26px; overflow: hidden; position: relative; }
+.guirnalda::before {
+  content: ''; position: absolute; left: 0; right: 0; top: -6px; height: 14px;
+  border-bottom: 2px solid #000000; border-radius: 0 0 50% 50% / 0 0 100% 100%;
+}
+.guirnalda-in { display: flex; justify-content: space-between; gap: 18px; padding: 0 10px; width: max-content; min-width: 100%; }
+.luz {
+  position: relative; width: 10px; height: 15px; margin-top: 7px; flex: none;
+  border-radius: 50% 50% 50% 50% / 40% 40% 60% 60%;
+}
+.luz::before { content: ''; position: absolute; left: 2px; top: -4px; width: 6px; height: 5px; border-radius: 2px; background: #5b6683; }
+.luz:nth-child(odd) { margin-top: 5px; }
+.luz-rojo { background: #ff4d5e; box-shadow: 0 0 10px 2px rgba(255, 77, 94, 0.7); }
+.luz-verde { background: #3ddc84; box-shadow: 0 0 10px 2px rgba(61, 220, 132, 0.65); }
+.luz-amarillo { background: var(--amarillo); box-shadow: 0 0 10px 2px rgba(255, 201, 40, 0.75); }
+.luz-celeste { background: #8fd3ff; box-shadow: 0 0 10px 2px rgba(143, 211, 255, 0.7); }
+
+/* Anuncios de la cinta */
+.navidad .cinta-navidad { display: inline-flex; }
+
+/* Nieve en el hero */
+.navidad .hero { position: relative; overflow: hidden; }
+.navidad .hero-in { position: relative; z-index: 1; }
+.navidad .nieve { display: block; position: absolute; inset: 0; pointer-events: none; z-index: 0; }
+.nieve::before, .nieve::after {
+  content: ''; position: absolute; inset: -240px 0 0 0;
+  background-image:
+    radial-gradient(circle at 20% 30%, rgba(255, 255, 255, 0.9) 0 2px, transparent 2.5px),
+    radial-gradient(circle at 70% 60%, rgba(255, 255, 255, 0.75) 0 1.5px, transparent 2px),
+    radial-gradient(circle at 45% 85%, rgba(255, 255, 255, 0.8) 0 2.5px, transparent 3px),
+    radial-gradient(circle at 90% 15%, rgba(255, 255, 255, 0.6) 0 1.5px, transparent 2px);
+  background-size: 240px 240px;
+}
+.nieve::after { background-size: 170px 170px; opacity: 0.55; }
+
+/* Gorro de Papá Noel sobre la calcomanía del logo */
+.navidad .gorro {
+  display: block; position: absolute; left: -44px; top: -56px; width: 140px; z-index: 2;
+  transform: rotate(-10deg); filter: drop-shadow(0 8px 10px rgba(0, 0, 0, 0.35));
+}
+/* Calcomanía "¡Felices fiestas!" */
+.navidad .calco-fiestas {
+  display: inline-block; position: absolute; right: -10px; bottom: -18px; z-index: 2;
+  background: var(--rojo-navidad); color: #fff; font-family: var(--f-titulo); font-size: 17px; line-height: 1;
+  padding: 11px 16px; border-radius: 999px; transform: rotate(-7deg);
+  box-shadow: 0 0 0 5px #fff, 0 12px 24px rgba(0, 0, 0, 0.35);
+}
+.calco-fiestas b { color: var(--amarillo); }
+@media (max-width: 720px) {
+  .navidad .gorro { width: 112px; left: -24px; top: -44px; }
+  .navidad .calco-fiestas { font-size: 15px; right: -4px; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .luz { animation: luzTitila 2.1s ease-in-out infinite; animation-delay: var(--d, 0s); }
+  .nieve::before { animation: nevar 14s linear infinite; }
+  .nieve::after { animation: nevar 22s linear infinite; }
+  .navidad .gorro { animation: gorro 4s ease-in-out infinite; transform-origin: 40% 90%; }
+}
+@keyframes luzTitila { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; box-shadow: none; } }
+@keyframes nevar { from { transform: translateY(0); } to { transform: translateY(240px); } }
+@keyframes gorro { 0%, 100% { transform: rotate(-10deg); } 50% { transform: rotate(-4deg); } }
+
+/* ---------- Navidad en toda la página ---------- */
+/* Título de fiestas en la portada (vuelve el de siempre cuando termina la temporada) */
+.titulo-navidad { display: none; }
+.navidad .titulo-normal { display: none; }
+.navidad .titulo-navidad { display: inline; }
+
+/* Cortina de luces arriba de cada sección y del pie */
+.navidad main > section.seccion, .navidad .pie { position: relative; }
+.navidad main > section.seccion::before, .navidad main > section.seccion::after, .navidad .pie::before, .navidad .pie::after {
+  content: ''; position: absolute; top: 14px; left: 50%; width: 100vw; height: 34px; transform: translateX(-50%);
+  background-repeat: repeat-x; background-position: center top; pointer-events: none;
+}
+.navidad .pie::before, .navidad .pie::after { top: -2px; }
+.navidad main > section.seccion::before, .navidad .pie::before { background-image: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22160%22 height=%2234%22 viewBox=%220 0 160 34%22%3E%3Cpath d=%22M0 6 Q40 30 80 6 Q120 30 160 6%22 fill=%22none%22 stroke=%22%232a3a63%22 stroke-width=%222%22/%3E%3Crect x=%2217.5%22 y=%2214%22 width=%225%22 height=%224%22 rx=%221%22 fill=%22%235b6683%22/%3E%3Cellipse cx=%2220%22 cy=%2223%22 rx=%224.2%22 ry=%226%22 fill=%22%23ff4d5e%22/%3E%3Crect x=%2257.5%22 y=%2214%22 width=%225%22 height=%224%22 rx=%221%22 fill=%22%235b6683%22/%3E%3Cellipse cx=%2260%22 cy=%2223%22 rx=%224.2%22 ry=%226%22 fill=%22%23ffc928%22/%3E%3Crect x=%22117.5%22 y=%2217%22 width=%225%22 height=%224%22 rx=%221%22 fill=%22%235b6683%22/%3E%3Cellipse cx=%22120%22 cy=%2226%22 rx=%224.2%22 ry=%226%22 fill=%22%23ff4d5e%22/%3E%3C/svg%3E"); }
+.navidad main > section.seccion::after, .navidad .pie::after { background-image: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22160%22 height=%2234%22 viewBox=%220 0 160 34%22%3E%3Crect x=%2237.5%22 y=%2217%22 width=%225%22 height=%224%22 rx=%221%22 fill=%22%235b6683%22/%3E%3Cellipse cx=%2240%22 cy=%2226%22 rx=%224.2%22 ry=%226%22 fill=%22%233ddc84%22/%3E%3Crect x=%2297.5%22 y=%2214%22 width=%225%22 height=%224%22 rx=%221%22 fill=%22%235b6683%22/%3E%3Cellipse cx=%22100%22 cy=%2223%22 rx=%224.2%22 ry=%226%22 fill=%22%238fd3ff%22/%3E%3Crect x=%22137.5%22 y=%2214%22 width=%225%22 height=%224%22 rx=%221%22 fill=%22%235b6683%22/%3E%3Cellipse cx=%22140%22 cy=%2223%22 rx=%224.2%22 ry=%226%22 fill=%22%233ddc84%22/%3E%3C/svg%3E"); }
+.navidad .pie-in { padding-top: 46px; }
+
+/* Acebo en los títulos de sección */
+.navidad .titulo-calco { position: relative; }
+.navidad .titulo-calco::after {
+  content: ''; position: absolute; right: -22px; top: -24px; width: 54px; height: 41px;
+  background: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 48%22%3E%3Cpath d=%22M30 30 C18 34 6 30 2 20 C8 22 10 16 8 12 C14 16 18 12 20 8 C22 16 28 22 30 30Z%22 fill=%22%231f8a4c%22 stroke=%22%23fff%22 stroke-width=%222.5%22/%3E%3Cpath d=%22M34 30 C46 34 58 30 62 20 C56 22 54 16 56 12 C50 16 46 12 44 8 C42 16 36 22 34 30Z%22 fill=%22%2326a35b%22 stroke=%22%23fff%22 stroke-width=%222.5%22/%3E%3Ccircle cx=%2226%22 cy=%2233%22 r=%226%22 fill=%22%23d62839%22 stroke=%22%23fff%22 stroke-width=%222%22/%3E%3Ccircle cx=%2238%22 cy=%2233%22 r=%226%22 fill=%22%23d62839%22 stroke=%22%23fff%22 stroke-width=%222%22/%3E%3Ccircle cx=%2232%22 cy=%2240%22 r=%226%22 fill=%22%23e63946%22 stroke=%22%23fff%22 stroke-width=%222%22/%3E%3C/svg%3E") no-repeat center / contain; transform: rotate(14deg);
+}
+
+/* Gorrito en el botón de WhatsApp */
+.navidad .wa::before {
+  content: ''; position: absolute; left: -12px; top: -26px; width: 58px; height: 46px;
+  background: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 140 110%22%3E%3Cg transform=%22translate%28140 0%29 scale%28-1 1%29%22%3E%3Cpath d=%22M18 86 C 30 40%2C 70 6%2C 112 18 C 126 22%2C 132 40%2C 124 58 C 118 46%2C 106 40%2C 96 46 C 92 64%2C 96 78%2C 104 88 Z%22 fill=%22%23d62839%22/%3E%3Crect x=%228%22 y=%2278%22 width=%22104%22 height=%2224%22 rx=%2212%22 fill=%22%23fff%22/%3E%3Ccircle cx=%22124%22 cy=%2262%22 r=%2213%22 fill=%22%23fff%22/%3E%3C/g%3E%3C/svg%3E") no-repeat center / contain; transform: rotate(-16deg); pointer-events: none;
+}
+
+/* Nieve suave en toda la página */
+.nieve-pagina { display: none; }
+.navidad .nieve-pagina { display: block; position: fixed; inset: 0; z-index: 30; pointer-events: none; overflow: hidden; }
+.nieve-pagina::before, .nieve-pagina::after {
+  content: ''; position: absolute; left: 0; right: 0; top: -300px; bottom: 0;
+  background-image:
+    radial-gradient(circle at 15% 20%, #fff 0 2px, transparent 2.6px),
+    radial-gradient(circle at 60% 45%, #b8c7ea 0 2px, transparent 2.6px),
+    radial-gradient(circle at 85% 80%, #fff 0 1.6px, transparent 2.2px),
+    radial-gradient(circle at 35% 75%, #c6d3f0 0 1.6px, transparent 2.2px);
+  background-size: 300px 300px; opacity: 0.8;
+}
+.nieve-pagina::after { background-size: 210px 210px; opacity: 0.55; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .navidad main > section.seccion::before, .navidad .pie::before { animation: tira 2.4s ease-in-out infinite; }
+  .navidad main > section.seccion::after, .navidad .pie::after { animation: tira 2.4s 1.2s ease-in-out infinite; }
+  .nieve-pagina::before { animation: nevarPagina 18s linear infinite; }
+  .nieve-pagina::after { animation: nevarPagina 28s linear infinite; }
+}
+@media (prefers-reduced-motion: reduce) { .nieve-pagina { display: none !important; } }
+@keyframes tira { 0%, 100% { opacity: 1; } 50% { opacity: 0.45; } }
+@keyframes nevarPagina { from { transform: translateY(0); } to { transform: translateY(300px); } }
+.navidad .nieve { display: none; } /* la nieve de toda la página ya cubre la portada */

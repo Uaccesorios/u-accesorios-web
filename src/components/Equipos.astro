@@ -1,0 +1,25 @@
+---
+import TarjetaEquipo from './TarjetaEquipo.astro';
+import TituloCalco from './TituloCalco.astro';
+import { equipos, pestanas, dolarTexto, dolar } from '../lib/datos';
+---
+<section id="equipos" class="contenedor seccion seccion-equipos" aria-labelledby="t-equipos">
+  <div class="seccion-cabecera">
+    <div>
+      <TituloCalco id="t-equipos">Equipos</TituloCalco>
+      <p class="seccion-bajada">Consultá colores, capacidad de batería y stock del día antes de venir.</p>
+      <span class="chip-dolar" data-dolar-base={dolar.valor}><span class="chip-dolar-ic" aria-hidden="true">$</span><span data-dolar-etiqueta>{dolarTexto.etiqueta}</span>: <b>$ <span data-dolar-valor>{dolarTexto.valor}</span></b> · <span data-dolar-fecha>{dolarTexto.fecha}</span></span>
+    </div>
+    <div role="tablist" aria-label="Tipo de equipo" class="pestanas">
+      {pestanas.map((p, i) => (
+        <button type="button" role="tab" id={`tab-${p.id}`} aria-controls={`panel-${p.id}`} aria-selected={i === 0 ? 'true' : 'false'} tabindex={i === 0 ? 0 : -1}>{p.nombre}</button>
+      ))}
+    </div>
+  </div>
+  {pestanas.map((p, i) => (
+    <div role="tabpanel" id={`panel-${p.id}`} aria-labelledby={`tab-${p.id}`} class="grilla-equipos" hidden={i !== 0}>
+      {equipos.filter((e) => e.grupo === p.id).map((e, j) => <TarjetaEquipo e={e} prioridad={i === 0 && j < 2} />)}
+    </div>
+  ))}
+  <p class="nota">iPhone y iPad: precio en dólares; si pagás en pesos tomamos el dólar blue de Rosario (venta) del momento de la compra. Dólares cara grande y en perfecto estado. Android: precio en pesos, contado. En los iPhone usados premium te indicamos la batería de cada equipo. Pagos con tarjeta: +35%.</p>
+</section>

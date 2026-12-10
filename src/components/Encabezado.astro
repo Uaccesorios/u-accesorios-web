@@ -1,0 +1,33 @@
+---
+import LogoIcono from './LogoIcono.astro';
+import Icono from './Icono.astro';
+const menu = [
+  { href: '#equipos', n: 'celular', t: 'Equipos' },
+  { href: '#comparar', n: 'barras', t: 'Comparar' },
+  { href: '#canje', n: 'canje', t: 'Plan canje' },
+  { href: '#reparaciones', n: 'herramienta', t: 'Reparaciones' },
+  { href: '#accesorios', n: 'carga', t: 'Accesorios' },
+  { href: '#mayoristas', n: 'local', t: 'Mayoristas' },
+  { href: '#local', n: 'pin', t: 'El local' },
+];
+---
+<header class="encabezado">
+  <div class="contenedor encabezado-in">
+    <div class="barra-marca">
+      <a href="#inicio" class="marca-link" aria-label="Ü Accesorios, ir al inicio">
+        <span class="marca-icono"><LogoIcono /></span>
+        <span class="marca-texto"><span class="amarillo">Ü</span> ACCESORIOS</span>
+      </a>
+      <button type="button" class="btn-menu" aria-expanded="false" aria-controls="menu-principal">
+        <span class="abrir"><Icono n="menu" size={22} ancho={2.4} /></span>
+        <span class="cerrar"><Icono n="cerrar" size={22} ancho={2.4} /></span>
+        <span class="txt">Menú</span>
+      </button>
+    </div>
+    <nav id="menu-principal" class="menu" aria-label="Secciones">
+      {menu.map((m) => (
+        <a class="navp" href={m.href}><span class="navi"><Icono n={m.n} size={17} stroke="#111111" ancho={2.2} /></span>{m.t}</a>
+      ))}
+    </nav>
+  </div>
+</header>

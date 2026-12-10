@@ -1,0 +1,1136 @@
+{
+  "_nota": "Lista completa de reparaciones al público (de la lista QR existente). precio en pesos; 0 o null = consultar.",
+  "servicios": [
+    "Módulo (pantalla)",
+    "Glass (vidrio de pantalla)",
+    "Batería",
+    "Tapa trasera",
+    "Cámara trasera",
+    "Cámara selfie",
+    "Vidrio de cámara",
+    "Flex de carga",
+    "Flex de encendido",
+    "Flex de volumen",
+    "Flex de proximidad",
+    "Parlante altavoz",
+    "Parlante auricular"
+  ],
+  "descripciones": {
+    "Módulo (pantalla)": "Transplantamos la memoria EEPROM de tu pantalla original al módulo nuevo, así tu iPhone conserva la configuración original de la pantalla (True Tone) y queda tal cual estaba.",
+    "Batería": "Hacemos el transplante del flex original de tu batería a una batería nueva, así el iPhone la sigue reconociendo como propia y vuelve a mostrar la condición de la batería.",
+    "Cámara trasera": "Copiamos los datos de tu cámara original y los pasamos a la cámara nueva, así el iPhone la reconoce como propia y funciona como la de fábrica."
+  },
+  "nota_pie": "Precios con repuesto y mano de obra incluidos. Pagos con tarjeta: +35%. Pueden variar según la disponibilidad del repuesto; el presupuesto final te lo damos en el local.",
+  "items": [
+    {
+      "modelo": "iPhone X",
+      "servicio": "Módulo (pantalla)",
+      "precio_ars": 127000
+    },
+    {
+      "modelo": "iPhone Xr",
+      "servicio": "Módulo (pantalla)",
+      "precio_ars": 107000
+    },
+    {
+      "modelo": "iPhone Xs",
+      "servicio": "Módulo (pantalla)",
+      "precio_ars": 121000
+    },
+    {
+      "modelo": "iPhone Xs Max",
+      "servicio": "Módulo (pantalla)",
+      "precio_ars": 141000
+    },
+    {
+      "modelo": "iPhone 11",
+      "servicio": "Módulo (pantalla)",
+      "precio_ars": 120000
+    },
+    {
+      "modelo": "iPhone 11 Pro",
+      "servicio": "Módulo (pantalla)",
+      "precio_ars": 149000
+    },
+    {
+      "modelo": "iPhone 11 Pro Max",
+      "servicio": "Módulo (pantalla)",
+      "precio_ars": 167000
+    },
+    {
+      "modelo": "iPhone 12",
+      "servicio": "Módulo (pantalla)",
+      "precio_ars": 167000
+    },
+    {
+      "modelo": "iPhone 12 Pro",
+      "servicio": "Módulo (pantalla)",
+      "precio_ars": 167000
+    },
+    {
+      "modelo": "iPhone 12 Pro Max",
+      "servicio": "Módulo (pantalla)",
+      "precio_ars": 216000
+    },
+    {
+      "modelo": "iPhone 13",
+      "servicio": "Módulo (pantalla)",
+      "precio_ars": 222000
+    },
+    {
+      "modelo": "iPhone 13 Pro",
+      "servicio": "Módulo (pantalla)",
+      "precio_ars": 250000
+    },
+    {
+      "modelo": "iPhone 13 Pro Max",
+      "servicio": "Módulo (pantalla)",
+      "precio_ars": 298000
+    },
+    {
+      "modelo": "iPhone 14",
+      "servicio": "Módulo (pantalla)",
+      "precio_ars": 239000
+    },
+    {
+      "modelo": "iPhone 14 Pro",
+      "servicio": "Módulo (pantalla)",
+      "precio_ars": 340000
+    },
+    {
+      "modelo": "iPhone 14 Pro Max",
+      "servicio": "Módulo (pantalla)",
+      "precio_ars": 396000
+    },
+    {
+      "modelo": "iPhone 15",
+      "servicio": "Módulo (pantalla)",
+      "precio_ars": 306000
+    },
+    {
+      "modelo": "iPhone 15 Pro",
+      "servicio": "Módulo (pantalla)",
+      "precio_ars": 370000
+    },
+    {
+      "modelo": "iPhone 15 Pro Max",
+      "servicio": "Módulo (pantalla)",
+      "precio_ars": 462000
+    },
+    {
+      "modelo": "iPhone X",
+      "servicio": "Glass (vidrio de pantalla)",
+      "precio_ars": 64000
+    },
+    {
+      "modelo": "iPhone Xr",
+      "servicio": "Glass (vidrio de pantalla)",
+      "precio_ars": 53000
+    },
+    {
+      "modelo": "iPhone Xs",
+      "servicio": "Glass (vidrio de pantalla)",
+      "precio_ars": 60000
+    },
+    {
+      "modelo": "iPhone Xs Max Oled",
+      "servicio": "Glass (vidrio de pantalla)",
+      "precio_ars": 70000
+    },
+    {
+      "modelo": "iPhone 11",
+      "servicio": "Glass (vidrio de pantalla)",
+      "precio_ars": 60000
+    },
+    {
+      "modelo": "iPhone 11 Pro",
+      "servicio": "Glass (vidrio de pantalla)",
+      "precio_ars": 74000
+    },
+    {
+      "modelo": "iPhone 11 Pro Max",
+      "servicio": "Glass (vidrio de pantalla)",
+      "precio_ars": 83000
+    },
+    {
+      "modelo": "iPhone 12",
+      "servicio": "Glass (vidrio de pantalla)",
+      "precio_ars": 83000
+    },
+    {
+      "modelo": "iPhone 12 Pro",
+      "servicio": "Glass (vidrio de pantalla)",
+      "precio_ars": 83000
+    },
+    {
+      "modelo": "iPhone 12 Pro Max",
+      "servicio": "Glass (vidrio de pantalla)",
+      "precio_ars": 108000
+    },
+    {
+      "modelo": "iPhone 13",
+      "servicio": "Glass (vidrio de pantalla)",
+      "precio_ars": 111000
+    },
+    {
+      "modelo": "iPhone 13 Pro",
+      "servicio": "Glass (vidrio de pantalla)",
+      "precio_ars": 125000
+    },
+    {
+      "modelo": "iPhone 13 Pro Max",
+      "servicio": "Glass (vidrio de pantalla)",
+      "precio_ars": 149000
+    },
+    {
+      "modelo": "iPhone 14",
+      "servicio": "Glass (vidrio de pantalla)",
+      "precio_ars": 119000
+    },
+    {
+      "modelo": "iPhone 14 Pro",
+      "servicio": "Glass (vidrio de pantalla)",
+      "precio_ars": 170000
+    },
+    {
+      "modelo": "iPhone 14 Pro Max",
+      "servicio": "Glass (vidrio de pantalla)",
+      "precio_ars": 198000
+    },
+    {
+      "modelo": "iPhone 15",
+      "servicio": "Glass (vidrio de pantalla)",
+      "precio_ars": 153000
+    },
+    {
+      "modelo": "iPhone 15 Pro",
+      "servicio": "Glass (vidrio de pantalla)",
+      "precio_ars": 185000
+    },
+    {
+      "modelo": "iPhone 15 Pro Max",
+      "servicio": "Glass (vidrio de pantalla)",
+      "precio_ars": 231000
+    },
+    {
+      "modelo": "iPhone 6 Plus",
+      "servicio": "Batería",
+      "precio_ars": 50000
+    },
+    {
+      "modelo": "iPhone 6s",
+      "servicio": "Batería",
+      "precio_ars": 50000
+    },
+    {
+      "modelo": "iPhone 6s Plus",
+      "servicio": "Batería",
+      "precio_ars": 50000
+    },
+    {
+      "modelo": "iPhone 7",
+      "servicio": "Batería",
+      "precio_ars": 50000
+    },
+    {
+      "modelo": "iPhone 7 Plus",
+      "servicio": "Batería",
+      "precio_ars": 50000
+    },
+    {
+      "modelo": "iPhone 8",
+      "servicio": "Batería",
+      "precio_ars": 50000
+    },
+    {
+      "modelo": "iPhone 8 Plus",
+      "servicio": "Batería",
+      "precio_ars": 50000
+    },
+    {
+      "modelo": "iPhone X",
+      "servicio": "Batería",
+      "precio_ars": 69000
+    },
+    {
+      "modelo": "iPhone Xr",
+      "servicio": "Batería",
+      "precio_ars": 96000
+    },
+    {
+      "modelo": "iPhone Xs",
+      "servicio": "Batería",
+      "precio_ars": 99000
+    },
+    {
+      "modelo": "iPhone Xs Max Oled",
+      "servicio": "Batería",
+      "precio_ars": 102000
+    },
+    {
+      "modelo": "iPhone 11",
+      "servicio": "Batería",
+      "precio_ars": 90000
+    },
+    {
+      "modelo": "iPhone 11 Pro",
+      "servicio": "Batería",
+      "precio_ars": 103000
+    },
+    {
+      "modelo": "iPhone 11 Pro Max",
+      "servicio": "Batería",
+      "precio_ars": 125000
+    },
+    {
+      "modelo": "iPhone 12",
+      "servicio": "Batería",
+      "precio_ars": 110000
+    },
+    {
+      "modelo": "iPhone 12 Pro",
+      "servicio": "Batería",
+      "precio_ars": 110000
+    },
+    {
+      "modelo": "iPhone 12 Pro Max",
+      "servicio": "Batería",
+      "precio_ars": 134000
+    },
+    {
+      "modelo": "iPhone 13",
+      "servicio": "Batería",
+      "precio_ars": 110000
+    },
+    {
+      "modelo": "iPhone 13 Pro",
+      "servicio": "Batería",
+      "precio_ars": 127000
+    },
+    {
+      "modelo": "iPhone 13 Pro Max",
+      "servicio": "Batería",
+      "precio_ars": 132000
+    },
+    {
+      "modelo": "iPhone 14",
+      "servicio": "Batería",
+      "precio_ars": 130000
+    },
+    {
+      "modelo": "iPhone 14 Pro",
+      "servicio": "Batería",
+      "precio_ars": 140000
+    },
+    {
+      "modelo": "iPhone 14 Pro Max",
+      "servicio": "Batería",
+      "precio_ars": 150000
+    },
+    {
+      "modelo": "iPhone 15",
+      "servicio": "Batería",
+      "precio_ars": 15000
+    },
+    {
+      "modelo": "iPhone 15 Pro",
+      "servicio": "Batería",
+      "precio_ars": 170000
+    },
+    {
+      "modelo": "iPhone 15 Pro Max",
+      "servicio": "Batería",
+      "precio_ars": 190000
+    },
+    {
+      "modelo": "iPhone X",
+      "servicio": "Tapa trasera",
+      "precio_ars": 86000
+    },
+    {
+      "modelo": "iPhone Xr",
+      "servicio": "Tapa trasera",
+      "precio_ars": 81000
+    },
+    {
+      "modelo": "iPhone Xs",
+      "servicio": "Tapa trasera",
+      "precio_ars": 86000
+    },
+    {
+      "modelo": "iPhone Xs Max Oled",
+      "servicio": "Tapa trasera",
+      "precio_ars": 86000
+    },
+    {
+      "modelo": "iPhone 11",
+      "servicio": "Tapa trasera",
+      "precio_ars": 90000
+    },
+    {
+      "modelo": "iPhone 11 Pro",
+      "servicio": "Tapa trasera",
+      "precio_ars": 101000
+    },
+    {
+      "modelo": "iPhone 11 Pro Max",
+      "servicio": "Tapa trasera",
+      "precio_ars": 101000
+    },
+    {
+      "modelo": "iPhone 12",
+      "servicio": "Tapa trasera",
+      "precio_ars": 90000
+    },
+    {
+      "modelo": "iPhone 12 Pro",
+      "servicio": "Tapa trasera",
+      "precio_ars": 90000
+    },
+    {
+      "modelo": "iPhone 12 Pro Max",
+      "servicio": "Tapa trasera",
+      "precio_ars": 119000
+    },
+    {
+      "modelo": "iPhone 13",
+      "servicio": "Tapa trasera",
+      "precio_ars": 110000
+    },
+    {
+      "modelo": "iPhone 13 Pro",
+      "servicio": "Tapa trasera",
+      "precio_ars": 126000
+    },
+    {
+      "modelo": "iPhone 13 Pro Max",
+      "servicio": "Tapa trasera",
+      "precio_ars": 126000
+    },
+    {
+      "modelo": "iPhone 14",
+      "servicio": "Tapa trasera",
+      "precio_ars": 119000
+    },
+    {
+      "modelo": "iPhone 14 Pro",
+      "servicio": "Tapa trasera",
+      "precio_ars": 144000
+    },
+    {
+      "modelo": "iPhone 14 Pro Max",
+      "servicio": "Tapa trasera",
+      "precio_ars": 144000
+    },
+    {
+      "modelo": "iPhone 15",
+      "servicio": "Tapa trasera",
+      "precio_ars": 157000
+    },
+    {
+      "modelo": "iPhone 15 Pro",
+      "servicio": "Tapa trasera",
+      "precio_ars": 160000
+    },
+    {
+      "modelo": "iPhone 15 Pro Max",
+      "servicio": "Tapa trasera",
+      "precio_ars": 168000
+    },
+    {
+      "modelo": "iPhone X",
+      "servicio": "Cámara trasera",
+      "precio_ars": 64000
+    },
+    {
+      "modelo": "iPhone Xr",
+      "servicio": "Cámara trasera",
+      "precio_ars": 124000
+    },
+    {
+      "modelo": "iPhone Xs",
+      "servicio": "Cámara trasera",
+      "precio_ars": 138000
+    },
+    {
+      "modelo": "iPhone Xs Max Oled",
+      "servicio": "Cámara trasera",
+      "precio_ars": 138000
+    },
+    {
+      "modelo": "iPhone 11",
+      "servicio": "Cámara trasera",
+      "precio_ars": 124000
+    },
+    {
+      "modelo": "iPhone 11 Pro",
+      "servicio": "Cámara trasera",
+      "precio_ars": 195000
+    },
+    {
+      "modelo": "iPhone 11 Pro Max",
+      "servicio": "Cámara trasera",
+      "precio_ars": 195000
+    },
+    {
+      "modelo": "iPhone 12",
+      "servicio": "Cámara trasera",
+      "precio_ars": 190000
+    },
+    {
+      "modelo": "iPhone 12 Pro",
+      "servicio": "Cámara trasera",
+      "precio_ars": 190000
+    },
+    {
+      "modelo": "iPhone 12 Pro Max",
+      "servicio": "Cámara trasera",
+      "precio_ars": 256000
+    },
+    {
+      "modelo": "iPhone 13",
+      "servicio": "Cámara trasera",
+      "precio_ars": 206000
+    },
+    {
+      "modelo": "iPhone 13 Pro",
+      "servicio": "Cámara trasera",
+      "precio_ars": 256000
+    },
+    {
+      "modelo": "iPhone 13 Pro Max",
+      "servicio": "Cámara trasera",
+      "precio_ars": 256000
+    },
+    {
+      "modelo": "iPhone 14",
+      "servicio": "Cámara trasera",
+      "precio_ars": 212000
+    },
+    {
+      "modelo": "iPhone 14 Pro",
+      "servicio": "Cámara trasera",
+      "precio_ars": 267000
+    },
+    {
+      "modelo": "iPhone 14 Pro Max",
+      "servicio": "Cámara trasera",
+      "precio_ars": 267000
+    },
+    {
+      "modelo": "iPhone 15",
+      "servicio": "Cámara trasera",
+      "precio_ars": 305000
+    },
+    {
+      "modelo": "iPhone 15 Pro",
+      "servicio": "Cámara trasera",
+      "precio_ars": 305000
+    },
+    {
+      "modelo": "iPhone 15 Pro Max",
+      "servicio": "Cámara trasera",
+      "precio_ars": 305000
+    },
+    {
+      "modelo": "iPhone 14 Pro",
+      "servicio": "Flex de proximidad",
+      "precio_ars": 80000
+    },
+    {
+      "modelo": "iPhone 14 Pro Max",
+      "servicio": "Flex de proximidad",
+      "precio_ars": 90000
+    },
+    {
+      "modelo": "iPhone 15 Pro",
+      "servicio": "Flex de proximidad",
+      "precio_ars": 80000
+    },
+    {
+      "modelo": "iPhone 15 Pro Max",
+      "servicio": "Flex de proximidad",
+      "precio_ars": 90000
+    },
+    {
+      "modelo": "iPhone 16 Pro",
+      "servicio": "Flex de proximidad",
+      "precio_ars": 90000
+    },
+    {
+      "modelo": "iPhone 16 Pro Max",
+      "servicio": "Flex de proximidad",
+      "precio_ars": 110000
+    },
+    {
+      "modelo": "iPhone 11",
+      "servicio": "Flex de carga",
+      "precio_ars": 60000
+    },
+    {
+      "modelo": "iPhone 11 Pro",
+      "servicio": "Flex de carga",
+      "precio_ars": 80000
+    },
+    {
+      "modelo": "iPhone 11 Pro Max",
+      "servicio": "Flex de carga",
+      "precio_ars": 85000
+    },
+    {
+      "modelo": "iPhone 12",
+      "servicio": "Flex de carga",
+      "precio_ars": 80000
+    },
+    {
+      "modelo": "iPhone 12 Pro Max",
+      "servicio": "Flex de carga",
+      "precio_ars": 80000
+    },
+    {
+      "modelo": "iPhone 13",
+      "servicio": "Flex de carga",
+      "precio_ars": 80000
+    },
+    {
+      "modelo": "iPhone 13 Pro",
+      "servicio": "Flex de carga",
+      "precio_ars": 80000
+    },
+    {
+      "modelo": "iPhone 13 Pro Max",
+      "servicio": "Flex de carga",
+      "precio_ars": 90000
+    },
+    {
+      "modelo": "iPhone 14",
+      "servicio": "Flex de carga",
+      "precio_ars": 90000
+    },
+    {
+      "modelo": "iPhone 14 Pro",
+      "servicio": "Flex de carga",
+      "precio_ars": 130000
+    },
+    {
+      "modelo": "iPhone 14 Pro Max",
+      "servicio": "Flex de carga",
+      "precio_ars": 140000
+    },
+    {
+      "modelo": "iPhone 15",
+      "servicio": "Flex de carga",
+      "precio_ars": 130000
+    },
+    {
+      "modelo": "iPhone 15 Pro",
+      "servicio": "Flex de carga",
+      "precio_ars": 140000
+    },
+    {
+      "modelo": "iPhone 15 Pro Max",
+      "servicio": "Flex de carga",
+      "precio_ars": 150000
+    },
+    {
+      "modelo": "iPhone 13",
+      "servicio": "Flex de encendido",
+      "precio_ars": 70000
+    },
+    {
+      "modelo": "iPhone 13 Pro",
+      "servicio": "Flex de encendido",
+      "precio_ars": 80000
+    },
+    {
+      "modelo": "iPhone 13 Pro Max",
+      "servicio": "Flex de encendido",
+      "precio_ars": 90000
+    },
+    {
+      "modelo": "iPhone 14",
+      "servicio": "Flex de encendido",
+      "precio_ars": 70000
+    },
+    {
+      "modelo": "iPhone 14 Pro",
+      "servicio": "Flex de encendido",
+      "precio_ars": 80000
+    },
+    {
+      "modelo": "iPhone 14 Pro Max",
+      "servicio": "Flex de encendido",
+      "precio_ars": 90000
+    },
+    {
+      "modelo": "iPhone 15",
+      "servicio": "Flex de encendido",
+      "precio_ars": 80000
+    },
+    {
+      "modelo": "iPhone 15 Pro",
+      "servicio": "Flex de encendido",
+      "precio_ars": 110000
+    },
+    {
+      "modelo": "iPhone 15 Pro Max",
+      "servicio": "Flex de encendido",
+      "precio_ars": 120000
+    },
+    {
+      "modelo": "iPhone X",
+      "servicio": "Vidrio de cámara",
+      "precio_ars": 45000
+    },
+    {
+      "modelo": "iPhone Xr",
+      "servicio": "Vidrio de cámara",
+      "precio_ars": 45000
+    },
+    {
+      "modelo": "iPhone Xs",
+      "servicio": "Vidrio de cámara",
+      "precio_ars": 45000
+    },
+    {
+      "modelo": "iPhone Xs Max Oled",
+      "servicio": "Vidrio de cámara",
+      "precio_ars": 45000
+    },
+    {
+      "modelo": "iPhone 11",
+      "servicio": "Vidrio de cámara",
+      "precio_ars": 45000
+    },
+    {
+      "modelo": "iPhone 11 Pro",
+      "servicio": "Vidrio de cámara",
+      "precio_ars": 45000
+    },
+    {
+      "modelo": "iPhone 11 Pro Max",
+      "servicio": "Vidrio de cámara",
+      "precio_ars": 45000
+    },
+    {
+      "modelo": "iPhone 12",
+      "servicio": "Vidrio de cámara",
+      "precio_ars": 45000
+    },
+    {
+      "modelo": "iPhone 12 Pro Max",
+      "servicio": "Vidrio de cámara",
+      "precio_ars": 45000
+    },
+    {
+      "modelo": "iPhone 13",
+      "servicio": "Vidrio de cámara",
+      "precio_ars": 45000
+    },
+    {
+      "modelo": "iPhone 13 Pro",
+      "servicio": "Vidrio de cámara",
+      "precio_ars": 45000
+    },
+    {
+      "modelo": "iPhone 13 Pro Max",
+      "servicio": "Vidrio de cámara",
+      "precio_ars": 45000
+    },
+    {
+      "modelo": "iPhone 14",
+      "servicio": "Vidrio de cámara",
+      "precio_ars": 45000
+    },
+    {
+      "modelo": "iPhone 14 Pro",
+      "servicio": "Vidrio de cámara",
+      "precio_ars": 45000
+    },
+    {
+      "modelo": "iPhone 14 Pro Max",
+      "servicio": "Vidrio de cámara",
+      "precio_ars": 45000
+    },
+    {
+      "modelo": "iPhone 15",
+      "servicio": "Vidrio de cámara",
+      "precio_ars": 45000
+    },
+    {
+      "modelo": "iPhone 15 Pro",
+      "servicio": "Vidrio de cámara",
+      "precio_ars": 45000
+    },
+    {
+      "modelo": "iPhone 15 Pro Max",
+      "servicio": "Vidrio de cámara",
+      "precio_ars": 45000
+    },
+    {
+      "modelo": "iPhone 6",
+      "servicio": "Parlante altavoz",
+      "precio_ars": 45000
+    },
+    {
+      "modelo": "iPhone 6 Plus",
+      "servicio": "Parlante altavoz",
+      "precio_ars": 45000
+    },
+    {
+      "modelo": "iPhone 6s",
+      "servicio": "Parlante altavoz",
+      "precio_ars": 45000
+    },
+    {
+      "modelo": "iPhone 6s Plus",
+      "servicio": "Parlante altavoz",
+      "precio_ars": 45000
+    },
+    {
+      "modelo": "iPhone 7",
+      "servicio": "Parlante altavoz",
+      "precio_ars": 45000
+    },
+    {
+      "modelo": "iPhone 7 Plus",
+      "servicio": "Parlante altavoz",
+      "precio_ars": 45000
+    },
+    {
+      "modelo": "iPhone 8",
+      "servicio": "Parlante altavoz",
+      "precio_ars": 45000
+    },
+    {
+      "modelo": "iPhone 8 Plus",
+      "servicio": "Parlante altavoz",
+      "precio_ars": 45000
+    },
+    {
+      "modelo": "iPhone X",
+      "servicio": "Parlante altavoz",
+      "precio_ars": 45000
+    },
+    {
+      "modelo": "iPhone Xr",
+      "servicio": "Parlante altavoz",
+      "precio_ars": 45000
+    },
+    {
+      "modelo": "iPhone Xs",
+      "servicio": "Parlante altavoz",
+      "precio_ars": 45000
+    },
+    {
+      "modelo": "iPhone Xs Max Oled",
+      "servicio": "Parlante altavoz",
+      "precio_ars": 45000
+    },
+    {
+      "modelo": "iPhone 11",
+      "servicio": "Parlante altavoz",
+      "precio_ars": 45000
+    },
+    {
+      "modelo": "iPhone 11 Pro",
+      "servicio": "Parlante altavoz",
+      "precio_ars": 45000
+    },
+    {
+      "modelo": "iPhone 11 Pro Max",
+      "servicio": "Parlante altavoz",
+      "precio_ars": 45000
+    },
+    {
+      "modelo": "iPhone 12",
+      "servicio": "Parlante altavoz",
+      "precio_ars": 45000
+    },
+    {
+      "modelo": "iPhone 12 Pro Max",
+      "servicio": "Parlante altavoz",
+      "precio_ars": 45000
+    },
+    {
+      "modelo": "iPhone 13",
+      "servicio": "Parlante altavoz",
+      "precio_ars": 50000
+    },
+    {
+      "modelo": "iPhone 13 Pro",
+      "servicio": "Parlante altavoz",
+      "precio_ars": 60000
+    },
+    {
+      "modelo": "iPhone 13 Pro Max",
+      "servicio": "Parlante altavoz",
+      "precio_ars": 70000
+    },
+    {
+      "modelo": "iPhone 14",
+      "servicio": "Parlante altavoz",
+      "precio_ars": 60000
+    },
+    {
+      "modelo": "iPhone 14 Pro",
+      "servicio": "Parlante altavoz",
+      "precio_ars": 70000
+    },
+    {
+      "modelo": "iPhone 14 Pro Max",
+      "servicio": "Parlante altavoz",
+      "precio_ars": 70000
+    },
+    {
+      "modelo": "iPhone 11",
+      "servicio": "Parlante auricular",
+      "precio_ars": 35000
+    },
+    {
+      "modelo": "iPhone 11 Pro",
+      "servicio": "Parlante auricular",
+      "precio_ars": 35000
+    },
+    {
+      "modelo": "iPhone 11 Pro Max",
+      "servicio": "Parlante auricular",
+      "precio_ars": 35000
+    },
+    {
+      "modelo": "iPhone 12",
+      "servicio": "Parlante auricular",
+      "precio_ars": 55000
+    },
+    {
+      "modelo": "iPhone 12 Pro Max",
+      "servicio": "Parlante auricular",
+      "precio_ars": 55000
+    },
+    {
+      "modelo": "iPhone 13",
+      "servicio": "Parlante auricular",
+      "precio_ars": 55000
+    },
+    {
+      "modelo": "iPhone 13 Pro",
+      "servicio": "Parlante auricular",
+      "precio_ars": 60000
+    },
+    {
+      "modelo": "iPhone 13 Pro Max",
+      "servicio": "Parlante auricular",
+      "precio_ars": 60000
+    },
+    {
+      "modelo": "iPhone 14",
+      "servicio": "Parlante auricular",
+      "precio_ars": 55000
+    },
+    {
+      "modelo": "iPhone 14 Pro",
+      "servicio": "Parlante auricular",
+      "precio_ars": 60000
+    },
+    {
+      "modelo": "iPhone 14 Pro Max",
+      "servicio": "Parlante auricular",
+      "precio_ars": 60000
+    },
+    {
+      "modelo": "iPhone X",
+      "servicio": "Flex de proximidad",
+      "precio_ars": 60000
+    },
+    {
+      "modelo": "iPhone Xr",
+      "servicio": "Flex de proximidad",
+      "precio_ars": 60000
+    },
+    {
+      "modelo": "iPhone Xs",
+      "servicio": "Flex de proximidad",
+      "precio_ars": 60000
+    },
+    {
+      "modelo": "iPhone Xs Max Oled",
+      "servicio": "Flex de proximidad",
+      "precio_ars": 60000
+    },
+    {
+      "modelo": "iPhone 11",
+      "servicio": "Flex de proximidad",
+      "precio_ars": 60000
+    },
+    {
+      "modelo": "iPhone 11 Pro",
+      "servicio": "Flex de proximidad",
+      "precio_ars": 60000
+    },
+    {
+      "modelo": "iPhone 11 Pro Max",
+      "servicio": "Flex de proximidad",
+      "precio_ars": 60000
+    },
+    {
+      "modelo": "iPhone 12",
+      "servicio": "Flex de proximidad",
+      "precio_ars": 60000
+    },
+    {
+      "modelo": "iPhone 12 Pro Max",
+      "servicio": "Flex de proximidad",
+      "precio_ars": 60000
+    },
+    {
+      "modelo": "iPhone 13",
+      "servicio": "Flex de proximidad",
+      "precio_ars": 70000
+    },
+    {
+      "modelo": "iPhone 13 Pro",
+      "servicio": "Flex de proximidad",
+      "precio_ars": 70000
+    },
+    {
+      "modelo": "iPhone 13 Pro Max",
+      "servicio": "Flex de proximidad",
+      "precio_ars": 70000
+    },
+    {
+      "modelo": "iPhone 11",
+      "servicio": "Flex de volumen",
+      "precio_ars": 70000
+    },
+    {
+      "modelo": "iPhone 11 Pro",
+      "servicio": "Flex de volumen",
+      "precio_ars": 70000
+    },
+    {
+      "modelo": "iPhone 11 Pro Max",
+      "servicio": "Flex de volumen",
+      "precio_ars": 70000
+    },
+    {
+      "modelo": "iPhone 12",
+      "servicio": "Flex de volumen",
+      "precio_ars": 70000
+    },
+    {
+      "modelo": "iPhone 12 Pro Max",
+      "servicio": "Flex de volumen",
+      "precio_ars": 70000
+    },
+    {
+      "modelo": "iPhone 13",
+      "servicio": "Flex de volumen",
+      "precio_ars": 70000
+    },
+    {
+      "modelo": "iPhone 13 Pro",
+      "servicio": "Flex de volumen",
+      "precio_ars": 70000
+    },
+    {
+      "modelo": "iPhone 13 Pro Max",
+      "servicio": "Flex de volumen",
+      "precio_ars": 80000
+    },
+    {
+      "modelo": "iPhone X",
+      "servicio": "Cámara selfie",
+      "precio_ars": 35000
+    },
+    {
+      "modelo": "iPhone Xr",
+      "servicio": "Cámara selfie",
+      "precio_ars": 68000
+    },
+    {
+      "modelo": "iPhone Xs",
+      "servicio": "Cámara selfie",
+      "precio_ars": 76000
+    },
+    {
+      "modelo": "iPhone Xs Max Oled",
+      "servicio": "Cámara selfie",
+      "precio_ars": 76000
+    },
+    {
+      "modelo": "iPhone 11",
+      "servicio": "Cámara selfie",
+      "precio_ars": 68000
+    },
+    {
+      "modelo": "iPhone 11 Pro",
+      "servicio": "Cámara selfie",
+      "precio_ars": 107000
+    },
+    {
+      "modelo": "iPhone 11 Pro Max",
+      "servicio": "Cámara selfie",
+      "precio_ars": 107000
+    },
+    {
+      "modelo": "iPhone 12",
+      "servicio": "Cámara selfie",
+      "precio_ars": 105000
+    },
+    {
+      "modelo": "iPhone 12 Pro",
+      "servicio": "Cámara selfie",
+      "precio_ars": 105000
+    },
+    {
+      "modelo": "iPhone 12 Pro Max",
+      "servicio": "Cámara selfie",
+      "precio_ars": 141000
+    },
+    {
+      "modelo": "iPhone 13",
+      "servicio": "Cámara selfie",
+      "precio_ars": 113000
+    },
+    {
+      "modelo": "iPhone 13 Pro",
+      "servicio": "Cámara selfie",
+      "precio_ars": 141000
+    },
+    {
+      "modelo": "iPhone 13 Pro Max",
+      "servicio": "Cámara selfie",
+      "precio_ars": 141000
+    },
+    {
+      "modelo": "iPhone 14",
+      "servicio": "Cámara selfie",
+      "precio_ars": 117000
+    },
+    {
+      "modelo": "iPhone 14 Pro",
+      "servicio": "Cámara selfie",
+      "precio_ars": 147000
+    },
+    {
+      "modelo": "iPhone 14 Pro Max",
+      "servicio": "Cámara selfie",
+      "precio_ars": 147000
+    },
+    {
+      "modelo": "iPhone 15",
+      "servicio": "Cámara selfie",
+      "precio_ars": 168000
+    },
+    {
+      "modelo": "iPhone 15 Pro",
+      "servicio": "Cámara selfie",
+      "precio_ars": 168000
+    },
+    {
+      "modelo": "iPhone 15 Pro Max",
+      "servicio": "Cámara selfie",
+      "precio_ars": 168000
+    }
+  ]
+}

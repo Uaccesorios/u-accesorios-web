@@ -1,0 +1,3132 @@
+{
+  "_nota": "Precios al público. Los iPhone cotizan en U$S; los Android en pesos. La conversión usa el dólar blue de Rosario (venta) de config.json. Ficha: batería de iPhone = horas de video oficiales de Apple; la web muestra horas de pantalla estimadas (ver config.json → bateria_horas_pantalla).",
+  "equipos": [
+    {
+      "id": "sellados-iphone-duo",
+      "categoria": "iphone-sellado",
+      "marca": "Apple",
+      "modelo": "iPhone Duo",
+      "detalle": "256 GB",
+      "etiqueta": "Sellado",
+      "precio": {
+        "moneda": "USD",
+        "valor": 2620,
+        "texto": "U$S 2.620",
+        "condicion": "contado"
+      },
+      "etiquetas_cortas": [
+        "Pantalla plegable 7,6\"",
+        "Chip A20 Pro",
+        "Doble cámara 48 MP"
+      ],
+      "ficha": {
+        "pantalla": "7,6\" plegable + 5,4\" exterior · OLED 120 Hz",
+        "procesador": "A20 Pro",
+        "camara_trasera": "48 + 48 MP",
+        "camara_selfie": "12 MP",
+        "bateria": "Hasta 31 h",
+        "carga": "Rápida",
+        "red": "5G",
+        "resistencia_agua": null
+      },
+      "colores": [
+        {
+          "nombre": "NightSky",
+          "hex": "#2b2b2e"
+        },
+        {
+          "nombre": "StarWhite",
+          "hex": "#f2f1ec"
+        }
+      ],
+      "foto": null,
+      "bateria_nueva_100": false,
+      "nuevo_lanzamiento": true
+    },
+    {
+      "id": "sellados-iphone-18-pro-max",
+      "categoria": "iphone-sellado",
+      "marca": "Apple",
+      "modelo": "iPhone 18 Pro Max",
+      "detalle": "256 GB",
+      "etiqueta": "Sellado",
+      "precio": {
+        "moneda": "USD",
+        "valor": 1580,
+        "texto": "U$S 1.580",
+        "condicion": "contado"
+      },
+      "etiquetas_cortas": [
+        "Pantalla 6,9\"",
+        "Chip A20 Pro",
+        "Triple cámara 48 MP · zoom 8x"
+      ],
+      "ficha": {
+        "pantalla": "6,9\" OLED · 120 Hz",
+        "procesador": "A20 Pro",
+        "camara_trasera": "48 MP · apertura variable · zoom 8x",
+        "camara_selfie": "18 MP",
+        "bateria": "Hasta 45 h",
+        "carga": "Rápida + MagSafe",
+        "red": "5G",
+        "resistencia_agua": "IP68"
+      },
+      "colores": [
+        {
+          "nombre": "Glacier",
+          "hex": "#bcd3e0"
+        }
+      ],
+      "foto": "assets/img/iphone-18-pro.jpg",
+      "bateria_nueva_100": false,
+      "nuevo_lanzamiento": true
+    },
+    {
+      "id": "sellados-iphone-18-pro",
+      "categoria": "iphone-sellado",
+      "marca": "Apple",
+      "modelo": "iPhone 18 Pro",
+      "detalle": "256 GB",
+      "etiqueta": "Sellado",
+      "precio": {
+        "moneda": "USD",
+        "valor": 1390,
+        "texto": "U$S 1.390",
+        "condicion": "contado"
+      },
+      "etiquetas_cortas": [
+        "Pantalla 6,3\"",
+        "Chip A20 Pro",
+        "Triple cámara 48 MP · zoom 8x"
+      ],
+      "ficha": {
+        "pantalla": "6,3\" OLED · 120 Hz",
+        "procesador": "A20 Pro",
+        "camara_trasera": "48 MP · apertura variable · zoom 8x",
+        "camara_selfie": "18 MP",
+        "bateria": "Hasta 36 h",
+        "carga": "Rápida + MagSafe",
+        "red": "5G",
+        "resistencia_agua": "IP68"
+      },
+      "colores": [
+        {
+          "nombre": "Glacier",
+          "hex": "#bcd3e0"
+        }
+      ],
+      "foto": "assets/img/iphone-18-pro.jpg",
+      "bateria_nueva_100": false,
+      "nuevo_lanzamiento": true
+    },
+    {
+      "id": "sellados-iphone-17-pro-max",
+      "categoria": "iphone-sellado",
+      "marca": "Apple",
+      "modelo": "iPhone 17 Pro Max",
+      "detalle": "256 GB",
+      "etiqueta": "Sellado",
+      "precio": {
+        "moneda": null,
+        "valor": null,
+        "texto": "Consultar",
+        "condicion": "precio a confirmar"
+      },
+      "etiquetas_cortas": [
+        "Pantalla 6,9\"",
+        "Chip A19 Pro",
+        "Triple cámara 48 MP"
+      ],
+      "ficha": {
+        "pantalla": "6,9\" OLED · 120 Hz",
+        "procesador": "A19 Pro",
+        "camara_trasera": "48 + 48 + 48 MP · zoom 8x",
+        "camara_selfie": "18 MP",
+        "bateria": "Hasta 37 h",
+        "carga": "Rápida + MagSafe",
+        "red": "5G",
+        "resistencia_agua": "IP68"
+      },
+      "colores": [
+        {
+          "nombre": "Orange",
+          "hex": "#e2722b"
+        },
+        {
+          "nombre": "Blue",
+          "hex": "#2c3b5a"
+        },
+        {
+          "nombre": "Silver",
+          "hex": "#d9dadc"
+        }
+      ],
+      "foto": "assets/img/iphone-17-pro.jpg",
+      "bateria_nueva_100": false,
+      "nuevo_lanzamiento": false
+    },
+    {
+      "id": "sellados-iphone-17-pro",
+      "categoria": "iphone-sellado",
+      "marca": "Apple",
+      "modelo": "iPhone 17 Pro",
+      "detalle": "256 GB",
+      "etiqueta": "Sellado",
+      "precio": {
+        "moneda": null,
+        "valor": null,
+        "texto": "Consultar",
+        "condicion": "precio a confirmar"
+      },
+      "etiquetas_cortas": [
+        "Pantalla 6,3\"",
+        "Chip A19 Pro",
+        "Triple cámara 48 MP"
+      ],
+      "ficha": {
+        "pantalla": "6,3\" OLED · 120 Hz",
+        "procesador": "A19 Pro",
+        "camara_trasera": "48 + 48 + 48 MP · zoom 8x",
+        "camara_selfie": "18 MP",
+        "bateria": "Hasta 31 h",
+        "carga": "Rápida + MagSafe",
+        "red": "5G",
+        "resistencia_agua": "IP68"
+      },
+      "colores": [
+        {
+          "nombre": "Orange",
+          "hex": "#e2722b"
+        },
+        {
+          "nombre": "Blue",
+          "hex": "#2c3b5a"
+        },
+        {
+          "nombre": "Silver",
+          "hex": "#d9dadc"
+        }
+      ],
+      "foto": "assets/img/iphone-17-pro.jpg",
+      "bateria_nueva_100": false,
+      "nuevo_lanzamiento": false
+    },
+    {
+      "id": "sellados-iphone-17-air",
+      "mostrar": false,
+      "categoria": "iphone-sellado",
+      "marca": "Apple",
+      "modelo": "iPhone 17 Air",
+      "detalle": "256 GB",
+      "etiqueta": "Sellado",
+      "precio": {
+        "moneda": "USD",
+        "valor": 1040,
+        "texto": "U$S 1.040",
+        "condicion": "contado"
+      },
+      "etiquetas_cortas": [
+        "Pantalla 6,5\"",
+        "Chip A19 Pro",
+        "Cámara 48 MP"
+      ],
+      "ficha": {
+        "pantalla": "6,5\" OLED · 120 Hz",
+        "procesador": "A19 Pro",
+        "camara_trasera": "48 MP",
+        "camara_selfie": "18 MP",
+        "bateria": "Hasta 27 h",
+        "carga": "Rápida + MagSafe",
+        "red": "5G",
+        "resistencia_agua": "IP68"
+      },
+      "colores": null,
+      "foto": "assets/img/iphone-air.jpg",
+      "bateria_nueva_100": false,
+      "nuevo_lanzamiento": false
+    },
+    {
+      "id": "sellados-iphone-17",
+      "categoria": "iphone-sellado",
+      "marca": "Apple",
+      "modelo": "iPhone 17",
+      "detalle": "256 GB",
+      "etiqueta": "Sellado",
+      "precio": {
+        "moneda": "USD",
+        "valor": 1030,
+        "texto": "U$S 1.030",
+        "condicion": "contado"
+      },
+      "etiquetas_cortas": [
+        "Pantalla 6,3\" 120 Hz",
+        "Chip A19",
+        "Doble cámara 48 MP"
+      ],
+      "ficha": {
+        "pantalla": "6,3\" OLED · 120 Hz",
+        "procesador": "A19",
+        "camara_trasera": "48 + 48 MP",
+        "camara_selfie": "18 MP",
+        "bateria": "Hasta 30 h",
+        "carga": "Rápida + MagSafe",
+        "red": "5G",
+        "resistencia_agua": "IP68"
+      },
+      "colores": [
+        {
+          "nombre": "Lila",
+          "hex": "#cbbbe0"
+        },
+        {
+          "nombre": "Negro",
+          "hex": "#2b2b2e"
+        },
+        {
+          "nombre": "Blanco",
+          "hex": "#f2f1ec"
+        }
+      ],
+      "foto": "assets/img/iphone-17.jpg",
+      "bateria_nueva_100": false,
+      "nuevo_lanzamiento": false
+    },
+    {
+      "id": "sellados-iphone-16",
+      "categoria": "iphone-sellado",
+      "marca": "Apple",
+      "modelo": "iPhone 16",
+      "detalle": "128 GB",
+      "etiqueta": "Sellado",
+      "precio": {
+        "moneda": null,
+        "valor": null,
+        "texto": "Consultar",
+        "condicion": "precio a confirmar"
+      },
+      "etiquetas_cortas": [
+        "Pantalla 6,1\"",
+        "Chip A18",
+        "Doble cámara 48 MP"
+      ],
+      "ficha": {
+        "pantalla": "6,1\" OLED · 60 Hz",
+        "procesador": "A18",
+        "camara_trasera": "48 + 12 MP",
+        "camara_selfie": "12 MP",
+        "bateria": "Hasta 22 h",
+        "carga": "Rápida + MagSafe",
+        "red": "5G",
+        "resistencia_agua": "IP68"
+      },
+      "colores": null,
+      "foto": "assets/img/iphone-16.jpg",
+      "bateria_nueva_100": false,
+      "nuevo_lanzamiento": false
+    },
+    {
+      "id": "sellados-iphone-16e",
+      "mostrar": false,
+      "categoria": "iphone-sellado",
+      "marca": "Apple",
+      "modelo": "iPhone 16e",
+      "detalle": "128 GB",
+      "etiqueta": "Sellado",
+      "precio": {
+        "moneda": "USD",
+        "valor": 650,
+        "texto": "U$S 650",
+        "condicion": "contado"
+      },
+      "etiquetas_cortas": [
+        "Pantalla 6,1\"",
+        "Chip A18",
+        "Cámara 48 MP"
+      ],
+      "ficha": {
+        "pantalla": "6,1\" OLED · 60 Hz",
+        "procesador": "A18",
+        "camara_trasera": "48 MP",
+        "camara_selfie": "12 MP",
+        "bateria": "Hasta 26 h",
+        "carga": "Rápida",
+        "red": "5G",
+        "resistencia_agua": "IP68"
+      },
+      "colores": null,
+      "foto": null,
+      "bateria_nueva_100": false,
+      "nuevo_lanzamiento": false
+    },
+    {
+      "id": "sellados-iphone-15",
+      "mostrar": false,
+      "categoria": "iphone-sellado",
+      "marca": "Apple",
+      "modelo": "iPhone 15",
+      "detalle": "128 GB",
+      "etiqueta": "Sellado",
+      "precio": {
+        "moneda": "USD",
+        "valor": 760,
+        "texto": "U$S 760",
+        "condicion": "contado"
+      },
+      "etiquetas_cortas": [
+        "Pantalla 6,1\"",
+        "Chip A16",
+        "Doble cámara 48 MP"
+      ],
+      "ficha": {
+        "pantalla": "6,1\" OLED · 60 Hz",
+        "procesador": "A16",
+        "camara_trasera": "48 + 12 MP",
+        "camara_selfie": "12 MP",
+        "bateria": "Hasta 20 h",
+        "carga": "Rápida + MagSafe",
+        "red": "5G",
+        "resistencia_agua": "IP68"
+      },
+      "colores": null,
+      "foto": "assets/img/iphone-15.jpg",
+      "bateria_nueva_100": false,
+      "nuevo_lanzamiento": false
+    },
+    {
+      "id": "usados-iphone-17-pro-max-orange",
+      "categoria": "iphone-usado-premium",
+      "marca": "Apple",
+      "modelo": "iPhone 17 Pro Max",
+      "detalle": "256 GB",
+      "etiqueta": "Usado premium",
+      "precio": {
+        "moneda": "USD",
+        "valor": 1220,
+        "texto": "U$S 1.220",
+        "condicion": "contado"
+      },
+      "etiquetas_cortas": [
+        "Pantalla 6,9\"",
+        "Chip A19 Pro",
+        "Triple cámara 48 MP"
+      ],
+      "ficha": {
+        "pantalla": "6,9\" OLED · 120 Hz",
+        "procesador": "A19 Pro",
+        "camara_trasera": "48 + 48 + 48 MP · zoom 8x",
+        "camara_selfie": "18 MP",
+        "bateria": "Hasta 37 h",
+        "carga": "Rápida + MagSafe",
+        "red": "5G",
+        "resistencia_agua": "IP68"
+      },
+      "colores": [
+        {
+          "nombre": "Orange",
+          "hex": "#e2722b"
+        }
+      ],
+      "foto": null,
+      "bateria_nueva_100": false,
+      "nuevo_lanzamiento": false,
+      "bateria": "98% / 99%"
+    },
+    {
+      "id": "usados-iphone-17-pro-max-silver",
+      "categoria": "iphone-usado-premium",
+      "marca": "Apple",
+      "modelo": "iPhone 17 Pro Max",
+      "detalle": "256 GB",
+      "etiqueta": "Usado premium",
+      "precio": {
+        "moneda": "USD",
+        "valor": 1190,
+        "texto": "U$S 1.190",
+        "condicion": "contado"
+      },
+      "etiquetas_cortas": [
+        "Pantalla 6,9\"",
+        "Chip A19 Pro",
+        "Triple cámara 48 MP"
+      ],
+      "ficha": {
+        "pantalla": "6,9\" OLED · 120 Hz",
+        "procesador": "A19 Pro",
+        "camara_trasera": "48 + 48 + 48 MP · zoom 8x",
+        "camara_selfie": "18 MP",
+        "bateria": "Hasta 37 h",
+        "carga": "Rápida + MagSafe",
+        "red": "5G",
+        "resistencia_agua": "IP68"
+      },
+      "colores": [
+        {
+          "nombre": "Silver",
+          "hex": "#d9dadc"
+        }
+      ],
+      "foto": null,
+      "bateria_nueva_100": false,
+      "nuevo_lanzamiento": false,
+      "bateria": "92%"
+    },
+    {
+      "id": "usados-iphone-16-pro-max",
+      "categoria": "iphone-usado-premium",
+      "marca": "Apple",
+      "modelo": "iPhone 16 Pro Max",
+      "detalle": "256 GB",
+      "etiqueta": "Usado premium",
+      "precio": {
+        "moneda": "USD",
+        "valor": 860,
+        "texto": "U$S 860",
+        "condicion": "contado"
+      },
+      "etiquetas_cortas": [
+        "Pantalla 6,9\"",
+        "Chip A18 Pro",
+        "Triple cámara · zoom 5x"
+      ],
+      "ficha": {
+        "pantalla": "6,9\" OLED · 120 Hz",
+        "procesador": "A18 Pro",
+        "camara_trasera": "48 + 48 + 12 MP · zoom 5x",
+        "camara_selfie": "12 MP",
+        "bateria": "Hasta 33 h",
+        "carga": "Rápida + MagSafe",
+        "red": "5G",
+        "resistencia_agua": "IP68"
+      },
+      "colores": [
+        {
+          "nombre": "Natural",
+          "hex": "#bfb7a8"
+        },
+        {
+          "nombre": "Desert",
+          "hex": "#c9a882"
+        },
+        {
+          "nombre": "Blanco",
+          "hex": "#f2f1ec"
+        }
+      ],
+      "foto": null,
+      "bateria_nueva_100": false,
+      "nuevo_lanzamiento": false,
+      "bateria": "87% / 88%"
+    },
+    {
+      "id": "usados-iphone-16-pro-90",
+      "categoria": "iphone-usado-premium",
+      "marca": "Apple",
+      "modelo": "iPhone 16 Pro",
+      "detalle": "128 GB",
+      "etiqueta": "Usado premium",
+      "precio": {
+        "moneda": "USD",
+        "valor": 760,
+        "texto": "U$S 760",
+        "condicion": "contado"
+      },
+      "etiquetas_cortas": [
+        "Pantalla 6,3\"",
+        "Chip A18 Pro",
+        "Triple cámara · zoom 5x"
+      ],
+      "ficha": {
+        "pantalla": "6,3\" OLED · 120 Hz",
+        "procesador": "A18 Pro",
+        "camara_trasera": "48 + 48 + 12 MP · zoom 5x",
+        "camara_selfie": "12 MP",
+        "bateria": "Hasta 27 h",
+        "carga": "Rápida + MagSafe",
+        "red": "5G",
+        "resistencia_agua": "IP68"
+      },
+      "colores": [
+        {
+          "nombre": "Blanco",
+          "hex": "#f2f1ec"
+        }
+      ],
+      "foto": null,
+      "bateria_nueva_100": false,
+      "nuevo_lanzamiento": false,
+      "bateria": "90%"
+    },
+    {
+      "id": "usados-iphone-16-pro-86",
+      "categoria": "iphone-usado-premium",
+      "marca": "Apple",
+      "modelo": "iPhone 16 Pro",
+      "detalle": "128 GB",
+      "etiqueta": "Usado premium",
+      "precio": {
+        "moneda": "USD",
+        "valor": 740,
+        "texto": "U$S 740",
+        "condicion": "contado"
+      },
+      "etiquetas_cortas": [
+        "Pantalla 6,3\"",
+        "Chip A18 Pro",
+        "Triple cámara · zoom 5x"
+      ],
+      "ficha": {
+        "pantalla": "6,3\" OLED · 120 Hz",
+        "procesador": "A18 Pro",
+        "camara_trasera": "48 + 48 + 12 MP · zoom 5x",
+        "camara_selfie": "12 MP",
+        "bateria": "Hasta 27 h",
+        "carga": "Rápida + MagSafe",
+        "red": "5G",
+        "resistencia_agua": "IP68"
+      },
+      "colores": [
+        {
+          "nombre": "Natural",
+          "hex": "#bfb7a8"
+        },
+        {
+          "nombre": "Negro",
+          "hex": "#2b2b2e"
+        }
+      ],
+      "foto": null,
+      "bateria_nueva_100": false,
+      "nuevo_lanzamiento": false,
+      "bateria": "86% / 87%"
+    },
+    {
+      "id": "usados-iphone-16",
+      "categoria": "iphone-usado-premium",
+      "marca": "Apple",
+      "modelo": "iPhone 16",
+      "detalle": "Consultá capacidad",
+      "etiqueta": "Usado premium",
+      "precio": {
+        "moneda": "USD",
+        "valor": 620,
+        "texto": "U$S 620",
+        "condicion": "contado"
+      },
+      "etiquetas_cortas": [
+        "Pantalla 6,1\"",
+        "Chip A18",
+        "Doble cámara 48 MP"
+      ],
+      "ficha": {
+        "pantalla": "6,1\" OLED · 60 Hz",
+        "procesador": "A18",
+        "camara_trasera": "48 + 12 MP",
+        "camara_selfie": "12 MP",
+        "bateria": "Hasta 22 h",
+        "carga": "Rápida + MagSafe",
+        "red": "5G",
+        "resistencia_agua": "IP68"
+      },
+      "colores": [
+        {
+          "nombre": "Teal",
+          "hex": "#9fc9c4"
+        },
+        {
+          "nombre": "Blanco",
+          "hex": "#f2f1ec"
+        }
+      ],
+      "foto": null,
+      "bateria_nueva_100": false,
+      "nuevo_lanzamiento": false,
+      "bateria": "88% / 89%"
+    },
+    {
+      "id": "usados-iphone-15-pro-max",
+      "categoria": "iphone-usado-premium",
+      "marca": "Apple",
+      "modelo": "iPhone 15 Pro Max",
+      "detalle": "256 GB",
+      "etiqueta": "Usado premium",
+      "precio": {
+        "moneda": null,
+        "valor": null,
+        "texto": "Consultar",
+        "condicion": "precio a confirmar"
+      },
+      "etiquetas_cortas": [
+        "Pantalla 6,7\"",
+        "Chip A17 Pro",
+        "Triple cámara · zoom 5x"
+      ],
+      "ficha": {
+        "pantalla": "6,7\" OLED · 120 Hz",
+        "procesador": "A17 Pro",
+        "camara_trasera": "48 + 12 + 12 MP · zoom 5x",
+        "camara_selfie": "12 MP",
+        "bateria": "Hasta 29 h",
+        "carga": "Rápida + MagSafe",
+        "red": "5G",
+        "resistencia_agua": "IP68"
+      },
+      "colores": null,
+      "foto": null,
+      "bateria_nueva_100": false,
+      "nuevo_lanzamiento": false,
+      "mostrar": false
+    },
+    {
+      "id": "usados-iphone-15-pro",
+      "categoria": "iphone-usado-premium",
+      "marca": "Apple",
+      "modelo": "iPhone 15 Pro",
+      "detalle": "256 GB",
+      "etiqueta": "Usado premium",
+      "precio": {
+        "moneda": "USD",
+        "valor": 680,
+        "texto": "U$S 680",
+        "condicion": "contado"
+      },
+      "etiquetas_cortas": [
+        "Pantalla 6,1\"",
+        "Chip A17 Pro",
+        "Triple cámara · zoom 3x"
+      ],
+      "ficha": {
+        "pantalla": "6,1\" OLED · 120 Hz",
+        "procesador": "A17 Pro",
+        "camara_trasera": "48 + 12 + 12 MP · zoom 3x",
+        "camara_selfie": "12 MP",
+        "bateria": "Hasta 23 h",
+        "carga": "Rápida + MagSafe",
+        "red": "5G",
+        "resistencia_agua": "IP68"
+      },
+      "colores": [
+        {
+          "nombre": "Natural",
+          "hex": "#bfb7a8"
+        },
+        {
+          "nombre": "Blanco",
+          "hex": "#f2f1ec"
+        }
+      ],
+      "foto": null,
+      "bateria_nueva_100": true,
+      "nuevo_lanzamiento": false
+    },
+    {
+      "id": "usados-iphone-15",
+      "categoria": "iphone-usado-premium",
+      "marca": "Apple",
+      "modelo": "iPhone 15",
+      "detalle": "128 GB",
+      "etiqueta": "Usado premium",
+      "precio": {
+        "moneda": "USD",
+        "valor": 500,
+        "texto": "U$S 500",
+        "condicion": "contado"
+      },
+      "etiquetas_cortas": [
+        "Pantalla 6,1\"",
+        "Chip A16",
+        "Doble cámara 48 MP"
+      ],
+      "ficha": {
+        "pantalla": "6,1\" OLED · 60 Hz",
+        "procesador": "A16",
+        "camara_trasera": "48 + 12 MP",
+        "camara_selfie": "12 MP",
+        "bateria": "Hasta 20 h",
+        "carga": "Rápida + MagSafe",
+        "red": "5G",
+        "resistencia_agua": "IP68"
+      },
+      "colores": [
+        {
+          "nombre": "Rosa",
+          "hex": "#f2c9cf"
+        },
+        {
+          "nombre": "Negro",
+          "hex": "#2b2b2e"
+        }
+      ],
+      "foto": null,
+      "bateria_nueva_100": true,
+      "nuevo_lanzamiento": false
+    },
+    {
+      "id": "usados-iphone-14-pro-max",
+      "categoria": "iphone-usado-premium",
+      "marca": "Apple",
+      "modelo": "iPhone 14 Pro Max",
+      "detalle": "128 GB",
+      "etiqueta": "Usado premium",
+      "precio": {
+        "moneda": "USD",
+        "valor": 600,
+        "texto": "U$S 600",
+        "condicion": "contado"
+      },
+      "etiquetas_cortas": [
+        "Pantalla 6,7\"",
+        "Chip A16",
+        "Triple cámara 48 MP"
+      ],
+      "ficha": {
+        "pantalla": "6,7\" OLED · 120 Hz",
+        "procesador": "A16",
+        "camara_trasera": "48 + 12 + 12 MP · zoom 3x",
+        "camara_selfie": "12 MP",
+        "bateria": "Hasta 29 h",
+        "carga": "Rápida + MagSafe",
+        "red": "5G",
+        "resistencia_agua": "IP68"
+      },
+      "colores": [
+        {
+          "nombre": "Púrpura",
+          "hex": "#5b4a6b"
+        },
+        {
+          "nombre": "Negro",
+          "hex": "#2b2b2e"
+        }
+      ],
+      "foto": null,
+      "bateria_nueva_100": true,
+      "nuevo_lanzamiento": false
+    },
+    {
+      "id": "usados-iphone-14-pro-128",
+      "categoria": "iphone-usado-premium",
+      "marca": "Apple",
+      "modelo": "iPhone 14 Pro",
+      "detalle": "128 GB",
+      "etiqueta": "Usado premium",
+      "precio": {
+        "moneda": "USD",
+        "valor": 530,
+        "texto": "U$S 530",
+        "condicion": "contado"
+      },
+      "etiquetas_cortas": [
+        "Pantalla 6,1\"",
+        "Chip A16",
+        "Triple cámara 48 MP"
+      ],
+      "ficha": {
+        "pantalla": "6,1\" OLED · 120 Hz",
+        "procesador": "A16",
+        "camara_trasera": "48 + 12 + 12 MP · zoom 3x",
+        "camara_selfie": "12 MP",
+        "bateria": "Hasta 23 h",
+        "carga": "Rápida + MagSafe",
+        "red": "5G",
+        "resistencia_agua": "IP68"
+      },
+      "colores": [
+        {
+          "nombre": "Púrpura",
+          "hex": "#5b4a6b"
+        },
+        {
+          "nombre": "Negro",
+          "hex": "#2b2b2e"
+        }
+      ],
+      "foto": null,
+      "bateria_nueva_100": true,
+      "nuevo_lanzamiento": false
+    },
+    {
+      "id": "usados-iphone-14-pro-256",
+      "categoria": "iphone-usado-premium",
+      "marca": "Apple",
+      "modelo": "iPhone 14 Pro",
+      "detalle": "256 GB",
+      "etiqueta": "Usado premium",
+      "precio": {
+        "moneda": "USD",
+        "valor": 570,
+        "texto": "U$S 570",
+        "condicion": "contado"
+      },
+      "etiquetas_cortas": [
+        "Pantalla 6,1\"",
+        "Chip A16",
+        "Triple cámara 48 MP"
+      ],
+      "ficha": {
+        "pantalla": "6,1\" OLED · 120 Hz",
+        "procesador": "A16",
+        "camara_trasera": "48 + 12 + 12 MP · zoom 3x",
+        "camara_selfie": "12 MP",
+        "bateria": "Hasta 23 h",
+        "carga": "Rápida + MagSafe",
+        "red": "5G",
+        "resistencia_agua": "IP68"
+      },
+      "colores": [
+        {
+          "nombre": "Púrpura",
+          "hex": "#5b4a6b"
+        },
+        {
+          "nombre": "Negro",
+          "hex": "#2b2b2e"
+        }
+      ],
+      "foto": null,
+      "bateria_nueva_100": true,
+      "nuevo_lanzamiento": false
+    },
+    {
+      "id": "usados-iphone-14",
+      "categoria": "iphone-usado-premium",
+      "marca": "Apple",
+      "modelo": "iPhone 14",
+      "detalle": "128 GB",
+      "etiqueta": "Usado premium",
+      "precio": {
+        "moneda": "USD",
+        "valor": 380,
+        "texto": "U$S 380",
+        "condicion": "contado"
+      },
+      "etiquetas_cortas": [
+        "Pantalla 6,1\"",
+        "Chip A15",
+        "Doble cámara"
+      ],
+      "ficha": {
+        "pantalla": "6,1\" OLED · 60 Hz",
+        "procesador": "A15",
+        "camara_trasera": "12 + 12 MP",
+        "camara_selfie": "12 MP",
+        "bateria": "Hasta 20 h",
+        "carga": "Rápida + MagSafe",
+        "red": "5G",
+        "resistencia_agua": "IP68"
+      },
+      "colores": [
+        {
+          "nombre": "Blanco",
+          "hex": "#f2f1ec"
+        },
+        {
+          "nombre": "Negro",
+          "hex": "#2b2b2e"
+        }
+      ],
+      "foto": null,
+      "bateria_nueva_100": true,
+      "nuevo_lanzamiento": false
+    },
+    {
+      "id": "usados-iphone-13-pro-max",
+      "categoria": "iphone-usado-premium",
+      "marca": "Apple",
+      "modelo": "iPhone 13 Pro Max",
+      "detalle": "128 GB",
+      "etiqueta": "Usado premium",
+      "precio": {
+        "moneda": "USD",
+        "valor": 520,
+        "texto": "U$S 520",
+        "condicion": "contado"
+      },
+      "etiquetas_cortas": [
+        "Pantalla 6,7\"",
+        "Chip A15",
+        "Triple cámara"
+      ],
+      "ficha": {
+        "pantalla": "6,7\" OLED · 120 Hz",
+        "procesador": "A15",
+        "camara_trasera": "12 + 12 + 12 MP · zoom 3x",
+        "camara_selfie": "12 MP",
+        "bateria": "Hasta 28 h",
+        "carga": "Rápida + MagSafe",
+        "red": "5G",
+        "resistencia_agua": "IP68"
+      },
+      "colores": null,
+      "foto": null,
+      "bateria_nueva_100": true,
+      "nuevo_lanzamiento": false
+    },
+    {
+      "id": "usados-iphone-13-pro",
+      "categoria": "iphone-usado-premium",
+      "marca": "Apple",
+      "modelo": "iPhone 13 Pro",
+      "detalle": "128 GB",
+      "etiqueta": "Usado premium",
+      "precio": {
+        "moneda": "USD",
+        "valor": 450,
+        "texto": "U$S 450",
+        "condicion": "contado"
+      },
+      "etiquetas_cortas": [
+        "Pantalla 6,1\"",
+        "Chip A15",
+        "Triple cámara"
+      ],
+      "ficha": {
+        "pantalla": "6,1\" OLED · 120 Hz",
+        "procesador": "A15",
+        "camara_trasera": "12 + 12 + 12 MP · zoom 3x",
+        "camara_selfie": "12 MP",
+        "bateria": "Hasta 22 h",
+        "carga": "Rápida + MagSafe",
+        "red": "5G",
+        "resistencia_agua": "IP68"
+      },
+      "colores": [
+        {
+          "nombre": "Negro",
+          "hex": "#2b2b2e"
+        },
+        {
+          "nombre": "Celeste",
+          "hex": "#a9c7e0"
+        }
+      ],
+      "foto": null,
+      "bateria_nueva_100": true,
+      "nuevo_lanzamiento": false
+    },
+    {
+      "id": "usados-iphone-13-256",
+      "categoria": "iphone-usado-premium",
+      "marca": "Apple",
+      "modelo": "iPhone 13",
+      "detalle": "256 GB",
+      "etiqueta": "Usado premium",
+      "precio": {
+        "moneda": "USD",
+        "valor": 380,
+        "texto": "U$S 380",
+        "condicion": "contado"
+      },
+      "etiquetas_cortas": [
+        "Pantalla 6,1\"",
+        "Chip A15",
+        "Doble cámara"
+      ],
+      "ficha": {
+        "pantalla": "6,1\" OLED · 60 Hz",
+        "procesador": "A15",
+        "camara_trasera": "12 + 12 MP",
+        "camara_selfie": "12 MP",
+        "bateria": "Hasta 19 h",
+        "carga": "Rápida + MagSafe",
+        "red": "5G",
+        "resistencia_agua": "IP68"
+      },
+      "colores": [
+        {
+          "nombre": "Blanco",
+          "hex": "#f2f1ec"
+        },
+        {
+          "nombre": "Azul",
+          "hex": "#2c4a7a"
+        }
+      ],
+      "foto": null,
+      "bateria_nueva_100": true,
+      "nuevo_lanzamiento": false
+    },
+    {
+      "id": "usados-iphone-13",
+      "categoria": "iphone-usado-premium",
+      "marca": "Apple",
+      "modelo": "iPhone 13",
+      "detalle": "128 GB",
+      "etiqueta": "Usado premium",
+      "precio": {
+        "moneda": "USD",
+        "valor": 340,
+        "texto": "U$S 340",
+        "condicion": "contado"
+      },
+      "etiquetas_cortas": [
+        "Pantalla 6,1\"",
+        "Chip A15",
+        "Doble cámara"
+      ],
+      "ficha": {
+        "pantalla": "6,1\" OLED · 60 Hz",
+        "procesador": "A15",
+        "camara_trasera": "12 + 12 MP",
+        "camara_selfie": "12 MP",
+        "bateria": "Hasta 19 h",
+        "carga": "Rápida + MagSafe",
+        "red": "5G",
+        "resistencia_agua": "IP68"
+      },
+      "colores": [
+        {
+          "nombre": "Blanco",
+          "hex": "#f2f1ec"
+        },
+        {
+          "nombre": "Negro",
+          "hex": "#2b2b2e"
+        },
+        {
+          "nombre": "Azul",
+          "hex": "#2c4a7a"
+        }
+      ],
+      "foto": null,
+      "bateria_nueva_100": true,
+      "nuevo_lanzamiento": false
+    },
+    {
+      "id": "ipad-mini-128",
+      "categoria": "ipad",
+      "marca": "Apple",
+      "modelo": "iPad mini (A17 Pro)",
+      "detalle": "128 GB",
+      "etiqueta": "Nuevo",
+      "precio": {
+        "moneda": null,
+        "valor": null,
+        "texto": "Consultar",
+        "condicion": "precio a confirmar"
+      },
+      "etiquetas_cortas": [
+        "Pantalla 8,3\"",
+        "Chip A17 Pro",
+        "Compatible Apple Pencil Pro"
+      ],
+      "ficha": {
+        "pantalla": "8,3\" Liquid Retina",
+        "procesador": "A17 Pro",
+        "camara_trasera": "12 MP",
+        "camara_selfie": "12 MP",
+        "bateria": "≈ 10 h de uso (web o video)",
+        "carga": "USB-C",
+        "red": null,
+        "resistencia_agua": null
+      },
+      "colores": null,
+      "foto": null,
+      "bateria_nueva_100": false,
+      "nuevo_lanzamiento": false,
+      "ilustracion": "tablet"
+    },
+    {
+      "id": "ipad-mini-256",
+      "categoria": "ipad",
+      "marca": "Apple",
+      "modelo": "iPad mini (A17 Pro)",
+      "detalle": "256 GB",
+      "etiqueta": "Nuevo",
+      "precio": {
+        "moneda": "USD",
+        "valor": 790,
+        "texto": "U$S 790",
+        "condicion": "contado"
+      },
+      "etiquetas_cortas": [
+        "Pantalla 8,3\"",
+        "Chip A17 Pro",
+        "Compatible Apple Pencil Pro"
+      ],
+      "ficha": {
+        "pantalla": "8,3\" Liquid Retina",
+        "procesador": "A17 Pro",
+        "camara_trasera": "12 MP",
+        "camara_selfie": "12 MP",
+        "bateria": "≈ 10 h de uso (web o video)",
+        "carga": "USB-C",
+        "red": null,
+        "resistencia_agua": null
+      },
+      "colores": null,
+      "foto": null,
+      "bateria_nueva_100": false,
+      "nuevo_lanzamiento": false,
+      "ilustracion": "tablet"
+    },
+    {
+      "id": "ipad-11-128",
+      "categoria": "ipad",
+      "marca": "Apple",
+      "modelo": "iPad 11ª generación (A16)",
+      "detalle": "128 GB",
+      "etiqueta": "Nuevo",
+      "precio": {
+        "moneda": "USD",
+        "valor": 550,
+        "texto": "U$S 550",
+        "condicion": "contado"
+      },
+      "etiquetas_cortas": [
+        "Pantalla 11\"",
+        "Chip A16",
+        "Cámara 12 MP"
+      ],
+      "ficha": {
+        "pantalla": "11\" Liquid Retina",
+        "procesador": "A16",
+        "camara_trasera": "12 MP",
+        "camara_selfie": "12 MP",
+        "bateria": "≈ 10 h de uso (web o video)",
+        "carga": "USB-C",
+        "red": null,
+        "resistencia_agua": null
+      },
+      "colores": null,
+      "foto": null,
+      "bateria_nueva_100": false,
+      "nuevo_lanzamiento": false,
+      "ilustracion": "tablet"
+    },
+    {
+      "id": "ipad-11-256",
+      "categoria": "ipad",
+      "marca": "Apple",
+      "modelo": "iPad 11ª generación (A16)",
+      "detalle": "256 GB",
+      "etiqueta": "Nuevo",
+      "precio": {
+        "moneda": "USD",
+        "valor": 680,
+        "texto": "U$S 680",
+        "condicion": "contado"
+      },
+      "etiquetas_cortas": [
+        "Pantalla 11\"",
+        "Chip A16",
+        "Cámara 12 MP"
+      ],
+      "ficha": {
+        "pantalla": "11\" Liquid Retina",
+        "procesador": "A16",
+        "camara_trasera": "12 MP",
+        "camara_selfie": "12 MP",
+        "bateria": "≈ 10 h de uso (web o video)",
+        "carga": "USB-C",
+        "red": null,
+        "resistencia_agua": null
+      },
+      "colores": null,
+      "foto": null,
+      "bateria_nueva_100": false,
+      "nuevo_lanzamiento": false,
+      "ilustracion": "tablet"
+    },
+    {
+      "id": "ipad-air11-128",
+      "categoria": "ipad",
+      "marca": "Apple",
+      "modelo": "iPad Air 11\" (M4)",
+      "detalle": "128 GB",
+      "etiqueta": "Nuevo",
+      "precio": {
+        "moneda": "USD",
+        "valor": 865,
+        "texto": "U$S 865",
+        "condicion": "contado"
+      },
+      "etiquetas_cortas": [
+        "Pantalla 11\"",
+        "Chip M4",
+        "Compatible Apple Pencil Pro"
+      ],
+      "ficha": {
+        "pantalla": "11\" Liquid Retina",
+        "procesador": "M4",
+        "camara_trasera": "12 MP",
+        "camara_selfie": "12 MP",
+        "bateria": "≈ 10 h de uso (web o video)",
+        "carga": "USB-C",
+        "red": null,
+        "resistencia_agua": null
+      },
+      "colores": null,
+      "foto": null,
+      "bateria_nueva_100": false,
+      "nuevo_lanzamiento": false,
+      "ilustracion": "tablet"
+    },
+    {
+      "id": "ipad-air11-256",
+      "categoria": "ipad",
+      "marca": "Apple",
+      "modelo": "iPad Air 11\" (M4)",
+      "detalle": "256 GB",
+      "etiqueta": "Nuevo",
+      "precio": {
+        "moneda": "USD",
+        "valor": 985,
+        "texto": "U$S 985",
+        "condicion": "contado"
+      },
+      "etiquetas_cortas": [
+        "Pantalla 11\"",
+        "Chip M4",
+        "Compatible Apple Pencil Pro"
+      ],
+      "ficha": {
+        "pantalla": "11\" Liquid Retina",
+        "procesador": "M4",
+        "camara_trasera": "12 MP",
+        "camara_selfie": "12 MP",
+        "bateria": "≈ 10 h de uso (web o video)",
+        "carga": "USB-C",
+        "red": null,
+        "resistencia_agua": null
+      },
+      "colores": null,
+      "foto": null,
+      "bateria_nueva_100": false,
+      "nuevo_lanzamiento": false,
+      "ilustracion": "tablet"
+    },
+    {
+      "id": "ipad-air13-128",
+      "categoria": "ipad",
+      "marca": "Apple",
+      "modelo": "iPad Air 13\" (M4)",
+      "detalle": "128 GB",
+      "etiqueta": "Nuevo",
+      "precio": {
+        "moneda": "USD",
+        "valor": 1130,
+        "texto": "U$S 1.130",
+        "condicion": "contado"
+      },
+      "etiquetas_cortas": [
+        "Pantalla 13\"",
+        "Chip M4",
+        "Compatible Apple Pencil Pro"
+      ],
+      "ficha": {
+        "pantalla": "13\" Liquid Retina",
+        "procesador": "M4",
+        "camara_trasera": "12 MP",
+        "camara_selfie": "12 MP",
+        "bateria": "≈ 10 h de uso (web o video)",
+        "carga": "USB-C",
+        "red": null,
+        "resistencia_agua": null
+      },
+      "colores": null,
+      "foto": null,
+      "bateria_nueva_100": false,
+      "nuevo_lanzamiento": false,
+      "ilustracion": "tablet"
+    },
+    {
+      "id": "ipad-air13-256",
+      "categoria": "ipad",
+      "marca": "Apple",
+      "modelo": "iPad Air 13\" (M4)",
+      "detalle": "256 GB",
+      "etiqueta": "Nuevo",
+      "precio": {
+        "moneda": "USD",
+        "valor": 1239,
+        "texto": "U$S 1.239",
+        "condicion": "contado"
+      },
+      "etiquetas_cortas": [
+        "Pantalla 13\"",
+        "Chip M4",
+        "Compatible Apple Pencil Pro"
+      ],
+      "ficha": {
+        "pantalla": "13\" Liquid Retina",
+        "procesador": "M4",
+        "camara_trasera": "12 MP",
+        "camara_selfie": "12 MP",
+        "bateria": "≈ 10 h de uso (web o video)",
+        "carga": "USB-C",
+        "red": null,
+        "resistencia_agua": null
+      },
+      "colores": null,
+      "foto": null,
+      "bateria_nueva_100": false,
+      "nuevo_lanzamiento": false,
+      "ilustracion": "tablet"
+    },
+    {
+      "id": "ipad-pro11-256",
+      "categoria": "ipad",
+      "marca": "Apple",
+      "modelo": "iPad Pro 11\" (M5)",
+      "detalle": "256 GB",
+      "etiqueta": "Nuevo",
+      "precio": {
+        "moneda": "USD",
+        "valor": 1295,
+        "texto": "U$S 1.295",
+        "condicion": "contado"
+      },
+      "etiquetas_cortas": [
+        "Pantalla OLED 11\"",
+        "Chip M5",
+        "Compatible Apple Pencil Pro"
+      ],
+      "ficha": {
+        "pantalla": "11\" Ultra Retina XDR (OLED) · 120 Hz",
+        "procesador": "M5",
+        "camara_trasera": "12 MP",
+        "camara_selfie": "12 MP",
+        "bateria": "≈ 10 h de uso (web o video)",
+        "carga": "USB-C (Thunderbolt)",
+        "red": null,
+        "resistencia_agua": null
+      },
+      "colores": null,
+      "foto": null,
+      "bateria_nueva_100": false,
+      "nuevo_lanzamiento": false,
+      "ilustracion": "tablet"
+    },
+    {
+      "id": "ipad-pro11-512",
+      "categoria": "ipad",
+      "marca": "Apple",
+      "modelo": "iPad Pro 11\" (M5)",
+      "detalle": "512 GB",
+      "etiqueta": "Nuevo",
+      "precio": {
+        "moneda": "USD",
+        "valor": 1500,
+        "texto": "U$S 1.500",
+        "condicion": "contado"
+      },
+      "etiquetas_cortas": [
+        "Pantalla OLED 11\"",
+        "Chip M5",
+        "Compatible Apple Pencil Pro"
+      ],
+      "ficha": {
+        "pantalla": "11\" Ultra Retina XDR (OLED) · 120 Hz",
+        "procesador": "M5",
+        "camara_trasera": "12 MP",
+        "camara_selfie": "12 MP",
+        "bateria": "≈ 10 h de uso (web o video)",
+        "carga": "USB-C (Thunderbolt)",
+        "red": null,
+        "resistencia_agua": null
+      },
+      "colores": null,
+      "foto": null,
+      "bateria_nueva_100": false,
+      "nuevo_lanzamiento": false,
+      "ilustracion": "tablet"
+    },
+    {
+      "id": "ipad-pro13-256",
+      "categoria": "ipad",
+      "marca": "Apple",
+      "modelo": "iPad Pro 13\" (M5)",
+      "detalle": "256 GB",
+      "etiqueta": "Nuevo",
+      "precio": {
+        "moneda": "USD",
+        "valor": 1660,
+        "texto": "U$S 1.660",
+        "condicion": "contado"
+      },
+      "etiquetas_cortas": [
+        "Pantalla OLED 13\"",
+        "Chip M5",
+        "Compatible Apple Pencil Pro"
+      ],
+      "ficha": {
+        "pantalla": "13\" Ultra Retina XDR (OLED) · 120 Hz",
+        "procesador": "M5",
+        "camara_trasera": "12 MP",
+        "camara_selfie": "12 MP",
+        "bateria": "≈ 10 h de uso (web o video)",
+        "carga": "USB-C (Thunderbolt)",
+        "red": null,
+        "resistencia_agua": null
+      },
+      "colores": null,
+      "foto": null,
+      "bateria_nueva_100": false,
+      "nuevo_lanzamiento": false,
+      "ilustracion": "tablet"
+    },
+    {
+      "id": "ipad-pro13-512",
+      "categoria": "ipad",
+      "marca": "Apple",
+      "modelo": "iPad Pro 13\" (M5)",
+      "detalle": "512 GB",
+      "etiqueta": "Nuevo",
+      "precio": {
+        "moneda": null,
+        "valor": null,
+        "texto": "Consultar",
+        "condicion": "precio a confirmar"
+      },
+      "etiquetas_cortas": [
+        "Pantalla OLED 13\"",
+        "Chip M5",
+        "Compatible Apple Pencil Pro"
+      ],
+      "ficha": {
+        "pantalla": "13\" Ultra Retina XDR (OLED) · 120 Hz",
+        "procesador": "M5",
+        "camara_trasera": "12 MP",
+        "camara_selfie": "12 MP",
+        "bateria": "≈ 10 h de uso (web o video)",
+        "carga": "USB-C (Thunderbolt)",
+        "red": null,
+        "resistencia_agua": null
+      },
+      "colores": null,
+      "foto": null,
+      "bateria_nueva_100": false,
+      "nuevo_lanzamiento": false,
+      "ilustracion": "tablet"
+    },
+    {
+      "id": "ipad-pencil-1",
+      "categoria": "ipad",
+      "marca": "Apple",
+      "modelo": "Apple Pencil (1ª generación)",
+      "detalle": "Accesorio",
+      "etiqueta": "Nuevo",
+      "precio": {
+        "moneda": null,
+        "valor": null,
+        "texto": "Consultar",
+        "condicion": "precio a confirmar"
+      },
+      "etiquetas_cortas": [
+        "Para iPad compatibles",
+        "Carga por adaptador",
+        "Original Apple"
+      ],
+      "ficha": {
+        "carga": null,
+        "red": null,
+        "resistencia_agua": null,
+        "camara_trasera": null,
+        "camara_selfie": null,
+        "bateria": null,
+        "pantalla": null,
+        "procesador": null
+      },
+      "colores": null,
+      "foto": null,
+      "bateria_nueva_100": false,
+      "nuevo_lanzamiento": false,
+      "accesorio": true,
+      "ilustracion": "lapiz"
+    },
+    {
+      "id": "ipad-pencil-usbc",
+      "categoria": "ipad",
+      "marca": "Apple",
+      "modelo": "Apple Pencil (USB-C)",
+      "detalle": "Accesorio",
+      "etiqueta": "Nuevo",
+      "precio": {
+        "moneda": "USD",
+        "valor": 165,
+        "texto": "U$S 165",
+        "condicion": "contado"
+      },
+      "etiquetas_cortas": [
+        "Para iPad con USB-C",
+        "Se engancha con imán",
+        "Original Apple"
+      ],
+      "ficha": {
+        "carga": null,
+        "red": null,
+        "resistencia_agua": null,
+        "camara_trasera": null,
+        "camara_selfie": null,
+        "bateria": null,
+        "pantalla": null,
+        "procesador": null
+      },
+      "colores": null,
+      "foto": null,
+      "bateria_nueva_100": false,
+      "nuevo_lanzamiento": false,
+      "accesorio": true,
+      "ilustracion": "lapiz"
+    },
+    {
+      "id": "ipad-pencil-pro",
+      "categoria": "ipad",
+      "marca": "Apple",
+      "modelo": "Apple Pencil Pro",
+      "detalle": "Accesorio",
+      "etiqueta": "Nuevo",
+      "precio": {
+        "moneda": "USD",
+        "valor": 190,
+        "texto": "U$S 190",
+        "condicion": "contado"
+      },
+      "etiquetas_cortas": [
+        "Para iPad Air M4, Pro M5 y mini A17 Pro",
+        "Sensor de presión",
+        "Original Apple"
+      ],
+      "ficha": {
+        "carga": null,
+        "red": null,
+        "resistencia_agua": null,
+        "camara_trasera": null,
+        "camara_selfie": null,
+        "bateria": null,
+        "pantalla": null,
+        "procesador": null
+      },
+      "colores": null,
+      "foto": null,
+      "bateria_nueva_100": false,
+      "nuevo_lanzamiento": false,
+      "accesorio": true,
+      "ilustracion": "lapiz"
+    },
+    {
+      "id": "ipad-pencil-replica",
+      "categoria": "ipad",
+      "marca": "Genérico",
+      "modelo": "Lápiz para iPad (réplica)",
+      "detalle": "Accesorio",
+      "etiqueta": "Nuevo",
+      "precio": {
+        "moneda": null,
+        "valor": null,
+        "texto": "Consultar",
+        "condicion": "precio a confirmar"
+      },
+      "etiquetas_cortas": [
+        "Para iPad compatibles",
+        "Alternativa económica",
+        "Consultá modelos"
+      ],
+      "ficha": {
+        "carga": null,
+        "red": null,
+        "resistencia_agua": null,
+        "camara_trasera": null,
+        "camara_selfie": null,
+        "bateria": null,
+        "pantalla": null,
+        "procesador": null
+      },
+      "colores": null,
+      "foto": null,
+      "bateria_nueva_100": false,
+      "nuevo_lanzamiento": false,
+      "accesorio": true,
+      "ilustracion": "lapiz"
+    },
+    {
+      "id": "airpods-pro-3",
+      "categoria": "airpods",
+      "marca": "Apple",
+      "modelo": "AirPods Pro 3",
+      "detalle": "Original Apple",
+      "etiqueta": "Nuevo",
+      "accesorio": true,
+      "precio": {
+        "moneda": "USD",
+        "valor": 265,
+        "texto": "U$S 265",
+        "condicion": "contado"
+      },
+      "etiquetas_cortas": [
+        "Cancelación activa de ruido",
+        "Audio espacial",
+        "Estuche con carga USB-C"
+      ],
+      "ficha": {
+        "pantalla": null,
+        "procesador": null,
+        "camara_trasera": null,
+        "camara_selfie": null,
+        "bateria": null,
+        "carga": null,
+        "red": null,
+        "resistencia_agua": null
+      },
+      "colores": null,
+      "foto": null,
+      "bateria_nueva_100": false,
+      "nuevo_lanzamiento": false,
+      "ilustracion": "auriculares"
+    },
+    {
+      "id": "airpods-5",
+      "categoria": "airpods",
+      "marca": "Apple",
+      "modelo": "AirPods (5ª generación)",
+      "detalle": "Original Apple",
+      "etiqueta": "Nuevo",
+      "accesorio": true,
+      "precio": {
+        "moneda": "USD",
+        "valor": 200,
+        "texto": "U$S 200",
+        "condicion": "contado"
+      },
+      "etiquetas_cortas": [
+        "Original Apple",
+        "Estuche con carga USB-C",
+        "Audio espacial"
+      ],
+      "ficha": {
+        "pantalla": null,
+        "procesador": null,
+        "camara_trasera": null,
+        "camara_selfie": null,
+        "bateria": null,
+        "carga": null,
+        "red": null,
+        "resistencia_agua": null
+      },
+      "colores": null,
+      "foto": null,
+      "bateria_nueva_100": false,
+      "nuevo_lanzamiento": false,
+      "ilustracion": "auriculares"
+    },
+    {
+      "id": "airpods-4-anc",
+      "categoria": "airpods",
+      "marca": "Apple",
+      "modelo": "AirPods 4 con cancelación de ruido",
+      "detalle": "Original Apple",
+      "etiqueta": "Nuevo",
+      "accesorio": true,
+      "precio": {
+        "moneda": null,
+        "valor": null,
+        "texto": "Consultar",
+        "condicion": "precio a confirmar"
+      },
+      "etiquetas_cortas": [
+        "Cancelación activa de ruido",
+        "Audio espacial",
+        "Estuche con carga USB-C"
+      ],
+      "ficha": {
+        "pantalla": null,
+        "procesador": null,
+        "camara_trasera": null,
+        "camara_selfie": null,
+        "bateria": null,
+        "carga": null,
+        "red": null,
+        "resistencia_agua": null
+      },
+      "colores": null,
+      "foto": null,
+      "bateria_nueva_100": false,
+      "nuevo_lanzamiento": false,
+      "ilustracion": "auriculares"
+    },
+    {
+      "id": "airpods-4",
+      "categoria": "airpods",
+      "marca": "Apple",
+      "modelo": "AirPods 4",
+      "detalle": "Original Apple",
+      "etiqueta": "Nuevo",
+      "accesorio": true,
+      "precio": {
+        "moneda": "USD",
+        "valor": 145,
+        "texto": "U$S 145",
+        "condicion": "contado"
+      },
+      "etiquetas_cortas": [
+        "Original Apple",
+        "Audio espacial",
+        "Estuche con carga USB-C"
+      ],
+      "ficha": {
+        "pantalla": null,
+        "procesador": null,
+        "camara_trasera": null,
+        "camara_selfie": null,
+        "bateria": null,
+        "carga": null,
+        "red": null,
+        "resistencia_agua": null
+      },
+      "colores": null,
+      "foto": null,
+      "bateria_nueva_100": false,
+      "nuevo_lanzamiento": false,
+      "ilustracion": "auriculares"
+    },
+    {
+      "id": "airpods-max-aaa",
+      "categoria": "airpods",
+      "marca": "Genérico",
+      "modelo": "Auriculares estilo Max",
+      "detalle": "Réplica AAA",
+      "etiqueta": "Nuevo",
+      "accesorio": true,
+      "precio": {
+        "moneda": "USD",
+        "valor": 24,
+        "texto": "U$S 24",
+        "condicion": "contado"
+      },
+      "etiquetas_cortas": [
+        "Réplica AAA",
+        "Vincha over-ear",
+        "Bluetooth"
+      ],
+      "ficha": {
+        "pantalla": null,
+        "procesador": null,
+        "camara_trasera": null,
+        "camara_selfie": null,
+        "bateria": null,
+        "carga": null,
+        "red": null,
+        "resistencia_agua": null
+      },
+      "colores": null,
+      "foto": null,
+      "bateria_nueva_100": false,
+      "nuevo_lanzamiento": false,
+      "ilustracion": "auriculares-over"
+    },
+    {
+      "id": "airpods-pro-2-aaa",
+      "categoria": "airpods",
+      "marca": "Genérico",
+      "modelo": "Auriculares estilo Pro 2",
+      "detalle": "Réplica AAA",
+      "etiqueta": "Nuevo",
+      "accesorio": true,
+      "precio": {
+        "moneda": "USD",
+        "valor": 22,
+        "texto": "U$S 22",
+        "condicion": "contado"
+      },
+      "etiquetas_cortas": [
+        "Réplica AAA",
+        "In-ear con estuche",
+        "Bluetooth"
+      ],
+      "ficha": {
+        "pantalla": null,
+        "procesador": null,
+        "camara_trasera": null,
+        "camara_selfie": null,
+        "bateria": null,
+        "carga": null,
+        "red": null,
+        "resistencia_agua": null
+      },
+      "colores": null,
+      "foto": null,
+      "bateria_nueva_100": false,
+      "nuevo_lanzamiento": false,
+      "ilustracion": "auriculares"
+    },
+    {
+      "id": "airpods-3-aaa",
+      "categoria": "airpods",
+      "marca": "Genérico",
+      "modelo": "Auriculares estilo 3ª generación",
+      "detalle": "Réplica AAA",
+      "etiqueta": "Nuevo",
+      "accesorio": true,
+      "precio": {
+        "moneda": "USD",
+        "valor": 18,
+        "texto": "U$S 18",
+        "condicion": "contado"
+      },
+      "etiquetas_cortas": [
+        "Réplica AAA",
+        "Con estuche de carga",
+        "Bluetooth"
+      ],
+      "ficha": {
+        "pantalla": null,
+        "procesador": null,
+        "camara_trasera": null,
+        "camara_selfie": null,
+        "bateria": null,
+        "carga": null,
+        "red": null,
+        "resistencia_agua": null
+      },
+      "colores": null,
+      "foto": null,
+      "bateria_nueva_100": false,
+      "nuevo_lanzamiento": false,
+      "ilustracion": "auriculares"
+    },
+    {
+      "id": "airtag-x1",
+      "categoria": "airpods",
+      "marca": "Apple",
+      "modelo": "AirTag (2ª generación)",
+      "detalle": "Pack x1",
+      "etiqueta": "Nuevo",
+      "accesorio": true,
+      "precio": {
+        "moneda": "USD",
+        "valor": 60,
+        "texto": "U$S 60",
+        "condicion": "contado"
+      },
+      "etiquetas_cortas": [
+        "Original Apple",
+        "Ubicalo con la app Buscar",
+        "Pila reemplazable"
+      ],
+      "ficha": {
+        "pantalla": null,
+        "procesador": null,
+        "camara_trasera": null,
+        "camara_selfie": null,
+        "bateria": null,
+        "carga": null,
+        "red": null,
+        "resistencia_agua": null
+      },
+      "colores": null,
+      "foto": null,
+      "bateria_nueva_100": false,
+      "nuevo_lanzamiento": false,
+      "ilustracion": "rastreador"
+    },
+    {
+      "id": "airtag-x4",
+      "categoria": "airpods",
+      "marca": "Apple",
+      "modelo": "AirTag",
+      "detalle": "Pack x4",
+      "etiqueta": "Nuevo",
+      "accesorio": true,
+      "precio": {
+        "moneda": "USD",
+        "valor": 125,
+        "texto": "U$S 125",
+        "condicion": "contado"
+      },
+      "etiquetas_cortas": [
+        "Original Apple",
+        "Ubicalos con la app Buscar",
+        "Pack de 4 unidades"
+      ],
+      "ficha": {
+        "pantalla": null,
+        "procesador": null,
+        "camara_trasera": null,
+        "camara_selfie": null,
+        "bateria": null,
+        "carga": null,
+        "red": null,
+        "resistencia_agua": null
+      },
+      "colores": null,
+      "foto": null,
+      "bateria_nueva_100": false,
+      "nuevo_lanzamiento": false,
+      "ilustracion": "rastreador"
+    },
+    {
+      "id": "airtag-x1-aaa",
+      "categoria": "airpods",
+      "marca": "Genérico",
+      "modelo": "Rastreador estilo AirTag",
+      "detalle": "Réplica AAA · pack x1",
+      "etiqueta": "Nuevo",
+      "accesorio": true,
+      "precio": {
+        "moneda": null,
+        "valor": null,
+        "texto": "Consultar",
+        "condicion": "precio a confirmar"
+      },
+      "etiquetas_cortas": [
+        "Réplica AAA",
+        "Rastreador Bluetooth",
+        "Pack x1"
+      ],
+      "ficha": {
+        "pantalla": null,
+        "procesador": null,
+        "camara_trasera": null,
+        "camara_selfie": null,
+        "bateria": null,
+        "carga": null,
+        "red": null,
+        "resistencia_agua": null
+      },
+      "colores": null,
+      "foto": null,
+      "bateria_nueva_100": false,
+      "nuevo_lanzamiento": false,
+      "ilustracion": "rastreador"
+    },
+    {
+      "id": "ultra-pods",
+      "categoria": "airpods",
+      "marca": "Genérico",
+      "modelo": "Auriculares Ultra Pods",
+      "detalle": "Económicos",
+      "etiqueta": "Nuevo",
+      "accesorio": true,
+      "precio": {
+        "moneda": "USD",
+        "valor": 10,
+        "texto": "U$S 10",
+        "condicion": "contado"
+      },
+      "etiquetas_cortas": [
+        "Opción económica",
+        "Bluetooth",
+        "Con estuche de carga"
+      ],
+      "ficha": {
+        "pantalla": null,
+        "procesador": null,
+        "camara_trasera": null,
+        "camara_selfie": null,
+        "bateria": null,
+        "carga": null,
+        "red": null,
+        "resistencia_agua": null
+      },
+      "colores": null,
+      "foto": null,
+      "bateria_nueva_100": false,
+      "nuevo_lanzamiento": false,
+      "ilustracion": "auriculares"
+    },
+    {
+      "id": "watch-se2-cell-40",
+      "categoria": "watch",
+      "marca": "Apple",
+      "modelo": "Apple Watch SE 2 GPS + Cellular",
+      "detalle": "40 mm",
+      "etiqueta": "Nuevo",
+      "accesorio": true,
+      "precio": {
+        "moneda": "USD",
+        "valor": 280,
+        "texto": "U$S 280",
+        "condicion": "contado"
+      },
+      "etiquetas_cortas": [
+        "Caja de 40 mm",
+        "GPS + Cellular",
+        "Original Apple"
+      ],
+      "ficha": {
+        "pantalla": null,
+        "procesador": null,
+        "camara_trasera": null,
+        "camara_selfie": null,
+        "bateria": null,
+        "carga": null,
+        "red": null,
+        "resistencia_agua": null
+      },
+      "colores": null,
+      "foto": null,
+      "bateria_nueva_100": false,
+      "nuevo_lanzamiento": false,
+      "ilustracion": "reloj"
+    },
+    {
+      "id": "watch-se3-40",
+      "categoria": "watch",
+      "marca": "Apple",
+      "modelo": "Apple Watch SE 3",
+      "detalle": "40 mm",
+      "etiqueta": "Nuevo",
+      "accesorio": true,
+      "precio": {
+        "moneda": "USD",
+        "valor": 340,
+        "texto": "U$S 340",
+        "condicion": "contado"
+      },
+      "etiquetas_cortas": [
+        "Caja de 40 mm",
+        "Original Apple",
+        "Sellado"
+      ],
+      "ficha": {
+        "pantalla": null,
+        "procesador": null,
+        "camara_trasera": null,
+        "camara_selfie": null,
+        "bateria": null,
+        "carga": null,
+        "red": null,
+        "resistencia_agua": null
+      },
+      "colores": null,
+      "foto": null,
+      "bateria_nueva_100": false,
+      "nuevo_lanzamiento": false,
+      "ilustracion": "reloj"
+    },
+    {
+      "id": "watch-se3-44",
+      "categoria": "watch",
+      "marca": "Apple",
+      "modelo": "Apple Watch SE 3",
+      "detalle": "44 mm",
+      "etiqueta": "Nuevo",
+      "accesorio": true,
+      "precio": {
+        "moneda": "USD",
+        "valor": 370,
+        "texto": "U$S 370",
+        "condicion": "contado"
+      },
+      "etiquetas_cortas": [
+        "Caja de 44 mm",
+        "Original Apple",
+        "Sellado"
+      ],
+      "ficha": {
+        "pantalla": null,
+        "procesador": null,
+        "camara_trasera": null,
+        "camara_selfie": null,
+        "bateria": null,
+        "carga": null,
+        "red": null,
+        "resistencia_agua": null
+      },
+      "colores": null,
+      "foto": null,
+      "bateria_nueva_100": false,
+      "nuevo_lanzamiento": false,
+      "ilustracion": "reloj"
+    },
+    {
+      "id": "watch-s11-46",
+      "categoria": "watch",
+      "marca": "Apple",
+      "modelo": "Apple Watch Series 11",
+      "detalle": "46 mm",
+      "etiqueta": "Nuevo",
+      "accesorio": true,
+      "precio": {
+        "moneda": "USD",
+        "valor": 460,
+        "texto": "U$S 460",
+        "condicion": "contado"
+      },
+      "etiquetas_cortas": [
+        "Caja de 46 mm",
+        "Original Apple",
+        "Sellado"
+      ],
+      "ficha": {
+        "pantalla": null,
+        "procesador": null,
+        "camara_trasera": null,
+        "camara_selfie": null,
+        "bateria": null,
+        "carga": null,
+        "red": null,
+        "resistencia_agua": null
+      },
+      "colores": null,
+      "foto": null,
+      "bateria_nueva_100": false,
+      "nuevo_lanzamiento": false,
+      "ilustracion": "reloj"
+    },
+    {
+      "id": "watch-s12-42",
+      "categoria": "watch",
+      "marca": "Apple",
+      "modelo": "Apple Watch Series 12",
+      "detalle": "42 mm",
+      "etiqueta": "Nuevo",
+      "accesorio": true,
+      "precio": {
+        "moneda": "USD",
+        "valor": 515,
+        "texto": "U$S 515",
+        "condicion": "contado"
+      },
+      "etiquetas_cortas": [
+        "Caja de 42 mm",
+        "Original Apple",
+        "Sellado"
+      ],
+      "ficha": {
+        "pantalla": null,
+        "procesador": null,
+        "camara_trasera": null,
+        "camara_selfie": null,
+        "bateria": null,
+        "carga": null,
+        "red": null,
+        "resistencia_agua": null
+      },
+      "colores": null,
+      "foto": null,
+      "bateria_nueva_100": false,
+      "nuevo_lanzamiento": false,
+      "ilustracion": "reloj"
+    },
+    {
+      "id": "watch-s12-46",
+      "categoria": "watch",
+      "marca": "Apple",
+      "modelo": "Apple Watch Series 12",
+      "detalle": "46 mm",
+      "etiqueta": "Nuevo",
+      "accesorio": true,
+      "precio": {
+        "moneda": "USD",
+        "valor": 560,
+        "texto": "U$S 560",
+        "condicion": "contado"
+      },
+      "etiquetas_cortas": [
+        "Caja de 46 mm",
+        "Original Apple",
+        "Sellado"
+      ],
+      "ficha": {
+        "pantalla": null,
+        "procesador": null,
+        "camara_trasera": null,
+        "camara_selfie": null,
+        "bateria": null,
+        "carga": null,
+        "red": null,
+        "resistencia_agua": null
+      },
+      "colores": null,
+      "foto": null,
+      "bateria_nueva_100": false,
+      "nuevo_lanzamiento": false,
+      "ilustracion": "reloj"
+    },
+    {
+      "id": "watch-ultra4-49",
+      "categoria": "watch",
+      "marca": "Apple",
+      "modelo": "Apple Watch Ultra 4",
+      "detalle": "49 mm",
+      "etiqueta": "Nuevo",
+      "accesorio": true,
+      "precio": {
+        "moneda": "USD",
+        "valor": 929,
+        "texto": "U$S 929",
+        "condicion": "contado"
+      },
+      "etiquetas_cortas": [
+        "Caja de titanio 49 mm",
+        "Original Apple",
+        "Sellado"
+      ],
+      "ficha": {
+        "pantalla": null,
+        "procesador": null,
+        "camara_trasera": null,
+        "camara_selfie": null,
+        "bateria": null,
+        "carga": null,
+        "red": null,
+        "resistencia_agua": null
+      },
+      "colores": null,
+      "foto": null,
+      "bateria_nueva_100": false,
+      "nuevo_lanzamiento": false,
+      "ilustracion": "reloj"
+    },
+    {
+      "id": "watch-malla-nike",
+      "categoria": "watch",
+      "marca": "Accesorio",
+      "modelo": "Malla Nike para Apple Watch",
+      "detalle": "Malla",
+      "etiqueta": "Nuevo",
+      "accesorio": true,
+      "precio": {
+        "moneda": "USD",
+        "valor": 30,
+        "texto": "U$S 30",
+        "condicion": "contado"
+      },
+      "etiquetas_cortas": [
+        "Malla deportiva",
+        "Para Apple Watch",
+        "Consultá talles y colores"
+      ],
+      "ficha": {
+        "pantalla": null,
+        "procesador": null,
+        "camara_trasera": null,
+        "camara_selfie": null,
+        "bateria": null,
+        "carga": null,
+        "red": null,
+        "resistencia_agua": null
+      },
+      "colores": null,
+      "foto": null,
+      "bateria_nueva_100": false,
+      "nuevo_lanzamiento": false,
+      "ilustracion": "malla"
+    },
+    {
+      "id": "smart-amazfit-active-3-premium",
+      "categoria": "smartwatch",
+      "marca": "Amazfit",
+      "modelo": "Amazfit Active 3 Premium",
+      "detalle": "Reloj inteligente",
+      "etiqueta": "Nuevo",
+      "accesorio": true,
+      "precio": {
+        "moneda": "USD",
+        "valor": 217,
+        "texto": "U$S 217",
+        "condicion": "contado"
+      },
+      "etiquetas_cortas": [
+        "Reloj inteligente",
+        "Marca Amazfit",
+        "Consultá colores"
+      ],
+      "ficha": {
+        "pantalla": null,
+        "procesador": null,
+        "camara_trasera": null,
+        "camara_selfie": null,
+        "bateria": null,
+        "carga": null,
+        "red": null,
+        "resistencia_agua": null
+      },
+      "colores": null,
+      "foto": null,
+      "bateria_nueva_100": false,
+      "nuevo_lanzamiento": false,
+      "ilustracion": "reloj"
+    },
+    {
+      "id": "smart-amazfit-balance-3",
+      "categoria": "smartwatch",
+      "marca": "Amazfit",
+      "modelo": "Amazfit Balance 3",
+      "detalle": "Reloj inteligente",
+      "etiqueta": "Nuevo",
+      "accesorio": true,
+      "precio": {
+        "moneda": "USD",
+        "valor": 377,
+        "texto": "U$S 377",
+        "condicion": "contado"
+      },
+      "etiquetas_cortas": [
+        "Reloj inteligente",
+        "Marca Amazfit",
+        "Consultá colores"
+      ],
+      "ficha": {
+        "pantalla": null,
+        "procesador": null,
+        "camara_trasera": null,
+        "camara_selfie": null,
+        "bateria": null,
+        "carga": null,
+        "red": null,
+        "resistencia_agua": null
+      },
+      "colores": null,
+      "foto": null,
+      "bateria_nueva_100": false,
+      "nuevo_lanzamiento": false,
+      "ilustracion": "reloj"
+    },
+    {
+      "id": "smart-amazfit-bip-max",
+      "categoria": "smartwatch",
+      "marca": "Amazfit",
+      "modelo": "Amazfit Bip MAX",
+      "detalle": "Reloj inteligente",
+      "etiqueta": "Nuevo",
+      "accesorio": true,
+      "precio": {
+        "moneda": "USD",
+        "valor": 163,
+        "texto": "U$S 163",
+        "condicion": "contado"
+      },
+      "etiquetas_cortas": [
+        "Reloj inteligente",
+        "Marca Amazfit",
+        "Consultá colores"
+      ],
+      "ficha": {
+        "pantalla": null,
+        "procesador": null,
+        "camara_trasera": null,
+        "camara_selfie": null,
+        "bateria": null,
+        "carga": null,
+        "red": null,
+        "resistencia_agua": null
+      },
+      "colores": null,
+      "foto": null,
+      "bateria_nueva_100": false,
+      "nuevo_lanzamiento": false,
+      "ilustracion": "reloj"
+    },
+    {
+      "id": "smart-amazfit-bip-6",
+      "categoria": "smartwatch",
+      "marca": "Amazfit",
+      "modelo": "Amazfit Bip 6",
+      "detalle": "Reloj inteligente",
+      "etiqueta": "Nuevo",
+      "accesorio": true,
+      "precio": {
+        "moneda": "USD",
+        "valor": 157,
+        "texto": "U$S 157",
+        "condicion": "contado"
+      },
+      "etiquetas_cortas": [
+        "Reloj inteligente",
+        "Marca Amazfit",
+        "Consultá colores"
+      ],
+      "ficha": {
+        "pantalla": null,
+        "procesador": null,
+        "camara_trasera": null,
+        "camara_selfie": null,
+        "bateria": null,
+        "carga": null,
+        "red": null,
+        "resistencia_agua": null
+      },
+      "colores": null,
+      "foto": null,
+      "bateria_nueva_100": false,
+      "nuevo_lanzamiento": false,
+      "ilustracion": "reloj"
+    },
+    {
+      "id": "smart-amazfit-cheetah-2-pro",
+      "categoria": "smartwatch",
+      "marca": "Amazfit",
+      "modelo": "Amazfit Cheetah 2 Pro",
+      "detalle": "Reloj inteligente",
+      "etiqueta": "Nuevo",
+      "accesorio": true,
+      "precio": {
+        "moneda": "USD",
+        "valor": 450,
+        "texto": "U$S 450",
+        "condicion": "contado"
+      },
+      "etiquetas_cortas": [
+        "Reloj inteligente",
+        "Marca Amazfit",
+        "Consultá colores"
+      ],
+      "ficha": {
+        "pantalla": null,
+        "procesador": null,
+        "camara_trasera": null,
+        "camara_selfie": null,
+        "bateria": null,
+        "carga": null,
+        "red": null,
+        "resistencia_agua": null
+      },
+      "colores": null,
+      "foto": null,
+      "bateria_nueva_100": false,
+      "nuevo_lanzamiento": false,
+      "ilustracion": "reloj"
+    },
+    {
+      "id": "smart-amazfit-t-rex-3",
+      "categoria": "smartwatch",
+      "marca": "Amazfit",
+      "modelo": "Amazfit T-Rex 3",
+      "detalle": "Reloj inteligente",
+      "etiqueta": "Nuevo",
+      "accesorio": true,
+      "precio": {
+        "moneda": "USD",
+        "valor": 267,
+        "texto": "U$S 267",
+        "condicion": "contado"
+      },
+      "etiquetas_cortas": [
+        "Reloj inteligente",
+        "Marca Amazfit",
+        "Consultá colores"
+      ],
+      "ficha": {
+        "pantalla": null,
+        "procesador": null,
+        "camara_trasera": null,
+        "camara_selfie": null,
+        "bateria": null,
+        "carga": null,
+        "red": null,
+        "resistencia_agua": null
+      },
+      "colores": null,
+      "foto": null,
+      "bateria_nueva_100": false,
+      "nuevo_lanzamiento": false,
+      "ilustracion": "reloj"
+    },
+    {
+      "id": "smart-amazfit-t-rex-3-pro",
+      "categoria": "smartwatch",
+      "marca": "Amazfit",
+      "modelo": "Amazfit T-Rex 3 Pro",
+      "detalle": "Reloj inteligente",
+      "etiqueta": "Nuevo",
+      "accesorio": true,
+      "precio": {
+        "moneda": "USD",
+        "valor": 385,
+        "texto": "U$S 385",
+        "condicion": "contado"
+      },
+      "etiquetas_cortas": [
+        "Reloj inteligente",
+        "Marca Amazfit",
+        "Consultá colores"
+      ],
+      "ficha": {
+        "pantalla": null,
+        "procesador": null,
+        "camara_trasera": null,
+        "camara_selfie": null,
+        "bateria": null,
+        "carga": null,
+        "red": null,
+        "resistencia_agua": null
+      },
+      "colores": null,
+      "foto": null,
+      "bateria_nueva_100": false,
+      "nuevo_lanzamiento": false,
+      "ilustracion": "reloj"
+    },
+    {
+      "id": "smart-garmin-forerunner-70",
+      "categoria": "smartwatch",
+      "marca": "Garmin",
+      "modelo": "Garmin Forerunner 70",
+      "detalle": "Reloj inteligente",
+      "etiqueta": "Nuevo",
+      "accesorio": true,
+      "precio": {
+        "moneda": "USD",
+        "valor": 325,
+        "texto": "U$S 325",
+        "condicion": "contado"
+      },
+      "etiquetas_cortas": [
+        "Reloj inteligente",
+        "Marca Garmin",
+        "Consultá colores"
+      ],
+      "ficha": {
+        "pantalla": null,
+        "procesador": null,
+        "camara_trasera": null,
+        "camara_selfie": null,
+        "bateria": null,
+        "carga": null,
+        "red": null,
+        "resistencia_agua": null
+      },
+      "colores": null,
+      "foto": null,
+      "bateria_nueva_100": false,
+      "nuevo_lanzamiento": false,
+      "ilustracion": "reloj"
+    },
+    {
+      "id": "smart-garmin-forerunner-170",
+      "categoria": "smartwatch",
+      "marca": "Garmin",
+      "modelo": "Garmin Forerunner 170",
+      "detalle": "Reloj inteligente",
+      "etiqueta": "Nuevo",
+      "accesorio": true,
+      "precio": {
+        "moneda": "USD",
+        "valor": 415,
+        "texto": "U$S 415",
+        "condicion": "contado"
+      },
+      "etiquetas_cortas": [
+        "Reloj inteligente",
+        "Marca Garmin",
+        "Consultá colores"
+      ],
+      "ficha": {
+        "pantalla": null,
+        "procesador": null,
+        "camara_trasera": null,
+        "camara_selfie": null,
+        "bateria": null,
+        "carga": null,
+        "red": null,
+        "resistencia_agua": null
+      },
+      "colores": null,
+      "foto": null,
+      "bateria_nueva_100": false,
+      "nuevo_lanzamiento": false,
+      "ilustracion": "reloj"
+    },
+    {
+      "id": "smart-garmin-forerunner-170-music",
+      "categoria": "smartwatch",
+      "marca": "Garmin",
+      "modelo": "Garmin Forerunner 170 Music",
+      "detalle": "Reloj inteligente",
+      "etiqueta": "Nuevo",
+      "accesorio": true,
+      "precio": {
+        "moneda": "USD",
+        "valor": 455,
+        "texto": "U$S 455",
+        "condicion": "contado"
+      },
+      "etiquetas_cortas": [
+        "Reloj inteligente",
+        "Marca Garmin",
+        "Consultá colores"
+      ],
+      "ficha": {
+        "pantalla": null,
+        "procesador": null,
+        "camara_trasera": null,
+        "camara_selfie": null,
+        "bateria": null,
+        "carga": null,
+        "red": null,
+        "resistencia_agua": null
+      },
+      "colores": null,
+      "foto": null,
+      "bateria_nueva_100": false,
+      "nuevo_lanzamiento": false,
+      "ilustracion": "reloj"
+    },
+    {
+      "id": "smart-garmin-vivoactive-6",
+      "categoria": "smartwatch",
+      "marca": "Garmin",
+      "modelo": "Garmin Vivoactive 6",
+      "detalle": "Reloj inteligente",
+      "etiqueta": "Nuevo",
+      "accesorio": true,
+      "precio": {
+        "moneda": "USD",
+        "valor": 390,
+        "texto": "U$S 390",
+        "condicion": "contado"
+      },
+      "etiquetas_cortas": [
+        "Reloj inteligente",
+        "Marca Garmin",
+        "Consultá colores"
+      ],
+      "ficha": {
+        "pantalla": null,
+        "procesador": null,
+        "camara_trasera": null,
+        "camara_selfie": null,
+        "bateria": null,
+        "carga": null,
+        "red": null,
+        "resistencia_agua": null
+      },
+      "colores": null,
+      "foto": null,
+      "bateria_nueva_100": false,
+      "nuevo_lanzamiento": false,
+      "ilustracion": "reloj"
+    },
+    {
+      "id": "smart-samsung-galaxy-watch-ultra-2",
+      "categoria": "smartwatch",
+      "marca": "Samsung",
+      "modelo": "Samsung Galaxy Watch Ultra 2",
+      "detalle": "Reloj inteligente",
+      "etiqueta": "Nuevo",
+      "accesorio": true,
+      "precio": {
+        "moneda": "USD",
+        "valor": 955,
+        "texto": "U$S 955",
+        "condicion": "contado"
+      },
+      "etiquetas_cortas": [
+        "Reloj inteligente",
+        "Marca Samsung",
+        "Consultá colores"
+      ],
+      "ficha": {
+        "pantalla": null,
+        "procesador": null,
+        "camara_trasera": null,
+        "camara_selfie": null,
+        "bateria": null,
+        "carga": null,
+        "red": null,
+        "resistencia_agua": null
+      },
+      "colores": null,
+      "foto": null,
+      "bateria_nueva_100": false,
+      "nuevo_lanzamiento": false,
+      "ilustracion": "reloj"
+    },
+    {
+      "id": "smart-samsung-galaxy-watch-9-44-mm",
+      "categoria": "smartwatch",
+      "marca": "Samsung",
+      "modelo": "Samsung Galaxy Watch 9 44 mm",
+      "detalle": "Reloj inteligente",
+      "etiqueta": "Nuevo",
+      "accesorio": true,
+      "precio": {
+        "moneda": "USD",
+        "valor": 490,
+        "texto": "U$S 490",
+        "condicion": "contado"
+      },
+      "etiquetas_cortas": [
+        "Reloj inteligente",
+        "Marca Samsung",
+        "Consultá colores"
+      ],
+      "ficha": {
+        "pantalla": null,
+        "procesador": null,
+        "camara_trasera": null,
+        "camara_selfie": null,
+        "bateria": null,
+        "carga": null,
+        "red": null,
+        "resistencia_agua": null
+      },
+      "colores": null,
+      "foto": null,
+      "bateria_nueva_100": false,
+      "nuevo_lanzamiento": false,
+      "ilustracion": "reloj"
+    },
+    {
+      "id": "smart-samsung-galaxy-watch-9-40-mm",
+      "categoria": "smartwatch",
+      "marca": "Samsung",
+      "modelo": "Samsung Galaxy Watch 9 40 mm",
+      "detalle": "Reloj inteligente",
+      "etiqueta": "Nuevo",
+      "accesorio": true,
+      "precio": {
+        "moneda": "USD",
+        "valor": 395,
+        "texto": "U$S 395",
+        "condicion": "contado"
+      },
+      "etiquetas_cortas": [
+        "Reloj inteligente",
+        "Marca Samsung",
+        "Consultá colores"
+      ],
+      "ficha": {
+        "pantalla": null,
+        "procesador": null,
+        "camara_trasera": null,
+        "camara_selfie": null,
+        "bateria": null,
+        "carga": null,
+        "red": null,
+        "resistencia_agua": null
+      },
+      "colores": null,
+      "foto": null,
+      "bateria_nueva_100": false,
+      "nuevo_lanzamiento": false,
+      "ilustracion": "reloj"
+    },
+    {
+      "id": "smart-samsung-galaxy-fit3",
+      "categoria": "smartwatch",
+      "marca": "Samsung",
+      "modelo": "Samsung Galaxy Fit3",
+      "detalle": "Pulsera inteligente",
+      "etiqueta": "Nuevo",
+      "accesorio": true,
+      "precio": {
+        "moneda": "USD",
+        "valor": 97,
+        "texto": "U$S 97",
+        "condicion": "contado"
+      },
+      "etiquetas_cortas": [
+        "Pulsera inteligente",
+        "Marca Samsung",
+        "Consultá colores"
+      ],
+      "ficha": {
+        "pantalla": null,
+        "procesador": null,
+        "camara_trasera": null,
+        "camara_selfie": null,
+        "bateria": null,
+        "carga": null,
+        "red": null,
+        "resistencia_agua": null
+      },
+      "colores": null,
+      "foto": null,
+      "bateria_nueva_100": false,
+      "nuevo_lanzamiento": false,
+      "ilustracion": "pulsera"
+    },
+    {
+      "id": "smart-xiaomi-smart-band-11-active",
+      "categoria": "smartwatch",
+      "marca": "Xiaomi",
+      "modelo": "Xiaomi Smart Band 11 Active",
+      "detalle": "Pulsera inteligente",
+      "etiqueta": "Nuevo",
+      "accesorio": true,
+      "precio": {
+        "moneda": "USD",
+        "valor": 88,
+        "texto": "U$S 88",
+        "condicion": "contado"
+      },
+      "etiquetas_cortas": [
+        "Pulsera inteligente",
+        "Marca Xiaomi",
+        "Consultá colores"
+      ],
+      "ficha": {
+        "pantalla": null,
+        "procesador": null,
+        "camara_trasera": null,
+        "camara_selfie": null,
+        "bateria": null,
+        "carga": null,
+        "red": null,
+        "resistencia_agua": null
+      },
+      "colores": null,
+      "foto": null,
+      "bateria_nueva_100": false,
+      "nuevo_lanzamiento": false,
+      "ilustracion": "pulsera"
+    },
+    {
+      "id": "android-galaxy-a56",
+      "categoria": "android-nuevo",
+      "marca": "Samsung",
+      "modelo": "Galaxy A56",
+      "detalle": "12 GB RAM · 256 GB",
+      "etiqueta": "Nuevo",
+      "precio": {
+        "moneda": "ARS",
+        "valor": 707000,
+        "texto": "$ 707.000",
+        "condicion": "contado"
+      },
+      "etiquetas_cortas": [
+        "Pantalla 6,7\" 120 Hz",
+        "Cámara 50 MP",
+        "Batería 5.000 mAh"
+      ],
+      "ficha": {
+        "pantalla": "6,7\" AMOLED · 120 Hz",
+        "procesador": "Exynos 1580",
+        "camara_trasera": "50 + 12 + 5 MP",
+        "camara_selfie": "12 MP",
+        "bateria": "5.000 mAh",
+        "carga": "45 W",
+        "red": "5G",
+        "resistencia_agua": "IP67"
+      },
+      "colores": null,
+      "foto": null,
+      "bateria_nueva_100": false,
+      "nuevo_lanzamiento": false
+    },
+    {
+      "id": "android-galaxy-a17",
+      "categoria": "android-nuevo",
+      "marca": "Samsung",
+      "modelo": "Galaxy A17",
+      "detalle": "4 GB RAM · 128 GB",
+      "etiqueta": "Nuevo",
+      "precio": {
+        "moneda": "ARS",
+        "valor": 350000,
+        "texto": "$ 350.000",
+        "condicion": "contado"
+      },
+      "etiquetas_cortas": [
+        "Pantalla 6,7\" 90 Hz",
+        "Cámara 50 MP",
+        "Batería 5.000 mAh"
+      ],
+      "ficha": {
+        "pantalla": "6,7\" AMOLED · 90 Hz",
+        "procesador": "Helio G99",
+        "camara_trasera": "50 + 5 + 2 MP",
+        "camara_selfie": "13 MP",
+        "bateria": "5.000 mAh",
+        "carga": "25 W",
+        "red": "4G",
+        "resistencia_agua": "—"
+      },
+      "colores": null,
+      "foto": null,
+      "bateria_nueva_100": false,
+      "nuevo_lanzamiento": false
+    },
+    {
+      "id": "android-galaxy-a16",
+      "categoria": "android-nuevo",
+      "marca": "Samsung",
+      "modelo": "Galaxy A16",
+      "detalle": "4 GB RAM · 128 GB",
+      "etiqueta": "Nuevo",
+      "precio": {
+        "moneda": "ARS",
+        "valor": 284000,
+        "texto": "$ 284.000",
+        "condicion": "contado"
+      },
+      "etiquetas_cortas": [
+        "Pantalla 6,7\"",
+        "Cámara 50 MP",
+        "Batería 5.000 mAh"
+      ],
+      "ficha": {
+        "pantalla": "6,7\" AMOLED",
+        "procesador": "Octa-core 2,2 GHz",
+        "camara_trasera": "50 + 5 + 2 MP",
+        "camara_selfie": "13 MP",
+        "bateria": "5.000 mAh",
+        "carga": "25 W",
+        "red": "4G",
+        "resistencia_agua": "—"
+      },
+      "colores": null,
+      "foto": null,
+      "bateria_nueva_100": false,
+      "nuevo_lanzamiento": false
+    },
+    {
+      "id": "android-edge-60-fusion",
+      "categoria": "android-nuevo",
+      "marca": "Motorola",
+      "modelo": "Edge 60 Fusion",
+      "detalle": "12 GB RAM · 256 GB",
+      "etiqueta": "Nuevo",
+      "precio": {
+        "moneda": "ARS",
+        "valor": 518000,
+        "texto": "$ 518.000",
+        "condicion": "contado"
+      },
+      "etiquetas_cortas": [
+        "Pantalla 6,7\" 120 Hz",
+        "Cámara 50 MP",
+        "Carga rápida 68 W"
+      ],
+      "ficha": {
+        "pantalla": "6,7\" pOLED · 120 Hz",
+        "procesador": "Dimensity 7300",
+        "camara_trasera": "50 + 13 MP",
+        "camara_selfie": "32 MP",
+        "bateria": "5.200 mAh",
+        "carga": "68 W",
+        "red": "5G",
+        "resistencia_agua": "IP68 / IP69"
+      },
+      "colores": null,
+      "foto": null,
+      "bateria_nueva_100": false,
+      "nuevo_lanzamiento": false
+    },
+    {
+      "id": "android-moto-g56-5g",
+      "categoria": "android-nuevo",
+      "marca": "Motorola",
+      "modelo": "Moto G56 5G",
+      "detalle": "8 GB RAM · 256 GB",
+      "etiqueta": "Nuevo",
+      "precio": {
+        "moneda": "ARS",
+        "valor": 458000,
+        "texto": "$ 458.000",
+        "condicion": "contado"
+      },
+      "etiquetas_cortas": [
+        "Pantalla 6,7\"",
+        "Cámara 50 MP",
+        "Batería 5.000 mAh"
+      ],
+      "ficha": {
+        "pantalla": "6,7\" Full HD+",
+        "procesador": "Dimensity 7060",
+        "camara_trasera": "50 MP + gran angular",
+        "camara_selfie": "32 MP",
+        "bateria": "5.200 mAh",
+        "carga": "30 W",
+        "red": "5G",
+        "resistencia_agua": "IP68 / IP69"
+      },
+      "colores": null,
+      "foto": null,
+      "bateria_nueva_100": false,
+      "nuevo_lanzamiento": false
+    },
+    {
+      "id": "android-moto-g15-power",
+      "categoria": "android-nuevo",
+      "marca": "Motorola",
+      "modelo": "Moto G15 Power",
+      "detalle": "8 GB RAM · 256 GB",
+      "etiqueta": "Nuevo",
+      "precio": {
+        "moneda": "ARS",
+        "valor": 298000,
+        "texto": "$ 298.000",
+        "condicion": "contado"
+      },
+      "etiquetas_cortas": [
+        "Pantalla 6,7\"",
+        "Cámara 50 MP",
+        "Batería 6.000 mAh"
+      ],
+      "ficha": {
+        "pantalla": "6,7\" Full HD+",
+        "procesador": "Helio G81 Extreme",
+        "camara_trasera": "50 + 5 MP",
+        "camara_selfie": "8 MP",
+        "bateria": "6.000 mAh",
+        "carga": "18 W",
+        "red": "4G",
+        "resistencia_agua": "—"
+      },
+      "colores": null,
+      "foto": null,
+      "bateria_nueva_100": false,
+      "nuevo_lanzamiento": false
+    },
+    {
+      "id": "android-redmi-note-15-pro",
+      "categoria": "android-nuevo",
+      "marca": "Xiaomi",
+      "modelo": "Redmi Note 15 Pro",
+      "detalle": "8 GB RAM · 256 GB",
+      "etiqueta": "Nuevo",
+      "precio": {
+        "moneda": "ARS",
+        "valor": 495000,
+        "texto": "$ 495.000",
+        "condicion": "contado"
+      },
+      "etiquetas_cortas": [
+        "Pantalla 6,8\" 120 Hz",
+        "Cámara 200 MP",
+        "Batería 6.500 mAh"
+      ],
+      "ficha": {
+        "pantalla": "6,8\" AMOLED · 120 Hz",
+        "procesador": "Helio G200 Ultra",
+        "camara_trasera": "200 + 8 MP",
+        "camara_selfie": "32 MP",
+        "bateria": "6.500 mAh",
+        "carga": "45 W",
+        "red": "4G",
+        "resistencia_agua": "IP65"
+      },
+      "colores": null,
+      "foto": null,
+      "bateria_nueva_100": false,
+      "nuevo_lanzamiento": false
+    },
+    {
+      "id": "android-redmi-15c",
+      "categoria": "android-nuevo",
+      "marca": "Xiaomi",
+      "modelo": "Redmi 15C",
+      "detalle": "8 GB RAM · 256 GB",
+      "etiqueta": "Nuevo",
+      "precio": {
+        "moneda": "ARS",
+        "valor": 303000,
+        "texto": "$ 303.000",
+        "condicion": "contado"
+      },
+      "etiquetas_cortas": [
+        "Pantalla 6,9\" 120 Hz",
+        "Cámara 50 MP",
+        "Batería 6.000 mAh"
+      ],
+      "ficha": {
+        "pantalla": "6,9\" · 120 Hz",
+        "procesador": "Helio G81 Ultra",
+        "camara_trasera": "50 MP",
+        "camara_selfie": "8 MP",
+        "bateria": "6.000 mAh",
+        "carga": "33 W",
+        "red": "4G",
+        "resistencia_agua": "—"
+      },
+      "colores": null,
+      "foto": null,
+      "bateria_nueva_100": false,
+      "nuevo_lanzamiento": false
+    }
+  ]
+}
