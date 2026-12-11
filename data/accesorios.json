@@ -1,6 +1,30 @@
 {
   "accesorios": [
     {
+      "nombre": "Plancha portátil vaporizador AiTech",
+      "precio_ars": null,
+      "texto": "Consultar",
+      "foto": "plancha-vaporizador-aitech.webp"
+    },
+    {
+      "nombre": "TAG localizador AiTech",
+      "precio_ars": null,
+      "texto": "Consultar",
+      "foto": "tag-localizador-aitech.webp"
+    },
+    {
+      "nombre": "Pava para vehículos Tokyo 0,5 L",
+      "precio_ars": null,
+      "texto": "Consultar",
+      "foto": "pava-vehiculos-tokyo.webp"
+    },
+    {
+      "nombre": "Aire acondicionado TCL frío/calor 3,52 kW",
+      "precio_ars": null,
+      "texto": "Consultar",
+      "foto": "aire-tcl-12chsa.webp"
+    },
+    {
       "nombre": "Funda de silicona",
       "precio_ars": 15000,
       "texto": "desde $ 15.000",
