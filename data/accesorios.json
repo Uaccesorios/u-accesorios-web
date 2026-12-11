@@ -4,85 +4,195 @@
       "nombre": "Plancha portátil vaporizador AiTech",
       "precio_ars": null,
       "texto": "Consultar",
-      "foto": "plancha-vaporizador-aitech.webp"
+      "foto": "plancha-vaporizador-aitech.webp",
+      "slug": "plancha-portatil-vaporizador-aitech",
+      "descripcion": "Plancha de mano a vapor de la línea AiTech Home Style. Saca las arrugas de la ropa en segundos, colgada en la percha o sobre la mesa, sin tabla de planchar. Ideal para el día a día y para llevar de viaje.",
+      "caracteristicas": [
+        "Marca: AiTech (línea Home Style)",
+        "Elimina arrugas en unos 30 segundos",
+        "Vapor potente y calentamiento rápido",
+        "Planchado plano y vertical (en percha)",
+        "Cepillo para telas gruesas",
+        "Funciona con 220 V"
+      ]
     },
     {
       "nombre": "TAG localizador AiTech",
       "precio_ars": null,
       "texto": "Consultar",
-      "foto": "tag-localizador-aitech.webp"
+      "foto": "tag-localizador-aitech.webp",
+      "slug": "tag-localizador-aitech",
+      "descripcion": "Localizador Bluetooth para no perder más las llaves, la mochila, la billetera o la valija. Lo colgás o lo guardás en lo que quieras encontrar, y lo ubicás desde el celular.",
+      "caracteristicas": [
+        "Marca: AiTech Accesories",
+        "Formato redondo, chico y liviano",
+        "Hacelo sonar para encontrar tus cosas cerca",
+        "Consultá en el local la compatibilidad con tu celular (iPhone o Android)"
+      ]
     },
     {
       "nombre": "Pava para vehículos Tokyo 0,5 L",
       "precio_ars": null,
       "texto": "Consultar",
-      "foto": "pava-vehiculos-tokyo.webp"
+      "foto": "pava-vehiculos-tokyo.webp",
+      "slug": "pava-para-vehiculos-tokyo-0-5-l",
+      "descripcion": "Pava eléctrica que se enchufa en el encendedor del auto. Para el mate en la ruta, un café o un té en viajes, camping o en el camión.",
+      "caracteristicas": [
+        "Marca: Tokyo · modelo SS905",
+        "Capacidad: 0,5 litros",
+        "Potencia: 150 W",
+        "Se conecta al encendedor de 12 V del vehículo",
+        "Cuerpo de acero inoxidable",
+        "Incluye 2 vasitos",
+        "Tarda más que una pava de casa: es normal por la potencia del auto"
+      ]
     },
     {
       "nombre": "Aire acondicionado TCL frío/calor 3,52 kW",
       "precio_ars": null,
       "texto": "Consultar",
-      "foto": "aire-tcl-12chsa.webp"
+      "foto": "aire-tcl-12chsa.webp",
+      "slug": "aire-acondicionado-tcl-frio-calor-3-52-kw",
+      "descripcion": "Aire acondicionado split TCL frío/calor de 3,52 kW (unas 3000 frigorías), para ambientes de hasta unos 30 m² aproximadamente. Incluye kit de instalación.",
+      "caracteristicas": [
+        "Marca: TCL · modelo TAC-12CHSA/XA73",
+        "Tipo split pared, frío / calor",
+        "Refrigeración: 3,52 kW · Calefacción: 3,52 kW",
+        "Funciones: frío, calor, deshumidificación y ventilación",
+        "Control remoto y temporizador",
+        "Bajo nivel de ruido",
+        "Gas refrigerante R-410A",
+        "Peso: 26 kg",
+        "Kit de instalación incluido (la instalación no está incluida)"
+      ]
     },
     {
       "nombre": "Funda de silicona",
       "precio_ars": 15000,
       "texto": "desde $ 15.000",
-      "ilustracion": "funda"
+      "ilustracion": "funda",
+      "slug": "funda-de-silicona",
+      "descripcion": "Funda de silicona para proteger tu celular de golpes y rayones. Tenemos para la mayoría de los modelos de iPhone, Samsung y Motorola.",
+      "caracteristicas": [
+        "Interior suave que no raya",
+        "Varios colores",
+        "Consultá por tu modelo"
+      ]
     },
     {
       "nombre": "Vidrio templado",
       "precio_ars": 4000,
       "texto": "$ 4.000",
-      "ilustracion": "vidrio"
+      "ilustracion": "vidrio",
+      "slug": "vidrio-templado",
+      "descripcion": "Vidrio templado para proteger la pantalla de tu celular. Te lo colocamos en el momento.",
+      "caracteristicas": [
+        "Protege la pantalla de golpes y rayones",
+        "Colocación en el local",
+        "Consultá por tu modelo"
+      ]
     },
     {
       "nombre": "Hidrogel",
       "precio_ars": 12000,
       "texto": "$ 12.000",
-      "ilustracion": "hidrogel"
+      "ilustracion": "hidrogel",
+      "slug": "hidrogel",
+      "descripcion": "Lámina de hidrogel cortada a medida para tu modelo. Cubre la pantalla de borde a borde, incluso en pantallas curvas.",
+      "caracteristicas": [
+        "Se corta a medida en el local",
+        "Ideal para pantallas curvas"
+      ]
     },
     {
       "nombre": "Cargador 20W",
       "precio_ars": 30000,
       "texto": "$ 30.000",
-      "ilustracion": "cargador"
+      "ilustracion": "cargador",
+      "slug": "cargador-20w",
+      "descripcion": "Cargador de pared USB-C de 20 W con carga rápida.",
+      "caracteristicas": [
+        "Potencia: 20 W",
+        "Salida USB-C",
+        "Carga rápida en iPhone y Android compatibles"
+      ]
     },
     {
       "nombre": "Cargador MagSafe",
       "precio_ars": 45000,
       "texto": "$ 45.000",
-      "ilustracion": "magsafe"
+      "ilustracion": "magsafe",
+      "slug": "cargador-magsafe",
+      "descripcion": "Cargador inalámbrico magnético tipo MagSafe: se pega atrás del iPhone y carga sin cable.",
+      "caracteristicas": [
+        "Carga inalámbrica magnética",
+        "Para iPhone 12 en adelante"
+      ]
     },
     {
       "nombre": "Power bank 10.000 mAh",
       "precio_ars": 30000,
       "texto": "$ 30.000",
-      "ilustracion": "powerbank"
+      "ilustracion": "powerbank",
+      "slug": "power-bank-10-000-mah",
+      "descripcion": "Batería externa para cargar el celular en cualquier lado.",
+      "caracteristicas": [
+        "Capacidad: 10.000 mAh",
+        "Unas 2 cargas completas de un celular",
+        "Ideal para llevar en la mochila"
+      ]
     },
     {
       "nombre": "Power bank 20.000 mAh",
       "precio_ars": 60000,
       "texto": "$ 60.000",
-      "ilustracion": "powerbank"
+      "ilustracion": "powerbank",
+      "slug": "power-bank-20-000-mah",
+      "descripcion": "Batería externa de gran capacidad para varios días o para cargar más de un equipo.",
+      "caracteristicas": [
+        "Capacidad: 20.000 mAh",
+        "Unas 4 cargas completas de un celular",
+        "Ideal para viajes"
+      ]
     },
     {
       "nombre": "Auriculares USB-C",
       "precio_ars": 25000,
       "texto": "$ 25.000",
-      "ilustracion": "auriculares-cable"
+      "ilustracion": "auriculares-cable",
+      "slug": "auriculares-usb-c",
+      "descripcion": "Auriculares con cable y conector USB-C, para celulares sin entrada de 3,5 mm.",
+      "caracteristicas": [
+        "Conector USB-C",
+        "Con micrófono para llamadas",
+        "Control de volumen en el cable"
+      ]
     },
     {
       "nombre": "Auriculares Bluetooth",
       "precio_ars": 25000,
       "texto": "$ 25.000",
-      "ilustracion": "auriculares"
+      "ilustracion": "auriculares",
+      "slug": "auriculares-bluetooth",
+      "descripcion": "Auriculares inalámbricos Bluetooth con estuche de carga.",
+      "caracteristicas": [
+        "Conexión Bluetooth",
+        "Estuche de carga",
+        "Con micrófono para llamadas"
+      ]
     },
     {
       "nombre": "Memoria SD 64 GB",
       "precio_ars": 30000,
       "texto": "$ 30.000",
-      "ilustracion": "memoria"
+      "ilustracion": "memoria",
+      "slug": "memoria-sd-64-gb",
+      "descripcion": "Tarjeta de memoria microSD de 64 GB para sumar espacio al celular, cámara o tablet.",
+      "caracteristicas": [
+        "Capacidad: 64 GB",
+        "Formato microSD con adaptador SD",
+        "Para fotos, videos y música"
+      ]
     }
   ]
 }

@@ -1,0 +1,72 @@
+---
+import Base from '../../layouts/Base.astro';
+import LogoIcono from '../../components/LogoIcono.astro';
+import Ilustracion from '../../components/Ilustracion.astro';
+import Pie from '../../components/Pie.astro';
+import WaFlotante from '../../components/WaFlotante.astro';
+import { Picture, getImage } from 'astro:assets';
+import { accesorios, config, linkWhatsapp } from '../../lib/datos';
+
+export function getStaticPaths() {
+  return accesorios.map((a, i) => ({ params: { slug: a.slug }, props: { i } }));
+}
+const a = accesorios[Astro.props.i];
+const otros = accesorios.filter((x) => x.slug !== a.slug).slice(0, 4);
+const msj = `Hola ${config.negocio.nombre}! Quiero consultar por: ${a.nombre}.`;
+const og = a.foto ? (await getImage({ src: a.foto, width: 800, format: 'jpg' })).src : undefined;
+---
+<Base titulo={`${a.nombre} · ${config.negocio.nombre}`} descripcion={a.descripcion || `${a.nombre} en ${config.negocio.nombre}, Granadero Baigorria. Consultanos por WhatsApp.`} imagen={og} sinIntro>
+  <header class="encabezado">
+    <div class="contenedor encabezado-in">
+      <div class="barra-marca">
+        <a href="/" class="marca-link" aria-label="Ü Accesorios, ir al inicio">
+          <span class="marca-icono"><LogoIcono /></span>
+          <span class="marca-texto"><span class="amarillo">Ü</span> ACCESORIOS</span>
+        </a>
+      </div>
+    </div>
+  </header>
+  <main id="contenido" class="contenedor seccion producto">
+    <a class="producto-volver" href="/#accesorios">← Volver a accesorios</a>
+    <div class="producto-grid">
+      <div class="producto-media">
+        {a.foto ? (
+          <Picture src={a.foto} alt={a.nombre} formats={['avif']} fallbackFormat="webp" widths={[400, 700]} sizes="(max-width: 760px) 100vw, 480px" loading="eager" />
+        ) : a.ilustracion && <Ilustracion tipo={a.ilustracion} nombre={a.nombre} />}
+      </div>
+      <div class="producto-info">
+        <h1>{a.nombre}</h1>
+        <p class="producto-precio">
+          {a.desde && <small>desde </small>}<b>{a.pesos}</b>
+          {a.usd && <span data-conv="usd" data-v={a.ars} data-pre="≈ ">{a.usd}</span>}
+        </p>
+        {a.consultar && <p class="producto-nota">Precio a confirmar: escribinos y te pasamos el valor del día.</p>}
+        {a.descripcion && <p class="producto-desc">{a.descripcion}</p>}
+        {a.caracteristicas.length > 0 && (
+          <>
+            <h2>Características</h2>
+            <ul class="producto-carac">{a.caracteristicas.map((c) => <li>{c}</li>)}</ul>
+          </>
+        )}
+        <a class="btn-amarillo producto-btn" href={linkWhatsapp(msj)} target="_blank" rel="noopener">Consultar por WhatsApp</a>
+        <p class="producto-nota">Pago con tarjeta: consultá recargo y cuotas. Stock sujeto a disponibilidad.</p>
+      </div>
+    </div>
+    <h2 class="producto-otros-t">Otros productos</h2>
+    <ul class="grilla-accesorios">
+      {otros.map((o) => (
+        <li class="accesorio">
+          <a class="accesorio-link" href={`/productos/${o.slug}/`}>
+            {o.foto ? (
+              <span class="accesorio-media"><Picture src={o.foto} alt={o.nombre} formats={['avif']} fallbackFormat="webp" widths={[200, 320]} sizes="200px" loading="lazy" /></span>
+            ) : o.ilustracion && <span class="accesorio-media"><Ilustracion tipo={o.ilustracion} nombre={o.nombre} /></span>}
+            <span class="accesorio-nombre">{o.nombre}</span>
+            <span class="accesorio-precios"><b>{o.pesos}</b></span>
+          </a>
+        </li>
+      ))}
+    </ul>
+  </main>
+  <Pie />
+  <WaFlotante />
+</Base>

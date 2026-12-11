@@ -255,7 +255,7 @@ export const modulos = modulosJson.modulos.map((m: any) => {
 
 export const accesorios = accesoriosJson.accesorios.map((a: any) => {
   const p = precioDoble(a.precio_ars ? 'ARS' : null, a.precio_ars);
-  return { nombre: a.nombre as string, ilustracion: (a.ilustracion || null) as string | null, foto: foto(a.foto), desde: /desde/i.test(a.texto || ''), pesos: p.pesos, usd: p.consultar ? '' : '≈ ' + p.usd, ars: p.valor };
+  return { nombre: a.nombre as string, slug: (a.slug || '') as string, descripcion: (a.descripcion || '') as string, caracteristicas: (a.caracteristicas || []) as string[], consultar: p.consultar, ilustracion: (a.ilustracion || null) as string | null, foto: foto(a.foto), desde: /desde/i.test(a.texto || ''), pesos: p.pesos, usd: p.consultar ? '' : '≈ ' + p.usd, ars: p.valor };
 });
 
 // ---------- Lista completa de reparaciones (data/reparaciones.json) ----------
